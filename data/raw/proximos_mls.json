@@ -5,15 +5,31 @@
   "estadio": "Subaru Park",
   "local_espn": "Philadelphia Union",
   "visita_espn": "New England Revolution",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "eastern-conference-playoffs---round-one",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
-   "ou_linea": null,
-   "ou": null,
-   "spread": []
+   "ml": [
+    -160,
+    310,
+    350
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -175,
+    135
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -165
+    ],
+    [
+     "+0.5",
+     120
+    ]
+   ]
   },
   "alineaciones": {
    "Philadelphia Union": [
