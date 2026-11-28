@@ -57,10 +57,10 @@
    "nombre": "Mitchell Robinson",
    "pos": "C",
    "estado": "Out",
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-28",
    "tipo": "Illness",
    "regreso": "2026-11-29",
-   "nota": "Robinson has been ruled out Marc D'Amico of the Celtics' official sitefor Friday's game."
+   "nota": "Robinson (illness) is questionable for Sunday's game against the Spurs."
   }
  ],
  "Brooklyn Nets": [
@@ -86,6 +86,16 @@
   }
  ],
  "Charlotte Hornets": [
+  {
+   "id": "4433249",
+   "nombre": "Moussa Diabate",
+   "pos": "F",
+   "estado": "Day-To-Day",
+   "fecha": "2026-11-28",
+   "tipo": "Illness",
+   "regreso": "2026-11-28",
+   "nota": "Diabate (illness) is questionable to play Saturday's game against the Nets."
+  },
   {
    "id": "5176517",
    "nombre": "Michael Ajayi",
@@ -122,11 +132,11 @@
    "id": "4871145",
    "nombre": "Josh Giddey",
    "pos": "G",
-   "estado": "Day-To-Day",
+   "estado": "Out",
    "fecha": "2026-11-28",
    "tipo": "Ankle",
-   "regreso": "2026-11-28",
-   "nota": "Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports."
+   "regreso": "2026-12-01",
+   "nota": "Giddey (ankle) won't play in Saturday's game against the Pacers."
   },
   {
    "id": "2595516",
@@ -137,26 +147,6 @@
    "tipo": "Hamstring",
    "regreso": "2026-12-01",
    "nota": "Powell (hamstring) is out for Saturday's game against the Pacers."
-  },
-  {
-   "id": "5242496",
-   "nombre": "Noa Essengue",
-   "pos": "F",
-   "estado": "Day-To-Day",
-   "fecha": "2026-11-27",
-   "tipo": "Thumb",
-   "regreso": "2026-11-28",
-   "nota": "Essengue (thumb) is probable to play Saturday against the Pacers."
-  },
-  {
-   "id": "4397189",
-   "nombre": "Jalen Smith",
-   "pos": "F",
-   "estado": "Day-To-Day",
-   "fecha": "2026-11-27",
-   "tipo": "Illness",
-   "regreso": "2026-11-28",
-   "nota": "Smith (illness) is listed as probable for Saturday's game against Indiana."
   },
   {
    "id": "5095151",
@@ -462,7 +452,17 @@
    "fecha": "2026-11-28",
    "tipo": "Hip",
    "regreso": "2026-11-29",
-   "nota": "Stewart (hip) is out for Friday's game against the Timberwolves, Jon Krawczynski of The Athletic reports."
+   "nota": "Stewart (hip) is listed as questionable for Sunday's game against the Lakers."
+  },
+  {
+   "id": "4600663",
+   "nombre": "Zach Edey",
+   "pos": "C",
+   "estado": "Day-To-Day",
+   "fecha": "2026-11-28",
+   "tipo": "Ankle",
+   "regreso": "2026-11-29",
+   "nota": "Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness."
   },
   {
    "id": "4431785",
@@ -633,14 +633,44 @@
  ],
  "New York Knicks": [
   {
+   "id": "6585",
+   "nombre": "Andre Drummond",
+   "pos": "C",
+   "estado": "Out",
+   "fecha": "2026-11-28",
+   "tipo": "Concussion",
+   "regreso": "2026-12-01",
+   "nota": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks."
+  },
+  {
+   "id": "2528426",
+   "nombre": "Jordan Clarkson",
+   "pos": "G",
+   "estado": "Out",
+   "fecha": "2026-11-28",
+   "tipo": "Foot",
+   "regreso": "2026-11-29",
+   "nota": "Clarkson (foot) is questionable for Sunday's game versus Atlanta."
+  },
+  {
+   "id": "3062679",
+   "nombre": "Josh Hart",
+   "pos": "G",
+   "estado": "Day-To-Day",
+   "fecha": "2026-11-28",
+   "tipo": "Calf",
+   "regreso": "2026-11-29",
+   "nota": "Hart (calf) is questionable for Sunday's game against the Hawks."
+  },
+  {
    "id": "4431823",
    "nombre": "Miles McBride",
    "pos": "G",
    "estado": "Out",
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-28",
    "tipo": "Groin",
    "regreso": "2026-11-29",
-   "nota": "McBride (groin) is out for Friday's game against the Heat."
+   "nota": "McBride (groin) is questionable for Sunday's game against the Hawks."
   },
   {
    "id": "3934719",
@@ -651,26 +681,6 @@
    "tipo": "Calf",
    "regreso": "2026-11-29",
    "nota": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain."
-  },
-  {
-   "id": "2528426",
-   "nombre": "Jordan Clarkson",
-   "pos": "G",
-   "estado": "Out",
-   "fecha": "2026-11-27",
-   "tipo": "Foot",
-   "regreso": "2026-11-29",
-   "nota": "Clarkson (foot) is out for Friday's game against the Heat."
-  },
-  {
-   "id": "6585",
-   "nombre": "Andre Drummond",
-   "pos": "C",
-   "estado": "Out",
-   "fecha": "2026-11-27",
-   "tipo": "Concussion",
-   "regreso": "2026-11-29",
-   "nota": "Drummond (concussion) has been ruled out for Friday's game against the Heat."
   }
  ],
  "Oklahoma City Thunder": [
@@ -976,6 +986,16 @@
   }
  ],
  "San Antonio Spurs": [
+  {
+   "id": "4395723",
+   "nombre": "Keldon Johnson",
+   "pos": "F",
+   "estado": "Day-To-Day",
+   "fecha": "2026-11-28",
+   "tipo": "Knee",
+   "regreso": "2026-11-29",
+   "nota": "Johnson (knee) is questionable to play in Sunday's game against the Celtics."
+  },
   {
    "id": "6440",
    "nombre": "Tobias Harris",
