@@ -5,15 +5,31 @@
   "estadio": "José Amalfitani",
   "local_espn": "Vélez Sarsfield",
   "visita_espn": "Independiente",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "clausura---quarterfinals",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
-   "ou_linea": null,
-   "ou": null,
-   "spread": []
+   "ml": [
+    115,
+    220,
+    255
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    120,
+    -160
+   ],
+   "spread": [
+    [
+     "-0.5",
+     105
+    ],
+    [
+     "+0.5",
+     -150
+    ]
+   ]
   },
   "alineaciones": {
    "Vélez Sarsfield": [
