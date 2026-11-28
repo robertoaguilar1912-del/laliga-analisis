@@ -5,7 +5,7 @@
   "estadio": "MHPArena",
   "local_espn": "VfB Stuttgart",
   "visita_espn": "Eintracht Frankfurt",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-german-bundesliga",
   "neutral": false,
   "momios": {
@@ -13,21 +13,21 @@
    "ml": [
     -130,
     310,
-    260
+    275
    ],
    "ou_linea": 3.5,
    "ou": [
-    -115,
-    -110
+    -105,
+    -120
    ],
    "spread": [
     [
      "-0.5",
-     -135
+     -140
     ],
     [
      "+0.5",
-     -105
+     100
     ]
    ]
   },
@@ -260,22 +260,22 @@
    "casa": "DraftKings",
    "ml": [
     -650,
-    700,
+    650,
     950
    ],
    "ou_linea": 3.5,
    "ou": [
-    -140,
-    105
+    -150,
+    115
    ],
    "spread": [
     [
      "-2.5",
-     115
+     110
     ],
     [
      "+2.5",
-     -165
+     -160
     ]
    ]
   }
@@ -509,7 +509,7 @@
    "ml": [
     245,
     310,
-    -125
+    -130
    ],
    "ou_linea": 3.5,
    "ou": [

@@ -1,7 +1,7 @@
 {
 "401885393": {
 "fotmob": 5887681,
-"visto": "2026-11-28T17:33+00:00",
+"visto": "2026-11-28T18:16+00:00",
 "xi": "standard",
 "local": {
 "faltan": [],
@@ -37,7 +37,7 @@
 },
 "401885385": {
 "fotmob": 5887689,
-"visto": "2026-11-28T17:33+00:00",
+"visto": "2026-11-28T18:16+00:00",
 "xi": "predicted",
 "local": {
 "faltan": [
@@ -110,8 +110,8 @@
 },
 "401885390": {
 "fotmob": 5887684,
-"visto": "2026-11-28T11:52+00:00",
-"xi": "unavailable",
+"visto": "2026-11-28T18:16+00:00",
+"xi": "predicted",
 "local": {
 "faltan": [
 {
@@ -121,7 +121,7 @@
 "duda": false,
 "valor": 4266084.0,
 "titular": false,
-"importante": false
+"importante": true
 },
 {
 "nombre": "Arthur Tchaptchet",
@@ -133,8 +133,8 @@
 "importante": false
 }
 ],
-"valor_xi": 0.0,
-"perdida": 0.0,
+"valor_xi": 10997308.0,
+"perdida": 0.3879207529697268,
 "perdida_duda": 0.0
 },
 "visita": {
@@ -146,7 +146,7 @@
 "duda": false,
 "valor": 1650066.0,
 "titular": false,
-"importante": false
+"importante": true
 },
 {
 "nombre": "Isra Salazar",
@@ -185,15 +185,15 @@
 "importante": false
 }
 ],
-"valor_xi": 0.0,
-"perdida": 0.0,
+"valor_xi": 26653960.0,
+"perdida": 0.06190697367295516,
 "perdida_duda": 0.0
 }
 },
 "401885387": {
 "fotmob": 5887687,
-"visto": "2026-11-28T11:52+00:00",
-"xi": "lastStarting11",
+"visto": "2026-11-28T18:16+00:00",
+"xi": "predicted",
 "local": {
 "faltan": [
 {
@@ -224,7 +224,7 @@
 "importante": false
 }
 ],
-"valor_xi": 293320546.0,
+"valor_xi": 272159046.0,
 "perdida": 0.0,
 "perdida_duda": 0.0
 },
@@ -249,14 +249,14 @@
 "importante": false
 }
 ],
-"valor_xi": 267133565.0,
-"perdida": 0.09821518310512571,
+"valor_xi": 270195194.0,
+"perdida": 0.09710228968765447,
 "perdida_duda": 0.0
 }
 },
 "401885386": {
 "fotmob": 5887688,
-"visto": "2026-11-28T11:52+00:00",
+"visto": "2026-11-28T18:16+00:00",
 "xi": "unavailable",
 "local": {
 "faltan": [
@@ -302,7 +302,7 @@
 },
 "401885391": {
 "fotmob": 5887683,
-"visto": "2026-11-28T11:52+00:00",
+"visto": "2026-11-28T18:16+00:00",
 "xi": "unavailable",
 "local": {
 "faltan": [
@@ -339,7 +339,7 @@
 },
 "401885376": {
 "fotmob": 5887698,
-"visto": "2026-11-28T11:52+00:00",
+"visto": "2026-11-28T18:16+00:00",
 "xi": "unavailable",
 "local": {
 "faltan": [
@@ -374,6 +374,134 @@
 "regreso": "Day to day",
 "duda": false,
 "valor": 975714.0,
+"titular": false,
+"importante": false
+}
+],
+"valor_xi": 0.0,
+"perdida": 0.0,
+"perdida_duda": 0.0
+}
+},
+"401885379": {
+"fotmob": 5887695,
+"visto": "2026-11-28T18:16+00:00",
+"xi": "unavailable",
+"local": {
+"faltan": [
+{
+"nombre": "Liziero",
+"tipo": "Lesión",
+"regreso": "Day to day",
+"duda": false,
+"valor": 1072187.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "Léo Santos",
+"tipo": "Lesión",
+"regreso": "Day to day",
+"duda": false,
+"valor": 794154.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "Filipe Soares",
+"tipo": "Lesión",
+"regreso": "principios de enero de 2027",
+"duda": false,
+"valor": 294535.0,
+"titular": false,
+"importante": false
+}
+],
+"valor_xi": 0.0,
+"perdida": 0.0,
+"perdida_duda": 0.0
+},
+"visita": {
+"faltan": [
+{
+"nombre": "Leandro Barreiro",
+"tipo": "Lesión",
+"regreso": "principios de julio de 2027",
+"duda": false,
+"valor": 22180128.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "Fredrik Aursnes",
+"tipo": "Lesión",
+"regreso": "unos días",
+"duda": false,
+"valor": 14741312.0,
+"titular": false,
+"importante": false
+}
+],
+"valor_xi": 0.0,
+"perdida": 0.0,
+"perdida_duda": 0.0
+}
+},
+"401885377": {
+"fotmob": 5887697,
+"visto": "2026-11-28T18:16+00:00",
+"xi": "standard",
+"local": {
+"faltan": [
+{
+"nombre": "Pedro Ferreira",
+"tipo": "Lesión",
+"regreso": "Day to day",
+"duda": false,
+"valor": 0.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "MT",
+"tipo": "Lesión",
+"regreso": "Day to day",
+"duda": false,
+"valor": 0.0,
+"titular": false,
+"importante": false
+}
+],
+"valor_xi": 0.0,
+"perdida": 0.0,
+"perdida_duda": 0.0
+},
+"visita": {
+"faltan": [
+{
+"nombre": "Gabriel Mec",
+"tipo": "Lesión",
+"regreso": "principios de diciembre",
+"duda": false,
+"valor": 0.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "Chris Smalling",
+"tipo": "Lesión",
+"regreso": "Day to day",
+"duda": false,
+"valor": 0.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "Vasco Sousa",
+"tipo": "Lesión",
+"regreso": "Day to day",
+"duda": false,
+"valor": 0.0,
 "titular": false,
 "importante": false
 }
