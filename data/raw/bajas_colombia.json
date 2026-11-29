@@ -1,8 +1,8 @@
 {
 "401936044": {
 "fotmob": 1000024575,
-"visto": "2026-11-29T22:59+00:00",
-"xi": "lastStarting11",
+"visto": "2026-11-29T23:03+00:00",
+"xi": "standard",
 "local": {
 "faltan": [
 {
@@ -20,16 +20,7 @@
 "regreso": "hasta el 30 de noviembre",
 "duda": false,
 "valor": 538077.0,
-"titular": true,
-"importante": true
-},
-{
-"nombre": "Daniel Cataño",
-"tipo": "Lesión",
-"regreso": "1-2 semanas",
-"duda": false,
-"valor": 376866.0,
-"titular": true,
+"titular": false,
 "importante": true
 },
 {
@@ -38,6 +29,15 @@
 "regreso": "mediados de diciembre",
 "duda": false,
 "valor": 383873.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "Daniel Cataño",
+"tipo": "Lesión",
+"regreso": "1-2 semanas",
+"duda": false,
+"valor": 376866.0,
 "titular": false,
 "importante": false
 },
@@ -60,8 +60,8 @@
 "importante": false
 }
 ],
-"valor_xi": 5886681.0,
-"perdida": 0.264435086596335,
+"valor_xi": 4651284.0,
+"perdida": 0.2536458749884978,
 "perdida_duda": 0.0
 },
 "visita": {
@@ -74,19 +74,10 @@
 "valor": 763986.0,
 "titular": false,
 "importante": true
-},
-{
-"nombre": "Michael Barrios",
-"tipo": "Lesión",
-"regreso": "en duda",
-"duda": true,
-"valor": 266254.0,
-"titular": false,
-"importante": false
 }
 ],
-"valor_xi": 3725636.0,
-"perdida": 0.20506190084055448,
+"valor_xi": 3727291.0,
+"perdida": 0.20497084880144856,
 "perdida_duda": 0.0
 }
 },
