@@ -1,34 +1,5 @@
 [
  {
-  "id": "401910054",
-  "utc": "2026-11-29T20:30Z",
-  "fecha": "2026-11-29",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "CLE",
-  "visita": "MIA",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Cleveland Cavaliers",
-  "visita_espn": "Miami Heat",
-  "revisado": false,
-  "estadio": "Rocket Arena",
-  "records": {
-   "home": [
-    "9-10",
-    "7-3",
-    "2-7"
-   ],
-   "away": [
-    "11-7",
-    "6-3",
-    "5-4"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910051",
   "utc": "2026-11-29T21:00Z",
   "fecha": "2026-11-29",
@@ -125,10 +96,10 @@
   "visita": "ORL",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Detroit Pistons",
   "visita_espn": "Orlando Magic",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Little Caesars Arena",
   "records": {
    "home": [
@@ -142,30 +113,7 @@
     "7-4"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -166,
-    140
-   ],
-   "ml_abre": [
-    -195,
-    163
-   ],
-   "spread": [
-    -3.5,
-    -110,
-    3.5,
-    -110
-   ],
-   "spread_abre": -5.5,
-   "total": [
-    206.5,
-    -107,
-    -113
-   ],
-   "total_abre": 208.5
-  }
+  "momios": null
  },
  {
   "id": "401910056",
@@ -177,10 +125,10 @@
   "visita": "ATL",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "New York Knicks",
   "visita_espn": "Atlanta Hawks",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Madison Square Garden",
   "records": {
    "home": [
@@ -194,30 +142,7 @@
     "7-3"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -204,
-    170
-   ],
-   "ml_abre": [
-    -246,
-    203
-   ],
-   "spread": [
-    -5.5,
-    -108,
-    5.5,
-    -112
-   ],
-   "spread_abre": -7.5,
-   "total": [
-    217.5,
-    -110,
-    -110
-   ],
-   "total_abre": 218.5
-  }
+  "momios": null
  },
  {
   "id": "401910057",
@@ -229,10 +154,10 @@
   "visita": "DEN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Toronto Raptors",
   "visita_espn": "Denver Nuggets",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Scotiabank Arena",
   "records": {
    "home": [
@@ -246,30 +171,7 @@
     "6-2"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    121,
-    -143
-   ],
-   "ml_abre": [
-    142,
-    -169
-   ],
-   "spread": [
-    2.5,
-    -112,
-    -2.5,
-    -108
-   ],
-   "spread_abre": 3.5,
-   "total": [
-    224.5,
-    -105,
-    -115
-   ],
-   "total_abre": 221.5
-  }
+  "momios": null
  },
  {
   "id": "401910058",
@@ -281,10 +183,10 @@
   "visita": "NO",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Portland Trail Blazers",
   "visita_espn": "New Orleans Pelicans",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Moda Center",
   "records": {
    "home": [
@@ -298,30 +200,7 @@
     "2-6"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -571,
-    427
-   ],
-   "ml_abre": [
-    -378,
-    300
-   ],
-   "spread": [
-    -12.5,
-    -108,
-    12.5,
-    -112
-   ],
-   "spread_abre": -9.5,
-   "total": [
-    228.5,
-    -110,
-    -110
-   ],
-   "total_abre": 230.5
-  }
+  "momios": null
  },
  {
   "id": "401910059",
@@ -351,7 +230,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -154,
     130
@@ -403,7 +282,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     301,
     -380
@@ -647,8 +526,8 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "9-10",
-    "7-3",
+    "9-11",
+    "7-4",
     "2-7"
    ],
    "away": [
@@ -705,9 +584,9 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "11-7",
+    "12-7",
     "6-3",
-    "5-4"
+    "6-4"
    ],
    "away": [
     "12-6",
@@ -1198,9 +1077,9 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "11-7",
+    "12-7",
     "6-3",
-    "5-4"
+    "6-4"
    ],
    "away": [
     "7-13",
@@ -1232,8 +1111,8 @@
     "4-6"
    ],
    "away": [
-    "9-10",
-    "7-3",
+    "9-11",
+    "7-4",
     "2-7"
    ]
   },
@@ -1296,7 +1175,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -105,
     -113
@@ -1348,7 +1227,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     261,
     -324
@@ -1400,7 +1279,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     146,
     -174
@@ -1452,7 +1331,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -224,
     186
@@ -1551,8 +1430,8 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "9-10",
-    "7-3",
+    "9-11",
+    "7-4",
     "2-7"
    ],
    "away": [
@@ -1701,9 +1580,9 @@
     "3-7"
    ],
    "away": [
-    "11-7",
+    "12-7",
     "6-3",
-    "5-4"
+    "6-4"
    ]
   },
   "momios": null
