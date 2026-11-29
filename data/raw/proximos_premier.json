@@ -5,7 +5,7 @@
   "estadio": "Emirates Stadium",
   "local_espn": "Arsenal",
   "visita_espn": "Manchester City",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -18,12 +18,12 @@
    "ou_linea": 2.5,
    "ou": [
     -160,
-    125
+    130
    ],
    "spread": [
     [
      "-0.5",
-     100
+     -105
     ],
     [
      "+0.5",
@@ -226,23 +226,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    300,
-    255,
-    -115
+    295,
+    250,
+    -110
    ],
    "ou_linea": 2.5,
    "ou": [
     -110,
-    -115
+    -120
    ],
    "spread": [
     [
      "+0.5",
-     -115
+     -120
     ],
     [
      "-0.5",
-     -125
+     -120
     ]
    ]
   }
@@ -358,9 +358,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    100,
-    260,
-    255
+    -105,
+    265,
+    265
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -370,11 +370,11 @@
    "spread": [
     [
      "-0.5",
-     -110
+     -115
     ],
     [
      "+0.5",
-     -130
+     -125
     ]
    ]
   }
