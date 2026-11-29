@@ -209,9 +209,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -525,
-    650,
-    1000
+    -500,
+    600,
+    950
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -221,11 +221,11 @@
    "spread": [
     [
      "-2.5",
-     110
+     120
     ],
     [
      "+2.5",
-     -170
+     -185
     ]
    ]
   }
@@ -244,7 +244,7 @@
    "ml": [
     -110,
     320,
-    230
+    220
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -254,11 +254,11 @@
    "spread": [
     [
      "-0.5",
-     -125
+     -120
     ],
     [
      "+0.5",
-     -120
+     -125
     ]
    ]
   }
@@ -292,6 +292,303 @@
     [
      "+0.5",
      -105
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915283",
+  "utc": "2026-12-09T17:45Z",
+  "estadio": "Estadio La Cartuja",
+  "local_espn": "Real Betis",
+  "visita_espn": "Como",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    165,
+    270,
+    140
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    125,
+    -170
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -190
+    ],
+    [
+     "-0.5",
+     125
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915282",
+  "utc": "2026-12-09T17:45Z",
+  "estadio": "Národny Futbalovy Stadión",
+  "local_espn": "Slovan Bratislava",
+  "visita_espn": "Shakhtar Donetsk",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    360,
+    300,
+    -155
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -175,
+    130
+   ],
+   "spread": [
+    [
+     "+0.5",
+     110
+    ],
+    [
+     "-0.5",
+     -170
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915367",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Emirates Stadium",
+  "local_espn": "Arsenal",
+  "visita_espn": "Real Madrid",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    120,
+    285,
+    180
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    130,
+    -180
+   ],
+   "spread": [
+    [
+     "-0.5",
+     105
+    ],
+    [
+     "+0.5",
+     -165
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915368",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Signal Iduna Park",
+  "local_espn": "Borussia Dortmund",
+  "visita_espn": "Internazionale",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    150,
+    275,
+    150
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    105,
+    -145
+   ],
+   "spread": [
+    [
+     "-0.5",
+     130
+    ],
+    [
+     "+0.5",
+     -205
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915281",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Raiffeisen Arena (Linz)",
+  "local_espn": "LASK Linz",
+  "visita_espn": "Fenerbahce",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    170,
+    270,
+    135
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    115,
+    -160
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -185
+    ],
+    [
+     "-0.5",
+     120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915370",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Stade Bollaert-Delelis",
+  "local_espn": "Lens",
+  "visita_espn": "Bodo/Glimt",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    115,
+    285,
+    190
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    -105,
+    -125
+   ],
+   "spread": [
+    [
+     "-0.5",
+     100
+    ],
+    [
+     "+0.5",
+     -155
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915369",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Anfield",
+  "local_espn": "Liverpool",
+  "visita_espn": "FC Porto",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -210,
+    360,
+    475
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    120,
+    -160
+   ],
+   "spread": [
+    [
+     "-1.5",
+     110
+    ],
+    [
+     "+1.5",
+     -170
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915366",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Philips Stadion",
+  "local_espn": "PSV Eindhoven",
+  "visita_espn": "Atlético Madrid",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    220,
+    300,
+    -105
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    -115,
+    -120
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -130
+    ],
+    [
+     "-0.5",
+     -120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401915365",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "MHPArena",
+  "local_espn": "VfB Stuttgart",
+  "visita_espn": "Lille",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "league-phase",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -145,
+    320,
+    310
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    110,
+    -150
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -160
+    ],
+    [
+     "+0.5",
+     105
     ]
    ]
   }

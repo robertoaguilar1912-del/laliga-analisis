@@ -561,7 +561,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
   const reglaDe = (m, k, dec, ev) => !m.reglas ? null : m.reglas.sin_pick ? 'liga' : m.reglas.sin_ancla ? 'ancla' : bajoPin(m, k, dec) ? 'pinnacle' : (m.reglas.gana_max && GANA_K.has(k) && dec >= m.reglas.gana_max - 1e-9) ? 'gana' : (/^U(:|$)/.test(k) && m.reglas.sin_menos) ? (m.reglas.menos_liga ? 'menos_liga' : 'menos')
     : (m.reglas.ev_max && ev != null && ev >= m.reglas.ev_max) ? 'lejos' : null;
   const minus = t => t.charAt(0).toLowerCase() + t.slice(1);
-  const notaRegla = rg => rg ? `<br><b>No es PICK:</b> ${esc(minus(REGLA_TXT[rg]))}` : '';
+  const notaRegla = rg => rg ? `<br><b>Por qué esa regla:</b> ${esc(minus(REGLA_TXT[rg]))}` : '';
   const EXC_MERCADO = 0.02;      // la regla no aplica si tu momio está al menos 2% por encima del precio justo del mercado
   const notaExcepcion = '<br>Este tipo de apuesta normalmente no es PICK en esta liga, pero tu casa paga más que el precio justo del mercado: ahí el valor no lo ve solo el modelo.';
   const otroPick = (m, k, p) => (m.con_momio || []).find(r => r.veredicto === 'PICK' && r.k !== k && famDe(r.k) === famDe(k) && r.p > p);
@@ -761,7 +761,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
     const ev = p * dec - 1, minimo = (1 + VALOR_PIN) / p;
     return ev >= VALOR_PIN
       ? `<br><span class="pill PICK">VALOR</span> <b>Tu momio le gana al precio justo de Pinnacle</b> (justo ${(1 / p).toFixed(2)}, EV <span class="mono">${spct(ev, 1)}</span>)${edadPin(m)}. Es la señal más confiable que tenemos.`
-      : `<br><b>Contra Pinnacle no hay valor</b> (justo ${(1 / p).toFixed(2)}, EV <span class="mono">${spct(ev, 1)}</span>)${edadPin(m)}: para que lo haya, tu casa tendría que pagar ${minimo.toFixed(2)} o más.`;
+      : `<br>Contra Pinnacle: justo ${(1 / p).toFixed(2)}, EV <span class="mono">${spct(ev, 1)}</span>${edadPin(m)}. La etiqueta VALOR (3% o más por encima de Pinnacle) pide ${minimo.toFixed(2)} o más; para el PICK basta menos (ver arriba).`;
   }
   function otrasCasas(m, k) {
     const o = m.otras_casas; if (!o) return '';
@@ -1270,21 +1270,45 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
       // tope de EV (Allsvenskan): con el momio de DraftKings si lo hay (mide lo lejos que está el modelo del mercado), si no con el tuyo
       const rg0 = reglaDe(m, o.k, dec, (pa != null ? pa : o.W) * ((dkm || dec) - 1) - (pa != null ? 1 - pa : o.Lo)), rg = rg0 === 'pinnacle' ? rg0 : rg0 && !(evMk != null && evMk >= EXC_MERCADO) ? rg0 : null;
       const sinPickDK = v => v === 'PICK' && menorQueDK ? 'SKIP' : v === 'PICK' && rg ? 'MAYBE' : v;   // con un momio menor que el de DraftKings nunca es PICK; ni con las reglas de Europa
-      const linMk = () => {
+      // el mismo veredicto para cualquier momio x (para decir desde qué momio sería PICK; 28 nov 2026)
+      const juzgar = x => {
+        const pv = pa != null ? pa : p, evx = pa != null ? pa * x - 1 : o.W * (x - 1) - o.Lo, menor = !!(dkm && x < dkm - 0.005);
+        const evMkx = mk ? (() => { let W = mk.W, Lo = mk.Lo; if (pa != null) { const d = pa - p; W += d; Lo -= d; } return W * (x - 1) - Lo; })() : null;
+        const r0 = reglaDe(m, o.k, x, (pa != null ? pa : o.W) * ((dkm || x) - 1) - (pa != null ? 1 - pa : o.Lo)), r = r0 === 'pinnacle' ? r0 : r0 && !(evMkx != null && evMkx >= EXC_MERCADO) ? r0 : null;
+        const vR = vB(verdictOf(evx, pv)), v0 = vR === 'PICK' && menor ? 'SKIP' : vR === 'PICK' && r ? 'MAYBE' : vR, op = v0 === 'PICK' ? otroPick(m, o.k, pv) : null;
+        return { v: op ? 'MAYBE' : v0, vR, r, op, menor, ev: evx, pv };
+      };
+      const CORTO = { gana: 'aquí "Gana" con momio alto no es PICK', menos: '"Menos de" no es PICK en las primeras 13 semanas', menos_liga: 'en esta liga "Menos de" no es PICK',
+        liga: 'en esta liga el modelo no marca PICK', ancla: 'todavía no hay momios del mercado', lejos: 'el modelo está demasiado lejos del mercado' };
+      const resumen = () => {
+        const J = juzgar(dec);
+        if (J.v === 'PICK') return '<br><b>Es PICK con tu momio.</b>';
+        const pr = refPin(m, o.k), tP = pinMinDe(m, o.k);
+        const por = J.menor ? `${esc(m.casa_momios || 'DraftKings')} paga más (${dkm.toFixed(2)})`
+          : J.vR !== 'PICK' ? (J.pv < 0.30 ? 'el modelo le da menos de 30%' : `el EV es ${spct(J.ev, 1)} y hace falta +5%`)
+          : J.op ? `ya hay PICK en ${esc(J.op.mercado)} en este partido`
+          : J.r === 'pinnacle' && pr ? `tu momio queda ${spct(dec * pr.p - 1, 1)} contra el precio justo de ${pr.prom ? 'las casas' : 'Pinnacle'} (${(1 / pr.p).toFixed(2)}) y lo más que se acepta es ${spct(tP, 0)}`
+          : CORTO[J.r] || 'una regla de la liga (abajo)';
+        let desde = null;
+        if (!J.op && !['liga', 'ancla'].includes(J.r) && J.pv >= 0.30)
+          for (let c = Math.round(dec * 100) + 1, fin = Math.round(Math.min(Math.max(dec * 2, dec + 1), dec + 10) * 100); c <= fin; c++) if (juzgar(c / 100).v === 'PICK') { desde = c / 100; break; }
+        return `<br><b>No es PICK con ${dec.toFixed(2)}: ${por}.</b> ${desde ? `Con <b>${desde.toFixed(2)} o más</b> sí sería PICK.` : 'No llega a PICK aunque tu casa pague más.'}`;
+      };
+      const linMk = (vF) => {
         if (!mk) return peorQueDK;
         let W = mk.W, Lo = mk.Lo;
         if (pa != null) { const extra = pa - p; W += extra; Lo -= extra; }     // el pago anticipado suma lo mismo que en el modelo
         const pm = W / Math.max(W + Lo, 1e-12), evM = W * (dec - 1) - Lo, ambos = evM >= 0 && (pa != null ? pa * dec - 1 : ev) >= 0;
         return `<br>Mercado (${esc(m.casa_momios || 'casa')} sin margen${pa != null ? ', con pago anticipado' : ''}): <span class="mono">${pct(pm, 1)}</span> · justo <span class="mono">${(1 / pm).toFixed(2)}</span> · EV <span class="mono">${spct(evM, 1)}</span>. `
-          + (ambos ? '<b>El modelo y el mercado ven valor: es la mejor señal.</b>' : evM >= 0 ? 'Tu casa paga más que el mercado aunque el modelo no lo vea: eso sí es valor.' : (pa != null ? pa * dec - 1 : ev) >= 0 ? juicioMercado(evM, o.k) : '') + peorQueDK;
+          + (ambos ? (vF === 'PICK' ? '<b>El modelo y el mercado ven valor: es la mejor señal.</b>' : 'El modelo y el mercado ven valor.') : evM >= 0 ? 'Tu casa paga más que el mercado aunque el modelo no lo vea: eso sí es valor.' : (pa != null ? pa * dec - 1 : ev) >= 0 ? juicioMercado(evM, o.k) : '') + peorQueDK;
       };
       if (pa != null) {          // la casa paga si se pone 2 arriba: esa es la probabilidad que cuenta
         const evPA = pa * dec - 1, vR = vB(verdictOf(evPA, pa), o.k), v0 = sinPickDK(vR), op = v0 === 'PICK' ? otroPick(m, o.k, pa) : null, v = op ? 'MAYBE' : v0;
-        out.innerHTML = `<span class="pill ${v}">${v}</span> ${esc(o.n)} con pago anticipado: modelo <span class="mono">${pct(pa, 1)}</span> (sin él ${pct(p, 1)}) · tu momio ${dec.toFixed(2)} implica <span class="mono">${pct(1 / dec, 1)}</span> · justo <span class="mono">${(1 / pa).toFixed(2)}</span> · EV <span class="mono">${spct(evPA, 1)}</span> (sin pago anticipado ${spct(ev, 1)})${linMk()}${valorPinnacle(m, o.k, dec)}${otrasCasas(m, o.k)}${notaOtro(op)}${vR === 'PICK' && rg && !menorQueDK ? notaRegla(rg) : ''}${vR === 'PICK' && rg0 && !rg ? notaExcepcion : ''}${avisoBajas(o.k)}`;
+        out.innerHTML = `<span class="pill ${v}">${v}</span> ${esc(o.n)} con pago anticipado: modelo <span class="mono">${pct(pa, 1)}</span> (sin él ${pct(p, 1)}) · tu momio ${dec.toFixed(2)} implica <span class="mono">${pct(1 / dec, 1)}</span> · justo <span class="mono">${(1 / pa).toFixed(2)}</span> · EV <span class="mono">${spct(evPA, 1)}</span> (sin pago anticipado ${spct(ev, 1)})${resumen()}${linMk(v)}${valorPinnacle(m, o.k, dec)}${otrasCasas(m, o.k)}${notaOtro(op)}${vR === 'PICK' && rg && !menorQueDK ? notaRegla(rg) : ''}${vR === 'PICK' && rg0 && !rg ? notaExcepcion : ''}${avisoBajas(o.k)}`;
         return { o, p: pa, push, dec, pa: true };
       }
       const vR = vB(verdictOf(ev, p), o.k), v0 = sinPickDK(vR), op = v0 === 'PICK' ? otroPick(m, o.k, p) : null, v = op ? 'MAYBE' : v0;
-      out.innerHTML = `<span class="pill ${v}">${v}</span> ${esc(o.n)}: modelo <span class="mono">${pct(p, 1)}</span>${nula} · tu momio ${dec.toFixed(2)} implica <span class="mono">${pct(1 / dec, 1)}</span> · justo <span class="mono">${just}</span> · EV <span class="mono">${spct(ev, 1)}</span>${linMk()}${valorPinnacle(m, o.k, dec)}${otrasCasas(m, o.k)}${notaOtro(op)}${vR === 'PICK' && rg && !menorQueDK ? notaRegla(rg) : ''}${vR === 'PICK' && rg0 && !rg ? notaExcepcion : ''}${avisoBajas(o.k)}`;
+      out.innerHTML = `<span class="pill ${v}">${v}</span> ${esc(o.n)}: modelo <span class="mono">${pct(p, 1)}</span>${nula} · tu momio ${dec.toFixed(2)} implica <span class="mono">${pct(1 / dec, 1)}</span> · justo <span class="mono">${just}</span> · EV <span class="mono">${spct(ev, 1)}</span>${resumen()}${linMk(v)}${valorPinnacle(m, o.k, dec)}${otrasCasas(m, o.k)}${notaOtro(op)}${vR === 'PICK' && rg && !menorQueDK ? notaRegla(rg) : ''}${vR === 'PICK' && rg0 && !rg ? notaExcepcion : ''}${avisoBajas(o.k)}`;
       return { o, p, push, dec };
     };
     const monto = $('#calc-monto', el), save = $('#calc-save', el), msg = $('.calc-msg', el);

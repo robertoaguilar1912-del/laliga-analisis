@@ -151,7 +151,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    110,
+    240,
+    225
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -140,
+    -105
+   ],
+   "spread": [
+    [
+     "-0.5",
+     100
+    ],
+    [
+     "+0.5",
+     -150
+    ]
+   ]
+  }
  },
  {
   "id": "401882291",
@@ -206,7 +228,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    100,
+    205,
+    300
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    130,
+    -190
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -110
+    ],
+    [
+     "+0.5",
+     -135
+    ]
+   ]
+  }
  },
  {
   "id": "401883302",
@@ -284,5 +328,56 @@
   "tipo": "regular-season",
   "neutral": false,
   "momios": null
+ },
+ {
+  "id": "401883120",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Nou Estadi Castalia",
+  "local_espn": "Castellón",
+  "visita_espn": "Eibar",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401883122",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Estadi de la FAF d'Encamp",
+  "local_espn": "FC Andorra",
+  "visita_espn": "Mallorca",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401883142",
+  "utc": "2026-12-09T20:00Z",
+  "estadio": "Nuevo Estadio de Los Cármenes",
+  "local_espn": "Granada",
+  "visita_espn": "Tenerife",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
  }
 ]
