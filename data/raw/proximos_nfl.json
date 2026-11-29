@@ -14,6 +14,20 @@
   "momios": null
  },
  {
+  "id": "401873088",
+  "utc": "2026-11-29T18:00Z",
+  "estadio": "Lucas Oil Stadium",
+  "local_espn": "Indianapolis Colts",
+  "visita_espn": "New York Giants",
+  "local_abbr": "IND",
+  "visita_abbr": "NYG",
+  "neutral": false,
+  "estado": "STATUS_IN_PROGRESS",
+  "semana": 12,
+  "tipo": "regular-season",
+  "momios": null
+ },
+ {
   "id": "401873089",
   "utc": "2026-11-29T18:00Z",
   "estadio": "Hard Rock Stadium",
@@ -63,20 +77,6 @@
   "visita_espn": "Baltimore Ravens",
   "local_abbr": "HOU",
   "visita_abbr": "BAL",
-  "neutral": false,
-  "estado": "STATUS_IN_PROGRESS",
-  "semana": 12,
-  "tipo": "regular-season",
-  "momios": null
- },
- {
-  "id": "401873088",
-  "utc": "2026-11-29T18:00Z",
-  "estadio": "Lucas Oil Stadium",
-  "local_espn": "Indianapolis Colts",
-  "visita_espn": "New York Giants",
-  "local_abbr": "IND",
-  "visita_abbr": "NYG",
   "neutral": false,
   "estado": "STATUS_IN_PROGRESS",
   "semana": 12,
@@ -172,7 +172,7 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    101,
+    102,
     -120
    ],
    "ml_abre": [
@@ -209,8 +209,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -253,
-    209
+    -254,
+    210
    ],
    "ml_abre": [
     -130,
@@ -218,7 +218,7 @@
    ],
    "spread": [
     -6.0,
-    -110,
+    -109,
     6.0,
     -110
    ],
