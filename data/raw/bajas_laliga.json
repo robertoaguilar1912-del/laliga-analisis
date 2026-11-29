@@ -1,7 +1,7 @@
 {
 "401882794": {
 "fotmob": 5868143,
-"visto": "2026-11-29T16:20+00:00",
+"visto": "2026-11-29T16:25+00:00",
 "xi": "standard",
 "local": {
 "faltan": [
@@ -92,10 +92,19 @@
 },
 "401882795": {
 "fotmob": 5868142,
-"visto": "2026-11-29T16:20+00:00",
+"visto": "2026-11-29T16:25+00:00",
 "xi": "predicted",
 "local": {
 "faltan": [
+{
+"nombre": "Yoel Lago",
+"tipo": "Sanción",
+"regreso": "hasta el 29 de noviembre",
+"duda": false,
+"valor": 9698233.0,
+"titular": false,
+"importante": true
+},
 {
 "nombre": "Miguel Román",
 "tipo": "Lesión",
@@ -104,15 +113,6 @@
 "valor": 16247709.0,
 "titular": false,
 "importante": true
-},
-{
-"nombre": "Yoel Lago",
-"tipo": "Sanción",
-"regreso": "hasta el 29 de noviembre",
-"duda": false,
-"valor": 9698233.0,
-"titular": false,
-"importante": false
 },
 {
 "nombre": "Abdoulaye Faye",
@@ -133,9 +133,9 @@
 "importante": false
 }
 ],
-"valor_xi": 109353355.0,
-"perdida": 0.0,
-"perdida_duda": 0.14857988582060422
+"valor_xi": 90953543.0,
+"perdida": 0.10662842457934817,
+"perdida_duda": 0.17863745011010732
 },
 "visita": {
 "faltan": [
@@ -155,7 +155,7 @@
 "duda": false,
 "valor": 18089620.0,
 "titular": false,
-"importante": false
+"importante": true
 },
 {
 "nombre": "Alassane Diatta",
@@ -167,8 +167,8 @@
 "importante": false
 }
 ],
-"valor_xi": 253797419.0,
-"perdida": 0.08248281673817967,
+"valor_xi": 204950841.0,
+"perdida": 0.19040441995551508,
 "perdida_duda": 0.0
 }
 },
