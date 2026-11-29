@@ -1,34 +1,5 @@
 [
  {
-  "id": "401910047",
-  "utc": "2026-11-28T23:00Z",
-  "fecha": "2026-11-28",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "CHA",
-  "visita": "BKN",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Charlotte Hornets",
-  "visita_espn": "Brooklyn Nets",
-  "revisado": false,
-  "estadio": "Spectrum Center",
-  "records": {
-   "home": [
-    "4-13",
-    "3-6",
-    "1-7"
-   ],
-   "away": [
-    "4-14",
-    "1-6",
-    "3-8"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910048",
   "utc": "2026-11-29T01:00Z",
   "fecha": "2026-11-28",
@@ -96,10 +67,10 @@
   "visita": "PHI",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Houston Rockets",
   "visita_espn": "Philadelphia 76ers",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Toyota Center (Houston)",
   "records": {
    "home": [
@@ -113,30 +84,7 @@
     "8-1"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -620,
-    453
-   ],
-   "ml_abre": [
-    -486,
-    373
-   ],
-   "spread": [
-    -13.5,
-    -110,
-    13.5,
-    -110
-   ],
-   "spread_abre": -11.5,
-   "total": [
-    222.5,
-    -107,
-    -113
-   ],
-   "total_abre": 220.5
-  }
+  "momios": null
  },
  {
   "id": "401910054",
@@ -373,7 +321,30 @@
     "7-4"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -195,
+    163
+   ],
+   "ml_abre": [
+    -195,
+    163
+   ],
+   "spread": [
+    -5.5,
+    -110,
+    5.5,
+    -110
+   ],
+   "spread_abre": -5.5,
+   "total": [
+    208.5,
+    -110,
+    -110
+   ],
+   "total_abre": 208.5
+  }
  },
  {
   "id": "401910056",
@@ -558,7 +529,30 @@
     "0-9"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -144,
+    121
+   ],
+   "ml_abre": [
+    -144,
+    121
+   ],
+   "spread": [
+    -2.5,
+    -105,
+    2.5,
+    -115
+   ],
+   "spread_abre": -2.5,
+   "total": [
+    216.5,
+    -110,
+    -110
+   ],
+   "total_abre": 216.5
+  }
  },
  {
   "id": "401910060",
@@ -606,8 +600,8 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "4-13",
-    "3-6",
+    "4-14",
+    "3-7",
     "1-7"
    ],
    "away": [
@@ -664,9 +658,9 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "4-14",
+    "5-14",
     "1-6",
-    "3-8"
+    "4-8"
    ],
    "away": [
     "10-9",
@@ -1104,8 +1098,8 @@
     "6-5"
    ],
    "away": [
-    "4-13",
-    "3-6",
+    "4-14",
+    "3-7",
     "1-7"
    ]
   },
@@ -1220,9 +1214,9 @@
     "4-7"
    ],
    "away": [
-    "4-14",
+    "5-14",
     "1-6",
-    "3-8"
+    "4-8"
    ]
   },
   "momios": null
@@ -1892,8 +1886,8 @@
     "4-4"
    ],
    "away": [
-    "4-13",
-    "3-6",
+    "4-14",
+    "3-7",
     "1-7"
    ]
   },
@@ -1921,9 +1915,9 @@
     "4-6"
    ],
    "away": [
-    "4-14",
+    "5-14",
     "1-6",
-    "3-8"
+    "4-8"
    ]
   },
   "momios": null

@@ -154,15 +154,31 @@
   "estadio": "BMO Stadium",
   "local_espn": "LAFC",
   "visita_espn": "St. Louis CITY SC",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "western-conference-playoffs---round-one",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
-   "ou_linea": null,
-   "ou": null,
-   "spread": []
+   "ml": [
+    -175,
+    310,
+    400
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -165,
+    130
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -185
+    ],
+    [
+     "+0.5",
+     130
+    ]
+   ]
   },
   "alineaciones": {
    "LAFC": [
