@@ -10823,7 +10823,9 @@
   "retirado": "2026-11-25T14:26+00:00",
   "p_fin": 0.5427,
   "momio_fin": "1.95",
-  "motivo": "regla"
+  "motivo": "regla",
+  "pin_c": 0.4642,
+  "pin_m": 2.09
  },
  {
   "id": "401880128",
@@ -10840,7 +10842,9 @@
   "visto": "2026-11-29T11:28+00:00",
   "ultimo": "2026-11-29T11:28+00:00",
   "retirado": "2026-11-29T11:32+00:00",
-  "motivo": "línea"
+  "motivo": "línea",
+  "pin_c": 0.4242,
+  "pin_m": 2.28
  },
  {
   "id": "401885041",
@@ -10855,7 +10859,11 @@
   "ev": 0.075,
   "casa": "DraftKings",
   "visto": "2026-11-29T10:30+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T11:56+00:00",
+  "retirado": "2026-11-29T12:01+00:00",
+  "p_fin": 0.4787,
+  "momio_fin": "2.10",
+  "motivo": "probabilidad"
  },
  {
   "id": "401885042",
@@ -10877,6 +10885,36 @@
   "motivo": "regla"
  },
  {
+  "id": "401842891",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "Malmö FF",
+  "visita": "IF Brommapojkarna",
+  "k": "H2:+1.5",
+  "mercado": "Hándicap IF Brommapojkarna +1.5",
+  "p": 0.6908,
+  "momio": "1.59",
+  "ev": 0.0984,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401842891",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "Malmö FF",
+  "visita": "IF Brommapojkarna",
+  "k": "U:3.5",
+  "mercado": "Menos de 3.5 goles",
+  "p": 0.6886,
+  "momio": "1.62",
+  "ev": 0.119,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
   "id": "401842892",
   "liga": "suecia",
   "utc": "2026-11-29T14:00Z",
@@ -10893,7 +10931,128 @@
   "retirado": "2026-11-24T04:50+00:00",
   "p_fin": 0.3309,
   "momio_fin": "3.80",
-  "motivo": "regla"
+  "motivo": "regla",
+  "reemplazado": "Hándicap AIK +0.5"
+ },
+ {
+  "id": "401842892",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "Kalmar FF",
+  "visita": "AIK",
+  "k": "H2:+0.5",
+  "mercado": "Hándicap AIK +0.5",
+  "p": 0.5826,
+  "momio": "1.87",
+  "ev": 0.0895,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401842892",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "Kalmar FF",
+  "visita": "AIK",
+  "k": "U:3.5",
+  "mercado": "Menos de 3.5 goles",
+  "p": 0.6889,
+  "momio": "1.61",
+  "ev": 0.1064,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401842893",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "IFK Göteborg",
+  "visita": "IK Sirius",
+  "k": "H1:+0.5",
+  "mercado": "Hándicap IFK Göteborg +0.5",
+  "p": 0.5901,
+  "momio": "1.91",
+  "ev": 0.1271,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401842893",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "IFK Göteborg",
+  "visita": "IK Sirius",
+  "k": "U:2.5",
+  "mercado": "Menos de 2.5 goles",
+  "p": 0.4667,
+  "momio": "2.25",
+  "ev": 0.0501,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401842894",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "Halmstads BK",
+  "visita": "Mjällby AIF",
+  "k": "U:2.5",
+  "mercado": "Menos de 2.5 goles",
+  "p": 0.5522,
+  "momio": "2.00",
+  "ev": 0.1044,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401842896",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "Djurgården",
+  "visita": "BK Häcken",
+  "k": "1",
+  "mercado": "Gana Djurgården",
+  "p": 0.5059,
+  "momio": "2.30",
+  "ev": 0.1635,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401842896",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "Djurgården",
+  "visita": "BK Häcken",
+  "k": "U:3.5",
+  "mercado": "Menos de 3.5 goles",
+  "p": 0.6731,
+  "momio": "1.57",
+  "ev": 0.0577,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401842897",
+  "liga": "suecia",
+  "utc": "2026-11-29T14:00Z",
+  "local": "Västerås SK",
+  "visita": "Hammarby IF",
+  "k": "U:3.5",
+  "mercado": "Menos de 3.5 goles",
+  "p": 0.663,
+  "momio": "1.71",
+  "ev": 0.1366,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401879224",
@@ -11118,7 +11277,7 @@
   "ev": 0.06,
   "casa": "Draft Kings",
   "visto": "2026-11-23T00:29+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401841332",
@@ -11325,7 +11484,7 @@
   "ev": 0.0915,
   "casa": "DraftKings",
   "visto": "2026-11-29T01:42+00:00",
-  "ultimo": "2026-11-29T11:56+00:00",
+  "ultimo": "2026-11-29T12:01+00:00",
   "revisar": "bajas"
  },
  {
@@ -11341,7 +11500,7 @@
   "ev": 0.0696,
   "casa": "DraftKings",
   "visto": "2026-11-29T01:42+00:00",
-  "ultimo": "2026-11-29T11:56+00:00",
+  "ultimo": "2026-11-29T12:01+00:00",
   "temprano": 11.5,
   "revisar": "bajas"
  },
@@ -11377,7 +11536,7 @@
   "ev": 0.0851,
   "casa": "DraftKings",
   "visto": "2026-11-25T20:30+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401932000",
@@ -11524,7 +11683,7 @@
   "ev": 0.0777,
   "casa": "DraftKings",
   "visto": "2026-11-27T18:26+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401936042",
@@ -11539,7 +11698,7 @@
   "ev": 0.0711,
   "casa": "DraftKings",
   "visto": "2026-11-29T06:05+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401884718",
@@ -11741,7 +11900,37 @@
   "ev": 0.0577,
   "casa": "DraftKings",
   "visto": "2026-11-28T11:04+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401876379",
+  "liga": "ligue1",
+  "utc": "2026-12-05T19:45Z",
+  "local": "Strasbourg",
+  "visita": "Lorient",
+  "k": "H1:-0.5",
+  "mercado": "Hándicap Strasbourg -0.5",
+  "p": 0.5426,
+  "momio": "1.95",
+  "ev": 0.0581,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
+ },
+ {
+  "id": "401876385",
+  "liga": "ligue1",
+  "utc": "2026-12-05T19:45Z",
+  "local": "Lens",
+  "visita": "Le Havre AC",
+  "k": "O:3.5",
+  "mercado": "Más de 3.5 goles",
+  "p": 0.4627,
+  "momio": "2.30",
+  "ev": 0.0642,
+  "casa": "DraftKings",
+  "visto": "2026-11-29T12:01+00:00",
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401882783",
@@ -11756,7 +11945,7 @@
   "ev": 0.1678,
   "casa": "DraftKings",
   "visto": "2026-11-26T14:29+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401882783",
@@ -11771,7 +11960,7 @@
   "ev": 0.1005,
   "casa": "DraftKings",
   "visto": "2026-11-26T14:29+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401883095",
@@ -11786,7 +11975,7 @@
   "ev": 0.0697,
   "casa": "DraftKings",
   "visto": "2026-11-29T01:02+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401892131",
@@ -11839,7 +12028,7 @@
   "ev": 0.0528,
   "casa": "DraftKings",
   "visto": "2026-11-26T02:36+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401882785",
@@ -11854,7 +12043,7 @@
   "ev": 0.0947,
   "casa": "DraftKings",
   "visto": "2026-11-26T14:29+00:00",
-  "ultimo": "2026-11-29T11:56+00:00"
+  "ultimo": "2026-11-29T12:01+00:00"
  },
  {
   "id": "401882784",
