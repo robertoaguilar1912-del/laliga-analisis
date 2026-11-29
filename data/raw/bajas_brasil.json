@@ -1,7 +1,7 @@
 {
 "401841333": {
 "fotmob": 5103731,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -74,7 +74,7 @@
 },
 "401841332": {
 "fotmob": 5103732,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -192,7 +192,7 @@
 },
 "401841334": {
 "fotmob": 5103727,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -256,7 +256,7 @@
 },
 "401841331": {
 "fotmob": 5103730,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -356,7 +356,7 @@
 },
 "401841330": {
 "fotmob": 5103728,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -411,7 +411,7 @@
 },
 "401841328": {
 "fotmob": 5103729,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -547,7 +547,7 @@
 },
 "401841338": {
 "fotmob": 5103741,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -629,7 +629,7 @@
 },
 "401841339": {
 "fotmob": 5103742,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -643,7 +643,7 @@
 "importante": false
 }
 ],
-"valor_xi": 77769428.0,
+"valor_xi": 85795398.0,
 "perdida": 0.0,
 "perdida_duda": 0.0
 },
@@ -666,15 +666,6 @@
 "valor": 4773255.0,
 "titular": false,
 "importante": true
-},
-{
-"nombre": "Alan Franco",
-"tipo": "Lesión",
-"regreso": "1-2 semanas",
-"duda": false,
-"valor": 2659355.0,
-"titular": false,
-"importante": false
 }
 ],
 "valor_xi": 47458284.0,
@@ -684,10 +675,19 @@
 },
 "401841340": {
 "fotmob": 5103739,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
+{
+"nombre": "Otávio",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 22505145.0,
+"titular": true,
+"importante": true
+},
 {
 "nombre": "Keny Arroyo",
 "tipo": "Lesión",
@@ -695,6 +695,15 @@
 "duda": false,
 "valor": 15766375.0,
 "titular": false,
+"importante": true
+},
+{
+"nombre": "Jonathan Jesus",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 15444255.0,
+"titular": true,
 "importante": true
 },
 {
@@ -753,7 +762,7 @@
 }
 ],
 "valor_xi": 123946973.0,
-"perdida": 0.12720258202675108,
+"perdida": 0.4333770619795612,
 "perdida_duda": 0.0
 },
 "visita": {
@@ -820,26 +829,53 @@
 },
 "401841341": {
 "fotmob": 5103734,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
 {
 "nombre": "Gonzalo Plata",
 "tipo": "Lesión",
-"regreso": "en duda",
-"duda": true,
+"regreso": "mediados de diciembre",
+"duda": false,
 "valor": 10419778.0,
 "titular": true,
 "importante": true
+},
+{
+"nombre": "Léo Pereira",
+"tipo": "Lesión",
+"regreso": "1-2 semanas",
+"duda": false,
+"valor": 8927101.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "Bruno Henrique",
+"tipo": "Lesión",
+"regreso": "una semana",
+"duda": false,
+"valor": 899114.0,
+"titular": false,
+"importante": false
 }
 ],
 "valor_xi": 113689668.0,
-"perdida": 0.0,
-"perdida_duda": 0.09165105486982335
+"perdida": 0.09165105486982335,
+"perdida_duda": 0.0
 },
 "visita": {
 "faltan": [
+{
+"nombre": "Camilo",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 1526691.0,
+"titular": true,
+"importante": true
+},
 {
 "nombre": "Maurício Garcez",
 "tipo": "Lesión",
@@ -847,6 +883,15 @@
 "duda": false,
 "valor": 765026.0,
 "titular": false,
+"importante": true
+},
+{
+"nombre": "Bruno Pacheco",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 326695.0,
+"titular": true,
 "importante": true
 },
 {
@@ -869,29 +914,29 @@
 }
 ],
 "valor_xi": 5883968.0,
-"perdida": 0.1300187220596713,
+"perdida": 0.44500785864233117,
 "perdida_duda": 0.17966804034284348
 }
 },
 "401841347": {
 "fotmob": 5103740,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
 {
 "nombre": "Juan Nardoni",
 "tipo": "Lesión",
-"regreso": "en duda",
-"duda": true,
+"regreso": "una semana",
+"duda": false,
 "valor": 8892699.0,
 "titular": false,
 "importante": true
 }
 ],
 "valor_xi": 25353950.0,
-"perdida": 0.0,
-"perdida_duda": 0.3507421526034405
+"perdida": 0.3507421526034405,
+"perdida_duda": 0.0
 },
 "visita": {
 "faltan": [
@@ -912,7 +957,7 @@
 },
 "401841343": {
 "fotmob": 5103737,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -923,7 +968,7 @@
 "duda": false,
 "valor": 6951946.0,
 "titular": false,
-"importante": true
+"importante": false
 },
 {
 "nombre": "Jefté",
@@ -932,11 +977,11 @@
 "duda": false,
 "valor": 4948392.0,
 "titular": false,
-"importante": true
+"importante": false
 }
 ],
-"valor_xi": 14316055.0,
-"perdida": 0.8312581922883084,
+"valor_xi": 113516637.0,
+"perdida": 0.0,
 "perdida_duda": 0.0
 },
 "visita": {
@@ -967,7 +1012,7 @@
 },
 "401841344": {
 "fotmob": 5103738,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -1006,6 +1051,33 @@
 "importante": true
 },
 {
+"nombre": "Rodrigo Castillo",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 5997861.0,
+"titular": true,
+"importante": true
+},
+{
+"nombre": "Luciano Acosta",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 3650366.0,
+"titular": true,
+"importante": true
+},
+{
+"nombre": "Samuel Xavier",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 759531.0,
+"titular": false,
+"importante": false
+},
+{
 "nombre": "Alisson",
 "tipo": "Lesión",
 "regreso": "finales de noviembre",
@@ -1013,19 +1085,37 @@
 "valor": 714140.0,
 "titular": false,
 "importante": false
+},
+{
+"nombre": "Riquelme",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 0.0,
+"titular": false,
+"importante": false
 }
 ],
 "valor_xi": 67475606.0,
-"perdida": 0.20053589440901057,
+"perdida": 0.34352426564349786,
 "perdida_duda": 0.0
 }
 },
 "401841345": {
 "fotmob": 5103743,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
+{
+"nombre": "Duplexe Tchamba",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 652547.0,
+"titular": true,
+"importante": true
+},
 {
 "nombre": "Matheus Felipe",
 "tipo": "Lesión",
@@ -1034,10 +1124,19 @@
 "valor": 604489.0,
 "titular": false,
 "importante": true
+},
+{
+"nombre": "Edson Fernando",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 290385.0,
+"titular": true,
+"importante": true
 }
 ],
 "valor_xi": 8117722.0,
-"perdida": 0.07446534877641782,
+"perdida": 0.19062256628152577,
 "perdida_duda": 0.0
 },
 "visita": {
@@ -1077,7 +1176,7 @@
 },
 "401841346": {
 "fotmob": 5103736,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -1100,15 +1199,6 @@
 "importante": true
 },
 {
-"nombre": "Lucas Veríssimo",
-"tipo": "Lesión",
-"regreso": "en duda",
-"duda": true,
-"valor": 2213041.0,
-"titular": false,
-"importante": true
-},
-{
 "nombre": "Vinicius Lira",
 "tipo": "Lesión",
 "regreso": "el resto de la temporada",
@@ -1120,7 +1210,7 @@
 ],
 "valor_xi": 30368746.0,
 "perdida": 0.6854181927696323,
-"perdida_duda": 0.07287232077346888
+"perdida_duda": 0.0
 },
 "visita": {
 "faltan": [
@@ -1131,7 +1221,7 @@
 "duda": false,
 "valor": 4064437.0,
 "titular": false,
-"importante": true
+"importante": false
 },
 {
 "nombre": "Marçal",
@@ -1139,18 +1229,18 @@
 "regreso": "hasta el 3 de diciembre",
 "duda": false,
 "valor": 296188.0,
-"titular": true,
-"importante": true
+"titular": false,
+"importante": false
 }
 ],
-"valor_xi": 41828722.0,
-"perdida": 0.10424953934762816,
+"valor_xi": 95632700.0,
+"perdida": 0.0,
 "perdida_duda": 0.0
 }
 },
 "401841342": {
 "fotmob": 5103735,
-"visto": "2026-11-29T06:01+00:00",
+"visto": "2026-11-29T12:07+00:00",
 "xi": "lastStarting11",
 "local": {
 "faltan": [
@@ -1164,6 +1254,15 @@
 "importante": true
 },
 {
+"nombre": "Facundo Colidio",
+"tipo": "Lesión",
+"regreso": "1-2 semanas",
+"duda": false,
+"valor": 7014284.0,
+"titular": true,
+"importante": true
+},
+{
 "nombre": "Carlos Cuesta",
 "tipo": "Lesión",
 "regreso": "principios de diciembre",
@@ -1173,11 +1272,20 @@
 "importante": false
 },
 {
-"nombre": "Nuno Moreira",
+"nombre": "Alan Saldivia",
 "tipo": "Lesión",
-"regreso": "principios de diciembre",
+"regreso": "1-2 semanas",
 "duda": false,
-"valor": 6227910.0,
+"valor": 1184441.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "David",
+"tipo": "Sanción",
+"regreso": "hasta el 3 de diciembre",
+"duda": false,
+"valor": 1165452.0,
 "titular": false,
 "importante": false
 },
@@ -1192,7 +1300,7 @@
 }
 ],
 "valor_xi": 90808364.0,
-"perdida": 0.10018743427642855,
+"perdida": 0.17743014288859998,
 "perdida_duda": 0.0
 },
 "visita": {
