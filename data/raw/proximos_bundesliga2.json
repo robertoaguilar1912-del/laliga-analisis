@@ -11,23 +11,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -175,
-    360,
-    380
+    -195,
+    380,
+    425
    ],
    "ou_linea": 3.5,
    "ou": [
-    -105,
+    -110,
     -125
    ],
    "spread": [
     [
      "-1.5",
-     135
+     120
     ],
     [
      "+1.5",
-     -185
+     -170
     ]
    ]
   }
@@ -206,7 +206,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-german-2-bundesliga",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    175,
+    265,
+    125
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    105,
+    -155
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -175
+    ],
+    [
+     "-0.5",
+     115
+    ]
+   ]
+  }
  },
  {
   "id": "401885037",
