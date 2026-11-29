@@ -75,6 +75,21 @@ CONF_DE = {t: CONF_DE_DIV[d] for t, d in DIV_DE.items()}
 TIPO = {2: 'Temporada regular', 3: 'Playoffs', 5: 'Play-in'}
 
 
+# Ganador y spread del mismo equipo, los dos PICK: queda el spread (28 nov 2026, pedido de Roberto: el ganador suele pagar
+# 1.20-1.40 y el spread ~1.90). Prueba sin mirar al futuro 2023-24 a 2026-27 al momio de cierre (scratchpad nba_hcap/), 81
+# juegos con EV de +5% o más en los dos: ganador +9.3% (+7.6 u), spread +15.7% (+12.7 u); diferencia +6.3% ± 15.1% por
+# juego, mejor en 3 de 4 temporadas (2023-24 −20.6% -> −1.0%, 2024-25 +20.3% -> +27.6%, 2025-26 +20.9% -> +11.7%,
+# 2026-27 +37.2% -> +43.3%). Con el ganador a menos de 1.45 (15 juegos): +14.9% -> +20.4%. Antes quedaba el más probable.
+def preferir_spread(con):
+    for ml in con:
+        if ml['k'] in ('ML1', 'ML2') and ml.get('veredicto') == 'PICK':
+            sp = [r for r in con if r['k'].startswith(f"H{ml['k'][2]}:") and r.get('veredicto') == 'PICK']
+            if sp:
+                ml['veredicto'] = 'MAYBE'
+                ml['otro_pick'] = max(sp, key=lambda r: r['ev'])['mercado']
+    return con
+
+
 def temporada_nba(f=None):
     """Año con que ESPN nombra la temporada (2027 = 2026-27)."""
     f = f or ahora()
@@ -1114,6 +1129,7 @@ def analizar():
                         d_ = float(r['momio']); pe = TEMPRANO_P * (1 - r.get('empate', 0))
                         r['p'], r['ev'], r['justo'] = TEMPRANO_P, pe * (d_ - 1) - (1 - TEMPRANO_P) * (1 - r.get('empate', 0)), fair(TEMPRANO_P)
                         r['veredicto'] = 'REVISAR' if alerta else 'PICK'
+        preferir_spread(con)               # ganador y spread del mismo equipo con valor: queda el spread
         un_pick_por_familia(con)           # un solo PICK de ganador/spread y uno de total por juego (ver picks.py)
         otras = oddsapi.para_juego('nba', e)     # Pinnacle y el promedio de varias casas (The Odds API), si hay
         oddsapi.enriquecer(con, otras)
