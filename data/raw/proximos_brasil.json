@@ -5,7 +5,7 @@
   "estadio": "Couto Pereira",
   "local_espn": "Coritiba",
   "visita_espn": "Flamengo",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-brasileiro-serie-a",
   "neutral": false,
   "momios": {
@@ -328,6 +328,122 @@
      120
     ]
    ]
+  },
+  "alineaciones": {
+   "Corinthians": [
+    [
+     "257051",
+     "Hugo Souza",
+     "G"
+    ],
+    [
+     "195756",
+     "Fabrizio Angileri",
+     "D"
+    ],
+    [
+     "168981",
+     "Gustavo Henrique",
+     "D"
+    ],
+    [
+     "194090",
+     "André Ramalho",
+     "D"
+    ],
+    [
+     "272533",
+     "Mateuzinho",
+     "D"
+    ],
+    [
+     "347456",
+     "Kaio",
+     "M"
+    ],
+    [
+     "338898",
+     "Breno Bidon",
+     "M"
+    ],
+    [
+     "148189",
+     "André Carrillo",
+     "M"
+    ],
+    [
+     "159255",
+     "Memphis Depay",
+     "M"
+    ],
+    [
+     "287774",
+     "Matheus Bidu",
+     "M"
+    ],
+    [
+     "266666",
+     "Yuri Alberto",
+     "F"
+    ]
+   ],
+   "Grêmio": [
+    [
+     "198983",
+     "Weverton",
+     "G"
+    ],
+    [
+     "199101",
+     "Fabián Balbuena",
+     "CD"
+    ],
+    [
+     "383983",
+     "Wallace",
+     "CD-L"
+    ],
+    [
+     "314603",
+     "Gustavo Martins",
+     "CD-R"
+    ],
+    [
+     "238449",
+     "Mathías Villasanti",
+     "CM-L"
+    ],
+    [
+     "213879",
+     "Dodi",
+     "CM-R"
+    ],
+    [
+     "229121",
+     "Marlon",
+     "LM"
+    ],
+    [
+     "213260",
+     "João Pedro",
+     "RM"
+    ],
+    [
+     "252576",
+     "Carlos Vinícius",
+     "F"
+    ],
+    [
+     "269079",
+     "Francis Amuzu",
+     "CF-L"
+    ],
+    [
+     "24388",
+     "Cristian Pavón",
+     "CF-R"
+    ]
+   ]
   }
  },
  {
@@ -491,9 +607,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -105,
+    100,
     240,
-    290
+    275
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -503,11 +619,11 @@
    "spread": [
     [
      "-0.5",
-     -115
+     -110
     ],
     [
      "+0.5",
-     -125
+     -130
     ]
    ]
   }
@@ -609,7 +725,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-brasileiro-serie-a",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    115,
+    270,
+    190
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -170,
+    120
+   ],
+   "spread": [
+    [
+     "-0.5",
+     105
+    ],
+    [
+     "+0.5",
+     -160
+    ]
+   ]
+  }
  },
  {
   "id": "401841344",
