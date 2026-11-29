@@ -5,15 +5,31 @@
   "estadio": "Estadio Banorte",
   "local_espn": "América",
   "visita_espn": "Monterrey",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "apertura---quarterfinals",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
-   "ou_linea": null,
-   "ou": null,
-   "spread": []
+   "ml": [
+    -105,
+    255,
+    275
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -135,
+    100
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -115
+    ],
+    [
+     "+0.5",
+     -125
+    ]
+   ]
   },
   "alineaciones": {
    "América": [
