@@ -5,7 +5,7 @@
   "estadio": "Gigante de Arroyito",
   "local_espn": "Rosario Central",
   "visita_espn": "Barracas Central",
-  "estado": "STATUS_END_OF_EXTRATIME",
+  "estado": "STATUS_SHOOTOUT",
   "tipo": "clausura---quarterfinals",
   "neutral": false,
   "momios": {
@@ -166,17 +166,133 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -145,
-    110
+    -135,
+    105
    ],
    "spread": [
     [
      "-1.5",
-     -105
+     100
     ],
     [
      "+1.5",
      -135
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Boca Juniors": [
+    [
+     "166323",
+     "Álvaro Montero",
+     "G"
+    ],
+    [
+     "400357",
+     "Facundo Herrera",
+     "CD-L"
+    ],
+    [
+     "341457",
+     "Lautaro Di Lollo",
+     "CD-R"
+    ],
+    [
+     "290542",
+     "Lautaro Blanco",
+     "LB"
+    ],
+    [
+     "338991",
+     "Leandro Lozano",
+     "RB"
+    ],
+    [
+     "153115",
+     "Leandro Paredes",
+     "CM"
+    ],
+    [
+     "256199",
+     "Tomás Belmonte",
+     "LM"
+    ],
+    [
+     "233734",
+     "Santiago Ascacibar",
+     "RM"
+    ],
+    [
+     "260812",
+     "Miguel Merentiel",
+     "F"
+    ],
+    [
+     "141790",
+     "Sebastián Villa",
+     "LF"
+    ],
+    [
+     "400359",
+     "Tomás Aranda",
+     "RF"
+    ]
+   ],
+   "Gimnasia La Plata": [
+    [
+     "255403",
+     "Nelson Insfran",
+     "G"
+    ],
+    [
+     "173742",
+     "Enzo Martínez",
+     "CD-L"
+    ],
+    [
+     "185458",
+     "Germán Conti",
+     "CD-R"
+    ],
+    [
+     "233913",
+     "Pedro Silva Torrejón",
+     "LB"
+    ],
+    [
+     "346867",
+     "Alexis Steimbach",
+     "RB"
+    ],
+    [
+     "85513",
+     "Marcelo Torres",
+     "M"
+    ],
+    [
+     "310476",
+     "Ignacio Miramon",
+     "CM"
+    ],
+    [
+     "106583",
+     "Ignacio Fernández",
+     "AM"
+    ],
+    [
+     "307598",
+     "Renzo Giampaoli",
+     "LM"
+    ],
+    [
+     "336537",
+     "Mateo Seoane",
+     "RM"
+    ],
+    [
+     "334165",
+     "Agustín Auzmendi",
+     "CF-R"
     ]
    ]
   }
