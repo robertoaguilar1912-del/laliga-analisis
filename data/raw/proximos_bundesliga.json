@@ -5,15 +5,31 @@
   "estadio": "PreZero Arena",
   "local_espn": "TSG Hoffenheim",
   "visita_espn": "FC Augsburg",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-german-bundesliga",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
-   "ou_linea": null,
-   "ou": null,
-   "spread": []
+   "ml": [
+    -125,
+    310,
+    255
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    -150,
+    120
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -130
+    ],
+    [
+     "+0.5",
+     -105
+    ]
+   ]
   },
   "alineaciones": {
    "TSG Hoffenheim": [
@@ -333,7 +349,7 @@
    "ou_linea": 3.5,
    "ou": [
     130,
-    -170
+    -175
    ],
    "spread": [
     [
