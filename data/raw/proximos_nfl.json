@@ -1,33 +1,5 @@
 [
  {
-  "id": "401873087",
-  "utc": "2026-11-29T18:00Z",
-  "estadio": "Paycor Stadium",
-  "local_espn": "Cincinnati Bengals",
-  "visita_espn": "New Orleans Saints",
-  "local_abbr": "CIN",
-  "visita_abbr": "NO",
-  "neutral": false,
-  "estado": "STATUS_IN_PROGRESS",
-  "semana": 12,
-  "tipo": "regular-season",
-  "momios": null
- },
- {
-  "id": "401873088",
-  "utc": "2026-11-29T18:00Z",
-  "estadio": "Lucas Oil Stadium",
-  "local_espn": "Indianapolis Colts",
-  "visita_espn": "New York Giants",
-  "local_abbr": "IND",
-  "visita_abbr": "NYG",
-  "neutral": false,
-  "estado": "STATUS_IN_PROGRESS",
-  "semana": 12,
-  "tipo": "regular-season",
-  "momios": null
- },
- {
   "id": "401873089",
   "utc": "2026-11-29T18:00Z",
   "estadio": "Hard Rock Stadium",
@@ -35,20 +7,6 @@
   "visita_espn": "New York Jets",
   "local_abbr": "MIA",
   "visita_abbr": "NYJ",
-  "neutral": false,
-  "estado": "STATUS_IN_PROGRESS",
-  "semana": 12,
-  "tipo": "regular-season",
-  "momios": null
- },
- {
-  "id": "401873090",
-  "utc": "2026-11-29T18:00Z",
-  "estadio": "EverBank Stadium",
-  "local_espn": "Jacksonville Jaguars",
-  "visita_espn": "Tennessee Titans",
-  "local_abbr": "JAX",
-  "visita_abbr": "TEN",
   "neutral": false,
   "estado": "STATUS_IN_PROGRESS",
   "semana": 12,
@@ -78,33 +36,10 @@
   "local_abbr": "LAC",
   "visita_abbr": "NE",
   "neutral": false,
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "semana": 12,
   "tipo": "regular-season",
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    150,
-    -178
-   ],
-   "ml_abre": [
-    -135,
-    114
-   ],
-   "spread": [
-    3.0,
-    -102,
-    -3.0,
-    -117
-   ],
-   "spread_abre": -2.5,
-   "total": [
-    36.5,
-    -104,
-    -115
-   ],
-   "total_abre": 45.5
-  }
+  "momios": null
  },
  {
   "id": "401873092",
@@ -121,8 +56,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    252,
-    -310
+    239,
+    -293
    ],
    "ml_abre": [
     180,
@@ -130,15 +65,15 @@
    ],
    "spread": [
     6.0,
-    -106,
+    -111,
     -6.0,
-    -113
+    -108
    ],
    "spread_abre": 4.5,
    "total": [
-    42.5,
-    -105,
-    -114
+    41.5,
+    -114,
+    -105
    ],
    "total_abre": 47.5
   }
