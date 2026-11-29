@@ -1,7 +1,7 @@
 {
 "401841333": {
 "fotmob": 5103731,
-"visto": "2026-11-29T18:14+00:00",
+"visto": "2026-11-29T18:21+00:00",
 "xi": "standard",
 "local": {
 "faltan": [
@@ -74,19 +74,10 @@
 },
 "401841332": {
 "fotmob": 5103732,
-"visto": "2026-11-29T18:14+00:00",
-"xi": "lastStarting11",
+"visto": "2026-11-29T18:21+00:00",
+"xi": "standard",
 "local": {
 "faltan": [
-{
-"nombre": "Emmanuel Martínez",
-"tipo": "Sanción",
-"regreso": "hasta el 29 de noviembre",
-"duda": false,
-"valor": 945391.0,
-"titular": true,
-"importante": true
-},
 {
 "nombre": "Nathan Mendes",
 "tipo": "Lesión",
@@ -111,6 +102,15 @@
 "regreso": "el resto de la temporada",
 "duda": false,
 "valor": 1084432.0,
+"titular": false,
+"importante": false
+},
+{
+"nombre": "Emmanuel Martínez",
+"tipo": "Sanción",
+"regreso": "hasta el 29 de noviembre",
+"duda": false,
+"valor": 945391.0,
 "titular": false,
 "importante": false
 },
@@ -142,8 +142,8 @@
 "importante": false
 }
 ],
-"valor_xi": 16172479.0,
-"perdida": 0.05845677709644885,
+"valor_xi": 15881197.0,
+"perdida": 0.0,
 "perdida_duda": 0.0
 },
 "visita": {
@@ -167,15 +167,6 @@
 "importante": true
 },
 {
-"nombre": "Lucas Veríssimo",
-"tipo": "Lesión",
-"regreso": "en duda",
-"duda": true,
-"valor": 2213041.0,
-"titular": false,
-"importante": true
-},
-{
 "nombre": "Vinicius Lira",
 "tipo": "Lesión",
 "regreso": "el resto de la temporada",
@@ -185,9 +176,9 @@
 "importante": false
 }
 ],
-"valor_xi": 30368746.0,
-"perdida": 0.6854181927696323,
-"perdida_duda": 0.07287232077346888
+"valor_xi": 29036037.0,
+"perdida": 0.7168778232373791,
+"perdida_duda": 0.0
 }
 },
 "401841334": {
