@@ -173,7 +173,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    140,
+    245,
+    170
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -160,
+    110
+   ],
+   "spread": [
+    [
+     "-0.5",
+     125
+    ],
+    [
+     "+0.5",
+     -195
+    ]
+   ]
+  }
  },
  {
   "id": "401882290",
@@ -250,7 +272,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -130,
+    255,
+    330
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -105,
+    -140
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -145
+    ],
+    [
+     "+0.5",
+     -105
+    ]
+   ]
+  }
  },
  {
   "id": "401883098",
