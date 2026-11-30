@@ -157,7 +157,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Golden State Warriors",
   "visita_espn": "LA Clippers",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Chase Center",
   "records": {
    "home": [
@@ -182,10 +182,10 @@
     121
    ],
    "spread": [
-    -3.5,
-    -101,
-    3.5,
-    -119
+    -2.5,
+    -120,
+    2.5,
+    -101
    ],
    "spread_abre": -2.5,
    "total": [
@@ -1612,6 +1612,325 @@
     "10-9",
     "8-1",
     "2-8"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937107",
+  "utc": "2026-12-11T00:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "CHA",
+  "visita": "NY",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Charlotte Hornets",
+  "visita_espn": "New York Knicks",
+  "revisado": false,
+  "estadio": "Spectrum Center",
+  "records": {
+   "home": [
+    "4-14",
+    "3-7",
+    "1-7"
+   ],
+   "away": [
+    "12-7",
+    "7-4",
+    "5-3"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937108",
+  "utc": "2026-12-11T00:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "ORL",
+  "visita": "CHI",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Orlando Magic",
+  "visita_espn": "Chicago Bulls",
+  "revisado": false,
+  "estadio": "Kia Center",
+  "records": {
+   "home": [
+    "8-10",
+    "1-6",
+    "7-4"
+   ],
+   "away": [
+    "7-12",
+    "3-6",
+    "4-6"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937109",
+  "utc": "2026-12-11T00:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "WSH",
+  "visita": "IND",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Washington Wizards",
+  "visita_espn": "Indiana Pacers",
+  "revisado": false,
+  "estadio": "Capital One Arena",
+  "records": {
+   "home": [
+    "7-13",
+    "3-7",
+    "4-6"
+   ],
+   "away": [
+    "6-14",
+    "3-6",
+    "3-7"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937110",
+  "utc": "2026-12-11T00:30Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "BKN",
+  "visita": "NO",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Brooklyn Nets",
+  "visita_espn": "New Orleans Pelicans",
+  "revisado": false,
+  "estadio": "Barclays Center",
+  "records": {
+   "home": [
+    "5-14",
+    "1-6",
+    "4-8"
+   ],
+   "away": [
+    "6-14",
+    "4-8",
+    "2-6"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937111",
+  "utc": "2026-12-11T00:30Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "MIA",
+  "visita": "CLE",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Miami Heat",
+  "visita_espn": "Cleveland Cavaliers",
+  "revisado": false,
+  "estadio": "Kaseya Center",
+  "records": {
+   "home": [
+    "12-7",
+    "6-3",
+    "6-4"
+   ],
+   "away": [
+    "9-11",
+    "7-4",
+    "2-7"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937112",
+  "utc": "2026-12-11T01:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "MIL",
+  "visita": "TOR",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Milwaukee Bucks",
+  "visita_espn": "Toronto Raptors",
+  "revisado": false,
+  "estadio": "Fiserv Forum",
+  "records": {
+   "home": [
+    "3-18",
+    "2-9",
+    "1-9"
+   ],
+   "away": [
+    "7-11",
+    "3-7",
+    "4-4"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937113",
+  "utc": "2026-12-11T02:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "PHX",
+  "visita": "OKC",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Phoenix Suns",
+  "visita_espn": "Oklahoma City Thunder",
+  "revisado": false,
+  "estadio": "Mortgage Matchup Center",
+  "records": {
+   "home": [
+    "9-9",
+    "5-5",
+    "4-4"
+   ],
+   "away": [
+    "10-10",
+    "6-2",
+    "4-8"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937114",
+  "utc": "2026-12-11T03:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "GS",
+  "visita": "DEN",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Golden State Warriors",
+  "visita_espn": "Denver Nuggets",
+  "revisado": false,
+  "estadio": "Chase Center",
+  "records": {
+   "home": [
+    "10-9",
+    "8-1",
+    "2-8"
+   ],
+   "away": [
+    "11-6",
+    "4-4",
+    "6-2"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937115",
+  "utc": "2026-12-11T03:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "LAL",
+  "visita": "UTAH",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Los Angeles Lakers",
+  "visita_espn": "Utah Jazz",
+  "revisado": false,
+  "estadio": "crypto.com Arena",
+  "records": {
+   "home": [
+    "16-4",
+    "8-2",
+    "8-2"
+   ],
+   "away": [
+    "3-17",
+    "1-10",
+    "2-7"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937116",
+  "utc": "2026-12-11T03:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "SAC",
+  "visita": "MIN",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Sacramento Kings",
+  "visita_espn": "Minnesota Timberwolves",
+  "revisado": false,
+  "estadio": "Golden 1 Center",
+  "records": {
+   "home": [
+    "2-16",
+    "1-10",
+    "1-6"
+   ],
+   "away": [
+    "14-6",
+    "9-4",
+    "5-2"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937117",
+  "utc": "2026-12-11T03:30Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "LAC",
+  "visita": "HOU",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "LA Clippers",
+  "visita_espn": "Houston Rockets",
+  "revisado": false,
+  "estadio": "Intuit Dome",
+  "records": {
+   "home": [
+    "4-14",
+    "4-5",
+    "0-9"
+   ],
+   "away": [
+    "15-5",
+    "10-1",
+    "5-4"
    ]
   },
   "momios": null
