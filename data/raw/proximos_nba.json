@@ -1,34 +1,5 @@
 [
  {
-  "id": "401910059",
-  "utc": "2026-11-30T01:30Z",
-  "fecha": "2026-11-29",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "GS",
-  "visita": "LAC",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Golden State Warriors",
-  "visita_espn": "LA Clippers",
-  "revisado": false,
-  "estadio": "Chase Center",
-  "records": {
-   "home": [
-    "10-9",
-    "8-1",
-    "2-8"
-   ],
-   "away": [
-    "4-14",
-    "4-5",
-    "0-9"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910060",
   "utc": "2026-11-30T02:00Z",
   "fecha": "2026-11-29",
@@ -38,10 +9,10 @@
   "visita": "MIN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Sacramento Kings",
   "visita_espn": "Minnesota Timberwolves",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Golden 1 Center",
   "records": {
    "home": [
@@ -55,30 +26,7 @@
     "5-2"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    312,
-    -396
-   ],
-   "ml_abre": [
-    284,
-    -356
-   ],
-   "spread": [
-    9.5,
-    -108,
-    -9.5,
-    -111
-   ],
-   "spread_abre": 7.5,
-   "total": [
-    217.5,
-    -115,
-    -105
-   ],
-   "total_abre": 220.5
-  }
+  "momios": null
  },
  {
   "id": "401910061",
@@ -107,7 +55,30 @@
     "4-6"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -141,
+    119
+   ],
+   "ml_abre": [
+    -132,
+    111
+   ],
+   "spread": [
+    -2.5,
+    -112,
+    2.5,
+    -108
+   ],
+   "spread_abre": -2.5,
+   "total": [
+    214.5,
+    -110,
+    -110
+   ],
+   "total_abre": 214.5
+  }
  },
  {
   "id": "401910062",
@@ -165,7 +136,30 @@
     "4-8"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    266,
+    -331
+   ],
+   "ml_abre": [
+    214,
+    -261
+   ],
+   "spread": [
+    8.5,
+    -115,
+    -8.5,
+    -105
+   ],
+   "spread_abre": 7.5,
+   "total": [
+    225.5,
+    -110,
+    -110
+   ],
+   "total_abre": 226.5
+  }
  },
  {
   "id": "401910064",
@@ -194,7 +188,30 @@
     "8-2"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -259,
+    213
+   ],
+   "ml_abre": [
+    -297,
+    241
+   ],
+   "spread": [
+    -7.5,
+    -110,
+    7.5,
+    -110
+   ],
+   "spread_abre": -7.5,
+   "total": [
+    223.5,
+    -110,
+    -110
+   ],
+   "total_abre": 223.5
+  }
  },
  {
   "id": "401910065",
@@ -450,9 +467,9 @@
     "4-5"
    ],
    "away": [
-    "4-14",
+    "4-15",
     "4-5",
-    "0-9"
+    "0-10"
    ]
   },
   "momios": null
@@ -474,8 +491,8 @@
   "estadio": "Chase Center",
   "records": {
    "home": [
-    "10-9",
-    "8-1",
+    "11-9",
+    "9-1",
     "2-8"
    ],
    "away": [
@@ -822,9 +839,9 @@
   "estadio": "Intuit Dome",
   "records": {
    "home": [
-    "4-14",
+    "4-15",
     "4-5",
-    "0-9"
+    "0-10"
    ],
    "away": [
     "14-6",
@@ -1094,8 +1111,8 @@
   "estadio": "Moda Center",
   "records": {
    "home": [
-    "13-6",
-    "5-2",
+    "14-6",
+    "6-2",
     "8-4"
    ],
    "away": [
@@ -1244,9 +1261,9 @@
     "5-2"
    ],
    "away": [
-    "4-14",
+    "4-15",
     "4-5",
-    "0-9"
+    "0-10"
    ]
   },
   "momios": null
@@ -1413,13 +1430,13 @@
   "estadio": "Smoothie King Center",
   "records": {
    "home": [
-    "6-14",
+    "6-15",
     "4-8",
-    "2-6"
+    "2-7"
    ],
    "away": [
-    "10-9",
-    "8-1",
+    "11-9",
+    "9-1",
     "2-8"
    ]
   },
@@ -1534,9 +1551,9 @@
     "4-8"
    ],
    "away": [
-    "6-14",
+    "6-15",
     "4-8",
-    "2-6"
+    "2-7"
    ]
   },
   "momios": null
@@ -1645,8 +1662,8 @@
   "estadio": "Chase Center",
   "records": {
    "home": [
-    "10-9",
-    "8-1",
+    "11-9",
+    "9-1",
     "2-8"
    ],
    "away": [
@@ -1732,9 +1749,9 @@
   "estadio": "Intuit Dome",
   "records": {
    "home": [
-    "4-14",
+    "4-15",
     "4-5",
-    "0-9"
+    "0-10"
    ],
    "away": [
     "15-5",
