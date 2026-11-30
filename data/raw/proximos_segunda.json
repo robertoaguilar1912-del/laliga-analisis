@@ -143,23 +143,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -135,
-    260,
-    340
+    -145,
+    275,
+    350
    ],
    "ou_linea": 2.5,
    "ou": [
-    -175,
-    120
+    -170,
+    115
    ],
    "spread": [
     [
      "-0.5",
-     -150
+     -160
     ],
     [
      "+0.5",
-     100
+     105
     ]
    ]
   }
@@ -217,7 +217,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -145,
+    280,
+    340
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -150,
+    105
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -155
+    ],
+    [
+     "+0.5",
+     100
+    ]
+   ]
+  }
  },
  {
   "id": "401882293",

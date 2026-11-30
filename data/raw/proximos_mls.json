@@ -8,7 +8,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "eastern-conference-playoffs---round-one",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    180,
+    245,
+    130
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -165,
+    130
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -175
+    ],
+    [
+     "-0.5",
+     125
+    ]
+   ]
+  }
  },
  {
   "id": "401933720",
@@ -63,7 +85,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "western-conference-playoffs---round-one",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    150,
+    245,
+    155
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -160,
+    130
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -205
+    ],
+    [
+     "-0.5",
+     145
+    ]
+   ]
+  }
  },
  {
   "id": "401933717",
@@ -89,12 +133,12 @@
    "casa": "DraftKings",
    "ml": [
     105,
-    245,
-    215
+    250,
+    225
    ],
    "ou_linea": 2.5,
    "ou": [
-    -150,
+    -145,
     115
    ],
    "spread": [
@@ -104,7 +148,7 @@
     ],
     [
      "+0.5",
-     -145
+     -140
     ]
    ]
   }
