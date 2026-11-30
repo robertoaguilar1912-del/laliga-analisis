@@ -1,34 +1,5 @@
 [
  {
-  "id": "401910053",
-  "utc": "2026-11-29T22:00Z",
-  "fecha": "2026-11-29",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "UTAH",
-  "visita": "PHX",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Utah Jazz",
-  "visita_espn": "Phoenix Suns",
-  "revisado": false,
-  "estadio": "Delta Center",
-  "records": {
-   "home": [
-    "3-17",
-    "1-10",
-    "2-7"
-   ],
-   "away": [
-    "9-9",
-    "5-5",
-    "4-4"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910055",
   "utc": "2026-11-29T23:00Z",
   "fecha": "2026-11-29",
@@ -125,7 +96,7 @@
   "visita": "NO",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Portland Trail Blazers",
   "visita_espn": "New Orleans Pelicans",
   "revisado": false,
@@ -182,10 +153,10 @@
     121
    ],
    "spread": [
-    -2.5,
-    -120,
-    2.5,
-    -101
+    -3.5,
+    -101,
+    3.5,
+    -120
    ],
    "spread_abre": -2.5,
    "total": [
@@ -209,7 +180,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Sacramento Kings",
   "visita_espn": "Minnesota Timberwolves",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Golden 1 Center",
   "records": {
    "home": [
@@ -613,9 +584,9 @@
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
-    "9-9",
+    "9-10",
     "5-5",
-    "4-4"
+    "4-5"
    ],
    "away": [
     "4-14",
@@ -647,8 +618,8 @@
     "2-8"
    ],
    "away": [
-    "3-17",
-    "1-10",
+    "4-17",
+    "2-10",
     "2-7"
    ]
   },
@@ -961,9 +932,9 @@
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
-    "9-9",
+    "9-10",
     "5-5",
-    "4-4"
+    "4-5"
    ],
    "away": [
     "2-16",
@@ -1082,8 +1053,8 @@
     "8-4"
    ],
    "away": [
-    "3-17",
-    "1-10",
+    "4-17",
+    "2-10",
     "2-7"
    ]
   },
@@ -1272,30 +1243,7 @@
     "10-1"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -224,
-    186
-   ],
-   "ml_abre": [
-    -134,
-    113
-   ],
-   "spread": [
-    -5.5,
-    -112,
-    5.5,
-    -108
-   ],
-   "spread_abre": -2.5,
-   "total": [
-    226.5,
-    -110,
-    -110
-   ],
-   "total_abre": 226.5
-  }
+  "momios": null
  },
  {
   "id": "401937096",
@@ -1319,9 +1267,9 @@
     "5-4"
    ],
    "away": [
-    "9-9",
+    "9-10",
     "5-5",
-    "4-4"
+    "4-5"
    ]
   },
   "momios": null
@@ -1343,8 +1291,8 @@
   "estadio": "Delta Center",
   "records": {
    "home": [
-    "3-17",
-    "1-10",
+    "4-17",
+    "2-10",
     "2-7"
    ],
    "away": [
@@ -1807,9 +1755,9 @@
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
-    "9-9",
+    "9-10",
     "5-5",
-    "4-4"
+    "4-5"
    ],
    "away": [
     "10-10",
@@ -1870,8 +1818,8 @@
     "8-2"
    ],
    "away": [
-    "3-17",
-    "1-10",
+    "4-17",
+    "2-10",
     "2-7"
    ]
   },
