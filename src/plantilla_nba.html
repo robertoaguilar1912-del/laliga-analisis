@@ -295,8 +295,8 @@
   const confTxt = (x, lado) => {
     const c = confDe(x, lado);
     if (!c) return ntTxt(x, lado).replace(/^\. /, '');
-    return (c === 'alta' ? `<b>confianza alta</b> (por rol y tipo de juego, ${x.mr} min)`
-      : `<b>puede jugar ${lado === 'o' ? 'menos' : 'más'}</b>: por rol y tipo de juego ${x.mr} min, no ${x.min} (confianza normal)`) + ntTxt(x, lado);
+    return (c === 'alta' ? `<b>minutos estables</b> (por rol y tipo de juego, ${x.mr} min; no es la probabilidad de ganar, esa es el %)`
+      : `<b>puede jugar ${lado === 'o' ? 'menos' : 'más'}</b>: por rol y tipo de juego ${x.mr} min, no ${x.min}`) + ntTxt(x, lado);
   };
   const confHTML = (x, lado) => confTxt(x, lado) ? ' · ' + confTxt(x, lado) : '';
   // varios PICK del mismo jugador en un juego dependen de lo mismo (sus minutos): pierden o ganan juntos
@@ -323,7 +323,7 @@
         ${picks.length ? picks.map(x => `<div class="mrow pick"><span class="mname">${esc(x.n)} · ${esc(PN[x.s])} ${x.lado === 'o' ? 'más' : 'menos'} de ${x.l}</span><span class="pill PICK">PICK</span><span class="mline">${esc(g.props_casa || 'DraftKings')} ${(x.lado === 'o' ? x.o : x.u).toFixed(2)} · mezcla ${pct(x.lado === 'o' ? x.q : 1 - x.q, 1)} · justo ${(1 / (x.lado === 'o' ? x.q : 1 - x.q)).toFixed(2)} · EV ${spct(x.lado === 'o' ? x.ev_o : x.ev_u, 1)} · modelo espera ${x.mu}${confHTML(x, x.lado)}</span></div>`).join('')
           : `<p class="empty">Ningún prop con PICK por ahora (${[...CON_PICK].map(k => PN[k].toLowerCase()).join(', ')}).</p>`}
         ${mismoJugador(picks)}
-        <p class="note">Momios de ${esc(g.props_casa || 'DraftKings')} vistos ${g.props_t ? fdt(g.props_t).toLowerCase() : ''}. <b>Apuesta temprano:</b> en la prueba la ventaja era contra la línea de apertura; contra la de cierre casi desaparece. <b>Confianza:</b> la página calcula los minutos de dos formas; si la segunda (rol reciente y tipo de juego: paliza o parejo, total, descanso) no espera más minutos, el "menos" es de confianza alta. En la prueba apostando tarde como tú (al cierre), los de confianza alta dieron +15% y los demás +7% (esta temporada +19% contra 0%). Si tomas pocos, empieza por los de confianza alta.</p>
+        <p class="note">Momios de ${esc(g.props_casa || 'DraftKings')} vistos ${g.props_t ? fdt(g.props_t).toLowerCase() : ''}. <b>Apuesta temprano:</b> en la prueba la ventaja era contra la línea de apertura; contra la de cierre casi desaparece. <b>Minutos:</b> la página calcula los minutos de dos formas; si la segunda (rol reciente y tipo de juego: paliza o parejo, total, descanso) no espera más minutos, el "menos" sale con "minutos estables". Es solo el riesgo de los minutos, no la probabilidad de ganar: esa es el %, y uno de 51% sigue siendo casi una moneda al aire. En la prueba apostando tarde como tú (al cierre), los de minutos estables dieron +15% y los demás +7% (esta temporada +19% contra 0%). Si tomas pocos, empieza por los de minutos estables.</p>
       </div>
       <div class="card"><h3>Historial y tu casa</h3>
         <div class="calc" id="pcalc">
@@ -433,7 +433,7 @@
       const fuente = x.qc != null ? `precio justo de ${esc(g.props_casa || 'DraftKings')}` : 'mezcla';
       const ladoOK = (x.lados || 'ou').includes(lado.value), puede = CALC_PICK.has(x.s) && ladoOK && x.rol !== false;
       // la confianza por minutos sale solo cuando tu momio la hace PICK (pedido de Roberto, 17 nov)
-      const minHTML = confTxt(x, lado.value) ? `<br>Minutos: ${confTxt(x, lado.value)}${lado.value === 'u' && CON_PICK.has(x.s) ? '' : '. Ojo: la confianza solo se probó en el "menos" de rebotes, asistencias y combinados'}.` : '';
+      const minHTML = confTxt(x, lado.value) ? `<br>Minutos: ${confTxt(x, lado.value)}${lado.value === 'u' && CON_PICK.has(x.s) ? '' : '. Ojo: lo de los minutos solo se probó en el "menos" de rebotes, asistencias y combinados'}.` : '';
       if (!dec) { out.innerHTML = `${fuente[0].toUpperCase() + fuente.slice(1)}: <span class="mono">${pct(p, 1)}</span>${c.push > 0.001 ? ` (empate ${pct(c.push, 1)})` : ''} · momio justo <span class="mono">${(1 / p).toFixed(2)}</span>${puede ? ` · para PICK necesitas ${(1.05 / p).toFixed(2)} o más` : ''}. Escribe el momio de tu casa en decimal.`; return null; }
       const ev = c.gana * (dec - 1) - c.pierde;
       const v = ev >= 0.05 && puede && dec >= 1.5 && dec <= 2.6 && !lejos ? 'PICK' : ev >= 0 ? 'MAYBE' : 'SKIP';
@@ -501,11 +501,11 @@
     const lin = (t, nom) => t && t.n ? `<div class="kv"><span>${nom}</span><span class="mono"><b>${t.hechos ? `${t.ganados}-${t.perdidos}` : '—'}</b> · ${t.hechos ? `${t.u >= 0 ? '+' : ''}${t.u.toFixed(2)} u (${spct(t.roi, 1)})` : ''}${t.pendientes ? ` · ${t.pendientes} pendiente${t.pendientes > 1 ? 's' : ''}` : ''}${t.anulados ? ` · ${t.anulados} anulada${t.anulados > 1 ? 's' : ''}` : ''}</span></div>` : '';
     const h = R.reglas_hoy, a = R.todos;
     const pm = Object.entries(R.por_mercado || {}).map(([s, t]) => lin(t, PN[s])).join('');
-    const pc = Object.entries(R.por_conf || {}).map(([c, t]) => lin(t, c === 'alta' ? 'Confianza alta' : 'Confianza normal (puede jugar más)')).join('');
+    const pc = Object.entries(R.por_conf || {}).map(([c, t]) => lin(t, c === 'alta' ? 'Minutos estables' : 'Puede jugar más')).join('');
     const fila = r => {
       const res = r.res || 'pendiente', cls = res === 'ganó' ? 'PICK' : res === 'perdió' ? 'SKIP' : 'MAYBE';
       return `<div class="prow"><span><b>${esc(r.n)}</b> <small class="muted">${esc(r.juego)} · ${esc(fdt(r.utc))}</small></span><span class="pill ${cls}">${esc(res)}</span>
-        <span class="mline">${esc(PN[r.s])} ${r.lado === 'o' ? 'más' : 'menos'} de ${r.l} a ${(+r.momio).toFixed(2)}${r.conf ? ` · confianza ${r.conf}` : ''}${r.real != null ? ` · hizo ${r.real}` : ''}${r.u != null && res !== 'anulada' ? ` · ${r.u >= 0 ? '+' : ''}${(+r.u).toFixed(2)} u` : ''}${r.clv != null ? ` · contra el cierre ${spct(r.clv, 1)}` : r.mov ? ` · la línea cerró en ${r.linea_cierre} (${r.mov})` : ''}${r.regla_vieja ? ' · <i>no sería PICK con las reglas de hoy</i>' : ''}</span></div>`;
+        <span class="mline">${esc(PN[r.s])} ${r.lado === 'o' ? 'más' : 'menos'} de ${r.l} a ${(+r.momio).toFixed(2)}${r.conf ? ` · ${r.conf === 'alta' ? 'minutos estables' : `puede jugar ${r.lado === 'o' ? 'menos' : 'más'}`}` : ''}${r.real != null ? ` · hizo ${r.real}` : ''}${r.u != null && res !== 'anulada' ? ` · ${r.u >= 0 ? '+' : ''}${(+r.u).toFixed(2)} u` : ''}${r.clv != null ? ` · contra el cierre ${spct(r.clv, 1)}` : r.mov ? ` · la línea cerró en ${r.linea_cierre} (${r.mov})` : ''}${r.regla_vieja ? ' · <i>no sería PICK con las reglas de hoy</i>' : ''}</span></div>`;
     };
     return `<div class="card"><h3>Cómo salieron los PICK de props</h3>
       ${lin(h, 'Con las reglas de hoy')}${a.n !== h.n ? lin(a, 'Todos los publicados') : ''}${pc}${pm ? `<details style="margin-top:6px"><summary class="linkbtn">Por mercado</summary>${pm}</details>` : ''}
@@ -550,7 +550,7 @@
         <div class="act"><input inputmode="decimal" autocomplete="off" placeholder="Tu momio" aria-label="Tu momio para ${esc(x.n)}"><span class="res" aria-live="polite">${r.pickDK ? `En ${esc(casa)} ya es PICK (EV ${spct(r.ev, 1)})${confHTML(x, r.l)}.` : `En ${esc(casa)}: EV ${spct(r.ev, 1)}.`}</span><button class="linkbtn" type="button">Ver gráfica y calculadora →</button></div>
       </div>`;
     }).join('') : '<p class="empty">Ninguno con este filtro.</p>')
-      + `<p class="note">Cuando es PICK (en ${esc(casa)} o con tu momio) sale su confianza: "alta" si el segundo cálculo de minutos (rol reciente y tipo de juego) no espera que juegue más de lo que usa el modelo; "puede jugar más" si sí lo espera. En la prueba apostando tarde como tú, los de confianza alta dieron +15% y los demás +7% (esta temporada +19% contra 0%). "Necesitas" es el momio mínimo para que sea PICK (EV +5%) con la misma línea. Solo salen los mercados que ganaron en la prueba: rebotes, asistencias, combinados y triples comparando con otra casa, y en puntos solo el "menos". Si tu casa tiene otra línea, toca "Ver". La ventaja era más grande temprano, cuando la casa recién publica.</p>`;
+      + `<p class="note">Cuando es PICK (en ${esc(casa)} o con tu momio) sale cómo vienen sus minutos: "minutos estables" si el segundo cálculo de minutos (rol reciente y tipo de juego) no espera que juegue más de lo que usa el modelo; "puede jugar más" si sí lo espera. Es solo el riesgo de los minutos, no la probabilidad de ganar (esa es el %). En la prueba apostando tarde como tú, los de minutos estables dieron +15% y los demás +7% (esta temporada +19% contra 0%). "Necesitas" es el momio mínimo para que sea PICK (EV +5%) con la misma línea. Solo salen los mercados que ganaron en la prueba: rebotes, asistencias, combinados y triples comparando con otra casa, y en puntos solo el "menos". Si tu casa tiene otra línea, toca "Ver". La ventaja era más grande temprano, cuando la casa recién publica.</p>`;
     box.querySelectorAll('.pp').forEach(el => {
       const r = filas[+el.dataset.k], inp = $('input', el), res = $('.res', el), kk = `${r.gi}:${r.x.j}:${r.x.s}:${r.l}`;
       inp.addEventListener('input', () => {
