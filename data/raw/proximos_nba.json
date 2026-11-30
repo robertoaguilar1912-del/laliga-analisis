@@ -9,7 +9,7 @@
   "visita": "ORL",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_END_PERIOD",
   "local_espn": "Detroit Pistons",
   "visita_espn": "Orlando Magic",
   "revisado": false,
@@ -38,7 +38,7 @@
   "visita": "ATL",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_END_PERIOD",
   "local_espn": "New York Knicks",
   "visita_espn": "Atlanta Hawks",
   "revisado": false,
@@ -96,7 +96,7 @@
   "visita": "NO",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Portland Trail Blazers",
   "visita_espn": "New Orleans Pelicans",
   "revisado": false,
@@ -197,8 +197,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    301,
-    -380
+    312,
+    -396
    ],
    "ml_abre": [
     284,
@@ -206,15 +206,15 @@
    ],
    "spread": [
     9.5,
-    -112,
+    -110,
     -9.5,
-    -108
+    -110
    ],
    "spread_abre": 7.5,
    "total": [
-    220.5,
-    -110,
-    -110
+    219.5,
+    -105,
+    -115
    ],
    "total_abre": 220.5
   }
