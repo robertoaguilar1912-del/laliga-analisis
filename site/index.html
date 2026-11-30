@@ -1643,7 +1643,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
     </div>`;
   }
   // props de la NBA: confianza que tenía el PICK al guardarlo (alta: el 2º cálculo de minutos no espera que juegue más de lo que dice la página)
-  const confTag = b => b.conf ? `<span class="tag-conf ${b.conf === 'alta' ? 'alta' : ''}">Confianza ${b.conf === 'alta' ? 'alta' : 'normal'}</span>` : '';
+  const confTag = b => b.conf ? `<span class="tag-conf ${b.conf === 'alta' ? 'alta' : ''}" title="Riesgo de los minutos, no la probabilidad de ganar">${b.conf === 'alta' ? 'Minutos estables' : `Puede jugar ${/\bmás de\b/i.test(b.mercado || '') ? 'menos' : 'más'}`}</span>` : '';
   const confDet = b => {
     if (!b.conf) return '';
     const mas = (b.k || '').split(':')[3] === 'o' ? 'menos' : 'más';
@@ -1722,9 +1722,9 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
     const fila = (t, sub) => { const fin = sub.filter(x => x.e.fin), g = fin.filter(x => x.e.cls === 'WIN').length, p = fin.filter(x => x.e.cls === 'LOSS').length,
       pl = fin.reduce((a, x) => a + x.e.pl, 0), ap = fin.reduce((a, x) => a + x.stake, 0), c = pl < 0 ? 'neg' : pl > 0 ? 'posv' : '';
       return `<tr><td class="nm l">${t}</td><td>${num(sub.length)}</td><td>${g} · ${p}</td><td class="${c}">${fin.length ? sM(pl) : '—'}</td><td class="${c}">${ap ? spct(pl / ap, 1) : '—'}</td></tr>`; };
-    return `<h4>Props de la NBA por confianza</h4><div class="tbl-wrap"><table class="data"><thead><tr><th class="l">Confianza</th><th>Apuestas</th><th>G · P</th><th>Ganancia</th><th>ROI</th></tr></thead><tbody>
-      ${fila('Alta', props.filter(x => x.bet.conf === 'alta'))}${fila('Normal', props.filter(x => x.bet.conf !== 'alta'))}
-      </tbody></table></div><p class="note">Solo las de props guardadas desde la calculadora de jugadores; las guardadas antes del 17 nov no tienen la confianza.</p>`;
+    return `<h4>Props de la NBA por minutos</h4><div class="tbl-wrap"><table class="data"><thead><tr><th class="l">Minutos</th><th>Apuestas</th><th>G · P</th><th>Ganancia</th><th>ROI</th></tr></thead><tbody>
+      ${fila('Minutos estables', props.filter(x => x.bet.conf === 'alta'))}${fila('Puede jugar más', props.filter(x => x.bet.conf !== 'alta'))}
+      </tbody></table></div><p class="note">Solo las de props guardadas desde la calculadora de jugadores; las guardadas antes del 17 nov no tienen esta etiqueta. Es el riesgo de los minutos, no la probabilidad de ganar (esa es el %).</p>`;
   }
   let mesMias = MES_HOY;
 
