@@ -37,7 +37,11 @@ ANCLA_COPAS = 0.25
 # −37); en la página (lo publicado 13 oct – 3 nov contra DraftKings sin margen) también: Europa −50, Conference −52 con
 # 0.15. Más/menos 2.5 goles no empeora (−3.7 ± 17.8). En la Champions el modelo está cerca del cierre (0.8848 vs 0.8782;
 # en Europa 0.9428 vs 0.9190 y Conference 0.9573 vs 0.9238): 0.25 ya es lo mejor y se queda.
-ANCLA_POR_COPA = {'europa': 0.10, 'conference': 0.10}
+#
+# Libertadores y Sudamericana (1 dic 2026, misma prueba con la región sudamerica, 2022-26, 1415 partidos): con 0.10, −13.4 ±
+# 16.5 contra 0.25 (2024-26: −19.7 ± 19.5; con 0.15, −14.2 ± 13.0), mejor en los 5 años (−1, −4, −14, −1, −44). El modelo
+# solo: Libertadores 0.9571 contra 0.9285 del cierre, Sudamericana 0.9842 contra 0.9614.
+ANCLA_POR_COPA = {'europa': 0.10, 'conference': 0.10, 'libertadores': 0.10, 'sudamericana': 0.10}
 
 
 def ancla_copa(liga):
