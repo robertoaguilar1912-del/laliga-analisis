@@ -1,63 +1,5 @@
 [
  {
-  "id": "401910065",
-  "utc": "2026-12-01T01:00Z",
-  "fecha": "2026-11-30",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "DAL",
-  "visita": "BOS",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Dallas Mavericks",
-  "visita_espn": "Boston Celtics",
-  "revisado": false,
-  "estadio": "American Airlines Center",
-  "records": {
-   "home": [
-    "12-7",
-    "7-2",
-    "5-5"
-   ],
-   "away": [
-    "12-8",
-    "6-2",
-    "6-6"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401910066",
-  "utc": "2026-12-01T01:00Z",
-  "fecha": "2026-11-30",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "MIL",
-  "visita": "SA",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Milwaukee Bucks",
-  "visita_espn": "San Antonio Spurs",
-  "revisado": false,
-  "estadio": "Fiserv Forum",
-  "records": {
-   "home": [
-    "3-18",
-    "2-9",
-    "1-9"
-   ],
-   "away": [
-    "17-4",
-    "9-3",
-    "8-1"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910067",
   "utc": "2026-12-01T03:00Z",
   "fecha": "2026-11-30",
@@ -168,8 +110,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -222,
-    184
+    -203,
+    169
    ],
    "ml_abre": [
     -208,
@@ -177,15 +119,15 @@
    ],
    "spread": [
     -5.5,
-    -115,
+    null,
     5.5,
-    -106
+    -105
    ],
    "spread_abre": -5.5,
    "total": [
-    228.5,
-    -105,
-    -115
+    227.5,
+    -113,
+    -107
    ],
    "total_abre": 228.5
   }
@@ -405,18 +347,18 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -180,
-    151
+    -170,
+    143
    ],
    "ml_abre": [
     -167,
     141
    ],
    "spread": [
-    -4.5,
-    -110,
-    4.5,
-    -110
+    -3.5,
+    -113,
+    3.5,
+    -107
    ],
    "spread_abre": -4.5,
    "total": [
@@ -472,7 +414,7 @@
    ],
    "spread_abre": -3.5,
    "total": [
-    221.5,
+    220.5,
     -105,
     -115
    ],
@@ -554,9 +496,9 @@
   "estadio": "TD Garden",
   "records": {
    "home": [
-    "12-8",
+    "13-8",
     "6-2",
-    "6-6"
+    "7-6"
    ],
    "away": [
     "5-14",
@@ -583,8 +525,8 @@
   "estadio": "American Airlines Center",
   "records": {
    "home": [
-    "12-7",
-    "7-2",
+    "12-8",
+    "7-3",
     "5-5"
    ],
    "away": [
@@ -612,8 +554,8 @@
   "estadio": "Fiserv Forum",
   "records": {
    "home": [
-    "3-18",
-    "2-9",
+    "4-18",
+    "3-9",
     "1-9"
    ],
    "away": [
@@ -728,9 +670,9 @@
   "estadio": "Frost Bank Center",
   "records": {
    "home": [
-    "17-4",
+    "17-5",
     "9-3",
-    "8-1"
+    "8-2"
    ],
    "away": [
     "8-11",
@@ -915,22 +857,22 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -105,
-    -113
+    104,
+    -123
    ],
    "ml_abre": [
     133,
     -158
    ],
    "spread": [
-    2.5,
-    -108,
-    -2.5,
-    -112
+    1.5,
+    -106,
+    -1.5,
+    -114
    ],
    "spread_abre": 3.5,
    "total": [
-    228.5,
+    229.5,
     -107,
     -113
    ],
@@ -954,14 +896,14 @@
   "estadio": "American Airlines Center",
   "records": {
    "home": [
-    "12-7",
-    "7-2",
+    "12-8",
+    "7-3",
     "5-5"
    ],
    "away": [
-    "17-4",
+    "17-5",
     "9-3",
-    "8-1"
+    "8-2"
    ]
   },
   "momios": {
@@ -1011,9 +953,9 @@
     "8-3"
    ],
    "away": [
-    "12-8",
+    "13-8",
     "6-2",
-    "6-6"
+    "7-6"
    ]
   },
   "momios": {
@@ -1144,8 +1086,8 @@
     "2-7"
    ],
    "away": [
-    "3-18",
-    "2-9",
+    "4-18",
+    "3-9",
     "1-9"
    ]
   },
@@ -1574,8 +1516,8 @@
   "estadio": "Fiserv Forum",
   "records": {
    "home": [
-    "3-18",
-    "2-9",
+    "4-18",
+    "3-9",
     "1-9"
    ],
    "away": [
