@@ -53,16 +53,6 @@
  ],
  "Boston Celtics": [
   {
-   "id": "4351852",
-   "nombre": "Mitchell Robinson",
-   "pos": "C",
-   "estado": "Out",
-   "fecha": "2026-11-30",
-   "tipo": "Illness",
-   "regreso": "2026-11-30",
-   "nota": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports."
-  },
-  {
    "id": "4251",
    "nombre": "Paul George",
    "pos": "F",
@@ -270,7 +260,7 @@
    "pos": "G",
    "estado": "Out",
    "fecha": "2026-11-30",
-   "tipo": "Rest",
+   "tipo": "Knee",
    "regreso": "2026-12-02",
    "nota": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports."
   },
@@ -479,10 +469,10 @@
    "nombre": "Yanic Konan Niederhauser",
    "pos": "C",
    "estado": "Day-To-Day",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "tipo": "Toe",
    "regreso": "2026-12-01",
-   "nota": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports."
+   "nota": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports."
   },
   {
    "id": "6580",
@@ -601,6 +591,16 @@
  ],
  "Milwaukee Bucks": [
   {
+   "id": "4432848",
+   "nombre": "Jaime Jaquez Jr.",
+   "pos": "F",
+   "estado": "Out",
+   "fecha": "2026-12-01",
+   "tipo": "Ankle",
+   "regreso": "2026-12-02",
+   "nota": "Jaquez (ankle) won't play Monday against San Antonio."
+  },
+  {
    "id": "5214640",
    "nombre": "Kasparas Jakucionis",
    "pos": "G",
@@ -609,16 +609,6 @@
    "tipo": "Ankle",
    "regreso": "2026-12-02",
    "nota": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs."
-  },
-  {
-   "id": "4432848",
-   "nombre": "Jaime Jaquez Jr.",
-   "pos": "F",
-   "estado": "Day-To-Day",
-   "fecha": "2026-11-30",
-   "tipo": "Ankle",
-   "regreso": "2026-11-30",
-   "nota": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs."
   },
   {
    "id": "3133628",
@@ -736,6 +726,16 @@
   }
  ],
  "New York Knicks": [
+  {
+   "id": "2528426",
+   "nombre": "Jordan Clarkson",
+   "pos": "G",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-01",
+   "tipo": "Foot",
+   "regreso": "2026-12-01",
+   "nota": "Clarkson (foot) is questionable for Tuesday's game in Chicago."
+  },
   {
    "id": "6585",
    "nombre": "Andre Drummond",
@@ -937,54 +937,54 @@
  ],
  "Portland Trail Blazers": [
   {
+   "id": "4706557",
+   "nombre": "Chris Youngblood",
+   "pos": "G",
+   "estado": "Out",
+   "fecha": "2026-12-01",
+   "tipo": "Heel",
+   "regreso": "2026-12-01",
+   "nota": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves."
+  },
+  {
    "id": "4066211",
    "nombre": "Robert Williams III",
    "pos": "C",
    "estado": "Day-To-Day",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "tipo": "Illness",
    "regreso": "2026-12-01",
-   "nota": "Williams (illness) is out for Sunday's game against the Pelicans."
-  },
-  {
-   "id": "6606",
-   "nombre": "Damian Lillard",
-   "pos": "G",
-   "estado": "Day-To-Day",
-   "fecha": "2026-11-30",
-   "tipo": "Calf",
-   "regreso": "2026-12-01",
-   "nota": "Lillard (calf) is out for Sunday's game against the Pelicans."
+   "nota": "Williams (illness) is questionable for Tuesday's game against the Timberwolves."
   },
   {
    "id": "5217746",
    "nombre": "Yang Hansen",
    "pos": "C",
-   "estado": "Day-To-Day",
-   "fecha": "2026-11-30",
+   "estado": "Out",
+   "fecha": "2026-12-01",
    "tipo": "Ankle",
-   "regreso": "2026-12-01",
-   "nota": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans."
+   "regreso": "2026-12-03",
+   "nota": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves."
+  },
+  {
+   "id": "6606",
+   "nombre": "Damian Lillard",
+   "pos": "G",
+   "estado": "Out",
+   "fecha": "2026-12-01",
+   "tipo": "Calf",
+   "regreso": "2026-12-03",
+   "nota": "Lillard (calf) won't play in Tuesday's game against the Timberwolves."
   },
   {
    "id": "4683021",
    "nombre": "Deni Avdija",
    "pos": "F",
    "estado": "Day-To-Day",
-   "fecha": "2026-11-30",
-   "tipo": "Leg",
+   "fecha": "2026-12-01",
+   "tipo": "Quadriceps",
    "regreso": "2026-12-01",
-   "nota": "Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion."
-  },
-  {
-   "id": "4706557",
-   "nombre": "Chris Youngblood",
-   "pos": "G",
-   "estado": "Out",
-   "fecha": "2026-11-29",
-   "tipo": "Heel",
-   "regreso": "2026-12-05",
-   "nota": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans."
+   "nota": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves."
   },
   {
    "id": "4578893",
@@ -1040,16 +1040,6 @@
   }
  ],
  "San Antonio Spurs": [
-  {
-   "id": "4395723",
-   "nombre": "Keldon Johnson",
-   "pos": "F",
-   "estado": "Day-To-Day",
-   "fecha": "2026-11-30",
-   "tipo": "Knee",
-   "regreso": "2026-11-30",
-   "nota": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness."
-  },
   {
    "id": "5037871",
    "nombre": "Dylan Harper",
@@ -1128,11 +1118,11 @@
    "id": "3133602",
    "nombre": "Svi Mykhailiuk",
    "pos": "G",
-   "estado": "Day-To-Day",
-   "fecha": "2026-11-30",
+   "estado": "Out",
+   "fecha": "2026-12-01",
    "tipo": "Calf",
-   "regreso": "2026-12-01",
-   "nota": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix."
+   "regreso": "2026-12-03",
+   "nota": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State."
   },
   {
    "id": "4066336",
