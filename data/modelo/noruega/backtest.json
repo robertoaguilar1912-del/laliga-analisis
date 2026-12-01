@@ -10,46 +10,46 @@
  },
  "estrategias": {
   "modelo|BK|1x2|0.0": {
-   "n": 22,
-   "aciertos": 0.4090909090909091,
-   "cuota_media": 2.5436363636363635,
-   "ganancia_u": 1.23,
-   "roi": 0.05590909090909091,
+   "n": 18,
+   "aciertos": 0.3888888888888889,
+   "cuota_media": 2.450555555555556,
+   "ganancia_u": -0.6199999999999994,
+   "roi": -0.034444444444444416,
    "clv_medio": null,
    "pct_gana_cierre": null,
    "roi_ic95": [
-    -0.48318181818181816,
-    0.6222727272727272
+    -0.5955555555555555,
+    0.5777916666666667
    ],
-   "prob_roi_pos": 0.56875
+   "prob_roi_pos": 0.4515
   },
   "modelo|BK|1x2|0.03": {
-   "n": 9,
-   "aciertos": 0.3333333333333333,
-   "cuota_media": 3.0155555555555558,
-   "ganancia_u": -0.3899999999999997,
-   "roi": -0.0433333333333333,
+   "n": 8,
+   "aciertos": 0.375,
+   "cuota_media": 3.0175,
+   "ganancia_u": 0.6100000000000003,
+   "roi": 0.07625000000000004,
    "clv_medio": null,
    "pct_gana_cierre": null,
    "roi_ic95": [
     -1.0,
-    0.9466666666666667
+    1.15
    ],
-   "prob_roi_pos": 0.4025
+   "prob_roi_pos": 0.54675
   },
   "modelo|BK|1x2|0.05": {
-   "n": 7,
-   "aciertos": 0.42857142857142855,
-   "cuota_media": 3.077142857142857,
-   "ganancia_u": 1.6100000000000003,
-   "roi": 0.23000000000000004,
+   "n": 6,
+   "aciertos": 0.5,
+   "cuota_media": 3.09,
+   "ganancia_u": 2.6100000000000003,
+   "roi": 0.43500000000000005,
    "clv_medio": null,
    "pct_gana_cierre": null,
    "roi_ic95": [
-    -0.7271428571428571,
-    1.3714285714285717
+    -0.6816666666666666,
+    1.6016666666666666
    ],
-   "prob_roi_pos": 0.6335
+   "prob_roi_pos": 0.74675
   },
   "modelo|BK|1x2|0.1": {
    "n": 3,
@@ -67,7 +67,7 @@
   }
  },
  "principal": "modelo|BK|1x2|0.05",
- "referencia": "la cuota de cierre (Bet365 desde 2025; antes, el promedio del mercado), porque para esta liga no hay cuotas de apertura; la probabilidad es 25% el modelo y 75% el precio justo del mercado (aqu\u00ed Pinnacle al cierre, o el promedio; en la p\u00e1gina, DraftKings sin margen), como en la p\u00e1gina desde el 11 nov 2026; sin PICK si el momio est\u00e1 m\u00e1s de 2% por debajo del precio justo de Pinnacle del mismo momento (o del promedio del mercado, sin Pinnacle)",
+ "referencia": "la cuota de cierre (Bet365 desde 2025; antes, el promedio del mercado), porque para esta liga no hay cuotas de apertura; la probabilidad es 25% el modelo y 75% el precio justo del mercado (aqu\u00ed Pinnacle al cierre, o el promedio; en la p\u00e1gina, DraftKings sin margen), como en la p\u00e1gina desde el 11 nov 2026; sin PICK en \"Gana visita\" (regla de las ligas de Am\u00e9rica y las n\u00f3rdicas); sin PICK si el momio est\u00e1 m\u00e1s de 2% por debajo del precio justo de Pinnacle del mismo momento (o del promedio del mercado, sin Pinnacle)",
  "mercados": "solo resultado 1X2",
  "mensual": [
   {
@@ -77,8 +77,8 @@
   },
   {
    "mes": "2025-09",
-   "n": 2,
-   "ganancia": -2.0
+   "n": 1,
+   "ganancia": -1.0
   },
   {
    "mes": "2025-11",
@@ -96,9 +96,9 @@
  "por_temporada": [
   {
    "Season": "2025",
-   "n": 5,
-   "roi": 0.7220000000000001,
-   "ganancia": 3.6100000000000003
+   "n": 4,
+   "roi": 1.1525,
+   "ganancia": 4.61
   },
   {
    "Season": "2026",
@@ -108,11 +108,6 @@
   }
  ],
  "por_seleccion": [
-  {
-   "sel": "A",
-   "n": 1,
-   "roi": -1.0
-  },
   {
    "sel": "H",
    "n": 6,
@@ -129,24 +124,20 @@
    "u": -0.09000000000000008
   },
   {
-   "d": "2025-09-21",
-   "u": -1.09
-  },
-  {
    "d": "2025-11-09",
-   "u": 1.41
+   "u": 2.41
   },
   {
    "d": "2025-11-22",
-   "u": 3.6100000000000003
+   "u": 4.61
   },
   {
    "d": "2026-07-11",
-   "u": 2.6100000000000003
+   "u": 3.6100000000000003
   },
   {
    "d": "2026-07-22",
-   "u": 1.6100000000000003
+   "u": 2.6100000000000003
   }
  ],
  "calibracion": [

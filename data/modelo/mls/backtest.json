@@ -10,64 +10,64 @@
  },
  "estrategias": {
   "modelo|BK|1x2|0.0": {
-   "n": 70,
-   "aciertos": 0.44285714285714284,
-   "cuota_media": 2.7725714285714282,
-   "ganancia_u": 11.04,
-   "roi": 0.1577142857142857,
+   "n": 49,
+   "aciertos": 0.5102040816326531,
+   "cuota_media": 2.6389795918367347,
+   "ganancia_u": 13.920000000000002,
+   "roi": 0.28408163265306124,
    "clv_medio": null,
    "pct_gana_cierre": null,
    "roi_ic95": [
-    -0.15403571428571425,
-    0.47387500000000005
+    -0.08899999999999997,
+    0.659607142857143
    ],
-   "prob_roi_pos": 0.82625
+   "prob_roi_pos": 0.935
   },
   "modelo|BK|1x2|0.03": {
-   "n": 35,
-   "aciertos": 0.34285714285714286,
-   "cuota_media": 3.028,
-   "ganancia_u": 0.9000000000000017,
-   "roi": 0.025714285714285762,
+   "n": 25,
+   "aciertos": 0.4,
+   "cuota_media": 2.9944,
+   "ganancia_u": 4.75,
+   "roi": 0.19,
    "clv_medio": null,
    "pct_gana_cierre": null,
    "roi_ic95": [
-    -0.41432142857142856,
-    0.5071785714285715
+    -0.36605,
+    0.7821000000000004
    ],
-   "prob_roi_pos": 0.53825
+   "prob_roi_pos": 0.74325
   },
   "modelo|BK|1x2|0.05": {
-   "n": 17,
-   "aciertos": 0.4117647058823529,
-   "cuota_media": 2.9699999999999998,
-   "ganancia_u": 2.95,
-   "roi": 0.1735294117647059,
+   "n": 13,
+   "aciertos": 0.5384615384615384,
+   "cuota_media": 2.951538461538462,
+   "ganancia_u": 6.950000000000001,
+   "roi": 0.5346153846153847,
    "clv_medio": null,
    "pct_gana_cierre": null,
    "roi_ic95": [
-    -0.49117647058823527,
-    0.8764705882352941
+    -0.21173076923076914,
+    1.3153846153846156
    ],
-   "prob_roi_pos": 0.6865
+   "prob_roi_pos": 0.91575
   },
   "modelo|BK|1x2|0.1": {
-   "n": 7,
-   "aciertos": 0.5714285714285714,
-   "cuota_media": 2.792857142857143,
-   "ganancia_u": 4.3500000000000005,
-   "roi": 0.6214285714285716,
+   "n": 6,
+   "aciertos": 0.6666666666666666,
+   "cuota_media": 2.841666666666667,
+   "ganancia_u": 5.3500000000000005,
+   "roi": 0.8916666666666667,
    "clv_medio": null,
    "pct_gana_cierre": null,
    "roi_ic95": [
-    -0.5428571428571428,
-    1.6428571428571428
+    -0.1583333333333333,
+    1.916875000000001
    ],
-   "prob_roi_pos": 0.87325
+   "prob_roi_pos": 0.91875
   }
  },
  "principal": "modelo|BK|1x2|0.05",
- "referencia": "la cuota de cierre (Bet365 desde 2025; antes, el promedio del mercado), porque para esta liga no hay cuotas de apertura; la probabilidad es 25% el modelo y 75% el precio justo del mercado (aqu\u00ed Pinnacle al cierre, o el promedio; en la p\u00e1gina, DraftKings sin margen), como en la p\u00e1gina desde el 11 nov 2026; sin PICK si el momio est\u00e1 m\u00e1s de 2% por debajo del precio justo de Pinnacle del mismo momento (o del promedio del mercado, sin Pinnacle)",
+ "referencia": "la cuota de cierre (Bet365 desde 2025; antes, el promedio del mercado), porque para esta liga no hay cuotas de apertura; la probabilidad es 25% el modelo y 75% el precio justo del mercado (aqu\u00ed Pinnacle al cierre, o el promedio; en la p\u00e1gina, DraftKings sin margen), como en la p\u00e1gina desde el 11 nov 2026; sin PICK en \"Gana visita\" (regla de las ligas de Am\u00e9rica y las n\u00f3rdicas); sin PICK si el momio est\u00e1 m\u00e1s de 2% por debajo del precio justo de Pinnacle del mismo momento (o del promedio del mercado, sin Pinnacle)",
  "mercados": "solo resultado 1X2",
  "mensual": [
   {
@@ -82,8 +82,8 @@
   },
   {
    "mes": "2025-08",
-   "n": 3,
-   "ganancia": -0.6499999999999999
+   "n": 2,
+   "ganancia": 0.3500000000000001
   },
   {
    "mes": "2025-09",
@@ -102,8 +102,8 @@
   },
   {
    "mes": "2026-08",
-   "n": 4,
-   "ganancia": -4.0
+   "n": 1,
+   "ganancia": -1.0
   },
   {
    "mes": "2026-10",
@@ -111,7 +111,7 @@
    "ganancia": -1.0
   }
  ],
- "meses_positivos": 5,
+ "meses_positivos": 6,
  "meses_total": 8,
  "por_temporada": [
   {
@@ -128,23 +128,18 @@
   },
   {
    "Season": "2025",
-   "n": 9,
-   "roi": 0.2833333333333334,
-   "ganancia": 2.5500000000000003
+   "n": 8,
+   "roi": 0.44375000000000003,
+   "ganancia": 3.5500000000000003
   },
   {
    "Season": "2026",
-   "n": 6,
-   "roi": -0.525,
-   "ganancia": -3.15
+   "n": 3,
+   "roi": -0.04999999999999997,
+   "ganancia": -0.1499999999999999
   }
  ],
  "por_seleccion": [
-  {
-   "sel": "A",
-   "n": 4,
-   "roi": -1.0
-  },
   {
    "sel": "H",
    "n": 13,
@@ -165,60 +160,44 @@
    "u": 2.5500000000000003
   },
   {
-   "d": "2025-08-24",
-   "u": 1.5500000000000003
+   "d": "2025-08-31",
+   "u": 3.9000000000000004
   },
   {
-   "d": "2025-08-31",
+   "d": "2025-09-14",
    "u": 2.9000000000000004
   },
   {
    "d": "2025-09-14",
-   "u": 1.9000000000000004
-  },
-  {
-   "d": "2025-09-14",
-   "u": 4.0
+   "u": 5.0
   },
   {
    "d": "2025-09-21",
-   "u": 3.0
+   "u": 4.0
   },
   {
    "d": "2025-10-12",
-   "u": 4.7
+   "u": 5.7
   },
   {
    "d": "2025-10-13",
-   "u": 7.1
+   "u": 8.1
   },
   {
    "d": "2025-10-28",
-   "u": 6.1
+   "u": 7.1
   },
   {
    "d": "2026-07-26",
-   "u": 7.949999999999999
-  },
-  {
-   "d": "2026-08-16",
-   "u": 6.949999999999999
-  },
-  {
-   "d": "2026-08-20",
-   "u": 5.949999999999999
-  },
-  {
-   "d": "2026-08-23",
-   "u": 4.949999999999999
+   "u": 8.95
   },
   {
    "d": "2026-08-30",
-   "u": 3.9499999999999993
+   "u": 7.949999999999999
   },
   {
    "d": "2026-10-29",
-   "u": 2.9499999999999993
+   "u": 6.949999999999999
   }
  ],
  "calibracion": [

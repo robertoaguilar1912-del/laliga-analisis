@@ -159,7 +159,7 @@ def preparar(df, solo_cierre):
     return df
 
 
-def apuestas(df, book, thr, mercados, con_clv, reglas=False, gana_max=GANA_MAX, ev_max=None, sin_menos=False, pin_min=None):
+def apuestas(df, book, thr, mercados, con_clv, reglas=False, gana_max=GANA_MAX, ev_max=None, sin_menos=False, pin_min=None, sin_visita=False):
     """reglas: las de la página en las 8 ligas de Europa (picks.py): sin "Gana" con momio de GANA_MAX o más ni "Menos de"
     en los primeros SIN_MENOS_DIAS días de la temporada (columna 'dias'). ev_max: sin PICK con EV de ev_max o más (las ligas
     con 'ev_max' en config.py)."""
@@ -179,6 +179,8 @@ def apuestas(df, book, thr, mercados, con_clv, reglas=False, gana_max=GANA_MAX, 
             m &= odds < gana_max
         if reglas and outcome == 'U':
             m &= df.dias >= SIN_MENOS_DIAS
+        if sin_visita and outcome == 'A':    # América y las nórdicas: sin "Gana visita" (picks.VISITA, 1 dic 2026)
+            m &= False
         if sin_menos and outcome == 'U':     # ligas sin PICK en "Menos de" ('sin_menos' en config.py)
             m &= False
         if pin_min is not None and f'f{outcome}' in df:   # precio contra el justo de Pinnacle del mismo momento (PIN_MIN)
@@ -254,6 +256,9 @@ def evaluar(liga, df):
     sm = bool(LIGAS[liga].get('sin_menos')) and 'ou' in mercados
     if sm:
         ref += '; sin PICK en "Menos de" (regla de esta liga)'
+    sv = bool(solo_cierre)            # ligas de América y las nórdicas (fd_extra): sin "Gana visita" (picks.VISITA)
+    if sv:
+        ref += '; sin PICK en "Gana visita" (regla de las ligas de América y las nórdicas)'
     ref += f'; sin PICK si el momio está más de {-PIN_MIN:.0%} por debajo del precio justo de Pinnacle del mismo momento (o del promedio del mercado, sin Pinnacle)'
     if 'ou' in mercados:
         ref += ' (en más/menos goles, si paga menos que ese precio justo)'
@@ -265,8 +270,8 @@ def evaluar(liga, df):
     out = {'partidos': int(len(df)), 'desde': str(df.Date.min().date()), 'hasta': str(df.Date.max().date()), 'logloss': ll,
            'estrategias': {}, 'principal': principal, 'referencia': ref, 'mercados': mtxt}
     for thr in (0.0, 0.03, 0.05, 0.10):
-        out['estrategias'][f"modelo|{book}|{'+'.join(mercados)}|{thr}"] = resumen(apuestas(df, book, thr, mercados, con_clv, reglas, ev_max=ev_max, sin_menos=sm, pin_min=PIN_MIN))
-    b = apuestas(df, book, 0.05, mercados, con_clv, reglas, ev_max=ev_max, sin_menos=sm, pin_min=PIN_MIN)
+        out['estrategias'][f"modelo|{book}|{'+'.join(mercados)}|{thr}"] = resumen(apuestas(df, book, thr, mercados, con_clv, reglas, ev_max=ev_max, sin_menos=sm, pin_min=PIN_MIN, sin_visita=sv))
+    b = apuestas(df, book, 0.05, mercados, con_clv, reglas, ev_max=ev_max, sin_menos=sm, pin_min=PIN_MIN, sin_visita=sv)
     b['mes'] = b.Date.dt.to_period('M').astype(str)
     mensual = b.groupby('mes').agg(n=('profit', 'size'), ganancia=('profit', 'sum')).reset_index()
     out['mensual'] = mensual.to_dict('records')

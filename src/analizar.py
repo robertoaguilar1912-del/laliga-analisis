@@ -19,7 +19,7 @@ from datos import ascendidos, previos_nuevos, PREVIO_DESCENDIDO
 from liga import cargar_liga, codigo_temporada, nombres_mostrar
 from model import DixonColes, RECAL_1X2, PESO_MERCADO, HALF_LIFE, HALF_LIFE_MERCADO, XG_PESO, FORMA_XG, XG_LIGAS
 from mercado import implicitas
-from picks import un_pick_por_familia, reglas_europa, inicio_copa_uefa, GANA_MAX, GANA_MAX_COPAS, SIN_MENOS_DIAS
+from picks import un_pick_por_familia, reglas_europa, reglas_america, inicio_copa_uefa, GANA_MAX, GANA_MAX_COPAS, SIN_MENOS_DIAS
 from config import COPAS_UEFA, COPAS_CONMEBOL
 from corners import CornerModel, RematesModel
 from tiempos import por_tiempo, lam_mercado, INFO as TIEMPOS_INFO
@@ -863,6 +863,11 @@ def analizar_liga(liga):
             dias = int((fecha - inicio_copa_uefa(fecha)).days)
             reglas_europa(p['con_momio'], dias, GANA_MAX_COPAS)
             p['reglas'] = {'gana_max': GANA_MAX_COPAS, 'sin_menos': dias < SIN_MENOS_DIAS}
+    elif not L.get('region'):
+        # América y las nórdicas: sin PICK en "Gana visita" (1 dic 2026; ver VISITA en picks.py)
+        for p in partidos:
+            reglas_america(p['con_momio'])
+            p['reglas'] = {**(p.get('reglas') or {}), 'sin_visita': True}
     if L.get('sin_menos'):  # ligas sin PICK en "Menos de" (MLS, 7 nov 2026; ver config.py)
         for p in partidos:
             for r in p['con_momio']:

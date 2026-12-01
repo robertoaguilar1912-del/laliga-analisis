@@ -82,6 +82,13 @@ GANA_MAX = 2.00
 # contra −7.1% y +3.6% con 2.00. En las 8 ligas, 2.00-2.59 perdió en los dos periodos (−7.9% y −5.3%): ahí sigue 2.00.
 GANA_MAX_COPAS = 2.60
 SIN_MENOS_DIAS = 91
+# Ligas de América y las nórdicas (sin 'fd' ni 'region' en config.py): sin PICK en "Gana visita" (1 dic 2026). Prueba sin
+# mirar al futuro 2020-26 (prueba.predecir, cierre de football-data; scratchpad pinbase/): con EV +5%, 664 "Gana visita" −17.2%
+# ± 10.6%, en contra en 5 de 6 ligas (Argentina −21%, Brasil −30%, Liga MX −7%, Suecia −3%, MLS 0 de 4) y en 6 de 7 años;
+# con la regla de Pinnacle 46 −26%, y aun pagando igual o más que Pinnacle 29 −44%. En vivo (oct-nov 2026): 28 PICK, 5
+# ganados, −14.1 u (momio medio 3.67). El local en esas ligas no pierde (146 PICK con la regla, +14.9 u). Casi todos son
+# visitantes a 3.00 o más: ahí el modelo les da de más (4.00-6.00: 20.3% contra 18.7% real) y el precio justo también un poco.
+VISITA = {'2', 'H2:-0.5'}
 
 
 def inicio_copa_uefa(fecha):
@@ -89,6 +96,14 @@ def inicio_copa_uefa(fecha):
     import pandas as pd
     fecha = pd.Timestamp(fecha)
     return pd.Timestamp(f'{fecha.year if fecha.month >= 7 else fecha.year - 1}-08-15')
+
+
+def reglas_america(con_momio):
+    """Quita el PICK a "Gana visita" (ver VISITA). Va antes de un_pick_por_familia."""
+    for r in con_momio:
+        if r.get('veredicto') == 'PICK' and r['k'] in VISITA:
+            r['veredicto'], r['regla'] = 'MAYBE', 'visita'
+    return con_momio
 
 
 def reglas_europa(con_momio, dias, gana_max=GANA_MAX):
