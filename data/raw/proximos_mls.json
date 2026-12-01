@@ -17,8 +17,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -160,
-    130
+    -150,
+    120
    ],
    "spread": [
     [
@@ -132,9 +132,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    105,
-    250,
-    225
+    100,
+    245,
+    235
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -144,13 +144,57 @@
    "spread": [
     [
      "-0.5",
-     100
+     -105
     ],
     [
      "+0.5",
-     -140
+     -135
     ]
    ]
   }
+ },
+ {
+  "id": "401937601",
+  "utc": "2026-12-06T00:30Z",
+  "estadio": "",
+  "local_espn": "TBD Home",
+  "visita_espn": "Columbus Crew",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "eastern-conference-playoffs---semifinals",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401937455",
+  "utc": "2026-12-06T17:00Z",
+  "estadio": "Bank of America Stadium",
+  "local_espn": "Charlotte FC",
+  "visita_espn": "FC Cincinnati",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "eastern-conference-playoffs---semifinals",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401937600",
+  "utc": "2026-12-06T20:30Z",
+  "estadio": "Toyota Stadium",
+  "local_espn": "FC Dallas",
+  "visita_espn": "TBD Away",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "western-conference-playoffs---semifinals",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401937447",
+  "utc": "2026-12-06T23:30Z",
+  "estadio": "BC Place",
+  "local_espn": "Vancouver Whitecaps",
+  "visita_espn": "TBD Away",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "western-conference-playoffs---semifinals",
+  "neutral": false,
+  "momios": null
  }
 ]

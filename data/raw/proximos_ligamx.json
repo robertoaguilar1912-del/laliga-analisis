@@ -11,9 +11,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    100,
+    110,
     270,
-    230
+    205
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -23,11 +23,11 @@
    "spread": [
     [
      "-0.5",
-     -110
+     100
     ],
     [
      "+0.5",
-     -135
+     -150
     ]
    ]
   }
@@ -44,23 +44,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    140,
-    220,
-    200
+    125,
+    230,
+    205
    ],
    "ou_linea": 2.5,
    "ou": [
-    -110,
-    -125
+    -115,
+    -120
    ],
    "spread": [
     [
      "-0.5",
-     125
+     115
     ],
     [
      "+0.5",
-     -185
+     -170
     ]
    ]
   }
@@ -85,6 +85,28 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "apertura---semifinals",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    200,
+    225,
+    130
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -120,
+    -125
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -175
+    ],
+    [
+     "-0.5",
+     115
+    ]
+   ]
+  }
  }
 ]
