@@ -11,9 +11,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -575,
-    650,
-    850
+    -550,
+    600,
+    800
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -176,9 +176,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -120,
-    280,
-    245
+    -125,
+    290,
+    255
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -188,11 +188,11 @@
    "spread": [
     [
      "-0.5",
-     -125
+     -130
     ],
     [
      "+0.5",
-     -115
+     -110
     ]
    ]
   }
@@ -215,8 +215,8 @@
    ],
    "ou_linea": 3.5,
    "ou": [
-    100,
-    -130
+    -105,
+    -125
    ],
    "spread": [
     [
@@ -242,23 +242,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    340,
-    290,
-    -155
+    350,
+    300,
+    -165
    ],
-   "ou_linea": 2.5,
+   "ou_linea": 3.5,
    "ou": [
-    -180,
-    135
+    135,
+    -180
    ],
    "spread": [
     [
      "+0.5",
-     110
+     120
     ],
     [
      "-0.5",
-     -165
+     -175
     ]
    ]
   }
@@ -292,6 +292,39 @@
     [
      "-0.5",
      -125
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401884704",
+  "utc": "2026-12-11T19:30Z",
+  "estadio": "Volksparkstadion",
+  "local_espn": "Hamburg SV",
+  "visita_espn": "Schalke 04",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-bundesliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    115,
+    240,
+    190
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -145,
+    105
+   ],
+   "spread": [
+    [
+     "-0.5",
+     105
+    ],
+    [
+     "+0.5",
+     -165
     ]
    ]
   }

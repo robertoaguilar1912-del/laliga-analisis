@@ -143,9 +143,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    120,
-    210,
-    220
+    115,
+    205,
+    230
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -159,7 +159,7 @@
     ],
     [
      "+0.5",
-     -165
+     -160
     ]
    ]
   }
@@ -281,8 +281,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -140,
-    105
+    -135,
+    100
    ],
    "spread": [
     [
@@ -291,7 +291,7 @@
     ],
     [
      "+0.5",
-     -165
+     -170
     ]
    ]
   }
@@ -325,6 +325,39 @@
     [
      "+0.5",
      120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401874775",
+  "utc": "2026-12-11T19:45Z",
+  "estadio": "Stadio Friuli",
+  "local_espn": "Udinese",
+  "visita_espn": "Frosinone",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-italian-serie-a",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    170,
+    260,
+    120
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    115,
+    -160
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -170
+    ],
+    [
+     "-0.5",
+     110
     ]
    ]
   }

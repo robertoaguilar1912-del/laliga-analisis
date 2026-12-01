@@ -60,7 +60,7 @@
   "estadio": "Toyota Stadium",
   "local_espn": "FC Dallas",
   "visita_espn": "Portland Timbers",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_CANCELED",
   "tipo": "western-conference-playoffs---round-one",
   "neutral": false,
   "momios": null
@@ -78,7 +78,7 @@
  },
  {
   "id": "401933735",
-  "utc": "2026-12-03T01:00Z",
+  "utc": "2026-12-03T01:30Z",
   "estadio": "Energizer Park",
   "local_espn": "St. Louis CITY SC",
   "visita_espn": "LAFC",
@@ -88,9 +88,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    150,
-    245,
-    155
+    160,
+    240,
+    150
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -100,11 +100,11 @@
    "spread": [
     [
      "+0.5",
-     -205
+     -200
     ],
     [
      "-0.5",
-     145
+     140
     ]
    ]
   }

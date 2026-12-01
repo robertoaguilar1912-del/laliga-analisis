@@ -11,23 +11,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    475,
-    400,
-    -210
+    500,
+    425,
+    -225
    ],
    "ou_linea": 3.5,
    "ou": [
     -125,
-    100
+    105
    ],
    "spread": [
     [
      "+1.5",
-     -150
+     -145
     ],
     [
      "-1.5",
-     110
+     105
     ]
    ]
   }
@@ -77,23 +77,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -110,
+    -105,
     245,
-    310
+    295
    ],
    "ou_linea": 2.5,
    "ou": [
-    100,
+    105,
     -135
    ],
    "spread": [
     [
      "-0.5",
-     -120
+     -115
     ],
     [
      "+0.5",
-     -120
+     -125
     ]
    ]
   }
@@ -424,6 +424,39 @@
     [
      "-0.5",
      130
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882773",
+  "utc": "2026-12-11T20:00Z",
+  "estadio": "Estadio Martínez Valero",
+  "local_espn": "Elche",
+  "visita_espn": "Sevilla",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    225,
+    230,
+    120
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -105,
+    -130
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -160
+    ],
+    [
+     "-0.5",
+     105
     ]
    ]
   }

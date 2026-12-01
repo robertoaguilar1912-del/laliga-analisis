@@ -74,7 +74,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    115,
+    230,
+    215
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -115,
+    -130
+   ],
+   "spread": [
+    [
+     "-0.5",
+     105
+    ],
+    [
+     "+0.5",
+     -160
+    ]
+   ]
+  }
  },
  {
   "id": "401883095",
@@ -198,9 +220,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    140,
+    130,
     215,
-    190
+    205
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -210,11 +232,11 @@
    "spread": [
     [
      "-0.5",
-     125
+     115
     ],
     [
      "+0.5",
-     -195
+     -180
     ]
    ]
   }
@@ -346,5 +368,16 @@
    "ou": null,
    "spread": []
   }
+ },
+ {
+  "id": "401883094",
+  "utc": "2026-12-11T19:30Z",
+  "estadio": "Power Horse Stadium",
+  "local_espn": "Almería",
+  "visita_espn": "Albacete",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": null
  }
 ]
