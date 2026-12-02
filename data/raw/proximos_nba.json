@@ -9,10 +9,10 @@
   "visita": "IND",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Cleveland Cavaliers",
   "visita_espn": "Indiana Pacers",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Rocket Arena",
   "records": {
    "home": [
@@ -26,30 +26,7 @@
     "3-7"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -121,
-    102
-   ],
-   "ml_abre": [
-    -158,
-    133
-   ],
-   "spread": [
-    -1.5,
-    -110,
-    1.5,
-    -110
-   ],
-   "spread_abre": -5.5,
-   "total": [
-    234.5,
-    -112,
-    -108
-   ],
-   "total_abre": 237.5
-  }
+  "momios": null
  },
  {
   "id": "401910069",
@@ -61,10 +38,10 @@
   "visita": "MEM",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Philadelphia 76ers",
   "visita_espn": "Memphis Grizzlies",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Xfinity Mobile Arena",
   "records": {
    "home": [
@@ -78,30 +55,7 @@
     "10-1"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -173,
-    145
-   ],
-   "ml_abre": [
-    -208,
-    173
-   ],
-   "spread": [
-    -3.5,
-    -114,
-    3.5,
-    -106
-   ],
-   "spread_abre": -5.5,
-   "total": [
-    225.5,
-    -105,
-    -115
-   ],
-   "total_abre": 228.5
-  }
+  "momios": null
  },
  {
   "id": "401910070",
@@ -131,10 +85,10 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    -147,
-    124
+    -146,
+    123
    ],
    "ml_abre": [
     -147,
@@ -183,7 +137,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     261,
     -324
@@ -220,7 +174,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Houston Rockets",
   "visita_espn": "Toronto Raptors",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Toyota Center (Houston)",
   "records": {
    "home": [
@@ -235,7 +189,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -217,
     180
@@ -287,7 +241,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -249,
     205
@@ -298,9 +252,9 @@
    ],
    "spread": [
     -6.5,
-    -110,
+    -109,
     6.5,
-    -110
+    -111
    ],
    "spread_abre": -6.5,
    "total": [
@@ -339,7 +293,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -191,
     160
@@ -391,10 +345,10 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    -135,
-    114
+    -142,
+    120
    ],
    "ml_abre": [
     -141,
@@ -402,15 +356,15 @@
    ],
    "spread": [
     -2.5,
-    -105,
+    -110,
     2.5,
-    -115
+    -110
    ],
    "spread_abre": -3.5,
    "total": [
-    216.5,
-    -114,
-    -106
+    217.5,
+    -105,
+    -115
    ],
    "total_abre": 221.5
   }
@@ -849,10 +803,10 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    106,
-    -125
+    104,
+    -123
    ],
    "ml_abre": [
     133,
@@ -867,8 +821,8 @@
    "spread_abre": 3.5,
    "total": [
     229.5,
-    -108,
-    -112
+    -107,
+    -113
    ],
    "total_abre": 227.5
   }
@@ -901,7 +855,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     251,
     -310
@@ -953,7 +907,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     105,
     -125
@@ -1005,7 +959,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -217,
     180
@@ -1663,6 +1617,238 @@
     "16-5",
     "11-1",
     "5-4"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910090",
+  "utc": "2026-12-12T22:00Z",
+  "fecha": "2026-12-12",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "MEM",
+  "visita": "MIL",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Memphis Grizzlies",
+  "visita_espn": "Milwaukee Bucks",
+  "revisado": false,
+  "estadio": "FedExForum",
+  "records": {
+   "home": [
+    "15-6",
+    "5-5",
+    "10-1"
+   ],
+   "away": [
+    "4-18",
+    "3-9",
+    "1-9"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910091",
+  "utc": "2026-12-13T00:00Z",
+  "fecha": "2026-12-12",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "WSH",
+  "visita": "CHA",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Washington Wizards",
+  "visita_espn": "Charlotte Hornets",
+  "revisado": false,
+  "estadio": "Capital One Arena",
+  "records": {
+   "home": [
+    "7-14",
+    "3-7",
+    "4-7"
+   ],
+   "away": [
+    "5-14",
+    "4-7",
+    "1-7"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910092",
+  "utc": "2026-12-13T00:30Z",
+  "fecha": "2026-12-12",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "PHI",
+  "visita": "ORL",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Philadelphia 76ers",
+  "visita_espn": "Orlando Magic",
+  "revisado": false,
+  "estadio": "Xfinity Mobile Arena",
+  "records": {
+   "home": [
+    "16-5",
+    "8-3",
+    "8-2"
+   ],
+   "away": [
+    "9-10",
+    "1-6",
+    "8-4"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910093",
+  "utc": "2026-12-13T01:00Z",
+  "fecha": "2026-12-12",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "CLE",
+  "visita": "GS",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Cleveland Cavaliers",
+  "visita_espn": "Golden State Warriors",
+  "revisado": false,
+  "estadio": "Rocket Arena",
+  "records": {
+   "home": [
+    "9-11",
+    "7-4",
+    "2-7"
+   ],
+   "away": [
+    "11-9",
+    "9-1",
+    "2-8"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910094",
+  "utc": "2026-12-13T01:30Z",
+  "fecha": "2026-12-12",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "MIA",
+  "visita": "NY",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Miami Heat",
+  "visita_espn": "New York Knicks",
+  "revisado": false,
+  "estadio": "Kaseya Center",
+  "records": {
+   "home": [
+    "12-7",
+    "6-3",
+    "6-4"
+   ],
+   "away": [
+    "12-8",
+    "7-5",
+    "5-3"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910095",
+  "utc": "2026-12-13T02:00Z",
+  "fecha": "2026-12-12",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "PHX",
+  "visita": "MIN",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Phoenix Suns",
+  "visita_espn": "Minnesota Timberwolves",
+  "revisado": false,
+  "estadio": "Mortgage Matchup Center",
+  "records": {
+   "home": [
+    "9-10",
+    "5-5",
+    "4-5"
+   ],
+   "away": [
+    "15-6",
+    "9-4",
+    "6-2"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910096",
+  "utc": "2026-12-13T02:30Z",
+  "fecha": "2026-12-12",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "UTAH",
+  "visita": "DEN",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Utah Jazz",
+  "visita_espn": "Denver Nuggets",
+  "revisado": false,
+  "estadio": "Delta Center",
+  "records": {
+   "home": [
+    "4-17",
+    "2-10",
+    "2-7"
+   ],
+   "away": [
+    "11-8",
+    "4-4",
+    "6-4"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910097",
+  "utc": "2026-12-13T03:00Z",
+  "fecha": "2026-12-12",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "POR",
+  "visita": "ATL",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Portland Trail Blazers",
+  "visita_espn": "Atlanta Hawks",
+  "revisado": false,
+  "estadio": "Moda Center",
+  "records": {
+   "home": [
+    "14-6",
+    "6-2",
+    "8-4"
+   ],
+   "away": [
+    "13-6",
+    "5-3",
+    "8-3"
    ]
   },
   "momios": null
