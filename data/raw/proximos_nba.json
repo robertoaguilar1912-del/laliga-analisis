@@ -9,7 +9,7 @@
   "visita": "IND",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Cleveland Cavaliers",
   "visita_espn": "Indiana Pacers",
   "revisado": false,
@@ -125,10 +125,10 @@
   "visita": "TOR",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Houston Rockets",
   "visita_espn": "Toronto Raptors",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Toyota Center (Houston)",
   "records": {
    "home": [
@@ -142,30 +142,7 @@
     "4-4"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -217,
-    180
-   ],
-   "ml_abre": [
-    -264,
-    217
-   ],
-   "spread": [
-    -5.5,
-    -115,
-    5.5,
-    -105
-   ],
-   "spread_abre": -7.5,
-   "total": [
-    214.5,
-    -115,
-    -105
-   ],
-   "total_abre": 220.5
-  }
+  "momios": null
  },
  {
   "id": "401910073",
@@ -180,7 +157,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Phoenix Suns",
   "visita_espn": "LA Clippers",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
@@ -195,7 +172,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -249,
     205
@@ -232,7 +209,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Golden State Warriors",
   "visita_espn": "Utah Jazz",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Chase Center",
   "records": {
    "home": [
@@ -247,7 +224,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -191,
     160
@@ -265,8 +242,8 @@
    "spread_abre": -4.5,
    "total": [
     216.5,
-    -107,
-    -113
+    -112,
+    -108
    ],
    "total_abre": 215.5
   }
@@ -299,7 +276,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -142,
     120
@@ -317,8 +294,8 @@
    "spread_abre": -3.5,
    "total": [
     217.5,
-    -105,
-    -115
+    -112,
+    -108
    ],
    "total_abre": 221.5
   }
@@ -409,10 +386,10 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    -569,
-    426
+    -596,
+    442
    ],
    "ml_abre": [
     -569,
@@ -461,20 +438,20 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    -109,
-    -109
+    -114,
+    -103
    ],
    "ml_abre": [
     -109,
     -109
    ],
    "spread": [
-    1.5,
-    -120,
     -1.5,
-    100
+    -106,
+    1.5,
+    -114
    ],
    "spread_abre": 1.5,
    "total": [
@@ -571,7 +548,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -486,
     373
@@ -826,7 +803,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     104,
     -123
@@ -878,7 +855,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     251,
     -310
@@ -930,7 +907,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     105,
     -125
@@ -982,7 +959,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -217,
     180
