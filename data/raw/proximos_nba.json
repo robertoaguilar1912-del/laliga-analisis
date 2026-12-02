@@ -1,34 +1,5 @@
 [
  {
-  "id": "401910070",
-  "utc": "2026-12-02T00:30Z",
-  "fecha": "2026-12-01",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "MIA",
-  "visita": "ATL",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Miami Heat",
-  "visita_espn": "Atlanta Hawks",
-  "revisado": false,
-  "estadio": "Kaseya Center",
-  "records": {
-   "home": [
-    "12-7",
-    "6-3",
-    "6-4"
-   ],
-   "away": [
-    "13-6",
-    "5-3",
-    "8-3"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910071",
   "utc": "2026-12-02T01:00Z",
   "fecha": "2026-12-01",
@@ -67,7 +38,7 @@
   "visita": "TOR",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Houston Rockets",
   "visita_espn": "Toronto Raptors",
   "revisado": false,
@@ -96,7 +67,7 @@
   "visita": "LAC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Phoenix Suns",
   "visita_espn": "LA Clippers",
   "revisado": false,
@@ -128,7 +99,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Golden State Warriors",
   "visita_espn": "Utah Jazz",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Chase Center",
   "records": {
    "home": [
@@ -143,7 +114,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -191,
     160
@@ -195,26 +166,26 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    -161,
-    135
+    -173,
+    145
    ],
    "ml_abre": [
     -141,
     119
    ],
    "spread": [
-    -3.5,
-    -114,
-    3.5,
-    -106
+    -4.5,
+    -108,
+    4.5,
+    -112
    ],
    "spread_abre": -3.5,
    "total": [
     219.5,
-    -110,
-    -110
+    -114,
+    -106
    ],
    "total_abre": 221.5
   }
@@ -305,7 +276,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -620,
     454
@@ -357,7 +328,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -109,
     -109
@@ -374,9 +345,9 @@
    ],
    "spread_abre": 1.5,
    "total": [
-    220.5,
-    -106,
-    -114
+    219.5,
+    -114,
+    -106
    ],
    "total_abre": 220.5
   }
@@ -467,7 +438,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -509,
     388
@@ -508,9 +479,9 @@
   "estadio": "State Farm Arena",
   "records": {
    "home": [
-    "13-6",
+    "13-7",
     "5-3",
-    "8-3"
+    "8-4"
    ],
    "away": [
     "7-14",
@@ -624,8 +595,8 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "12-7",
-    "6-3",
+    "13-7",
+    "7-3",
     "6-4"
    ],
    "away": [
@@ -711,9 +682,9 @@
   "estadio": "State Farm Arena",
   "records": {
    "home": [
-    "13-6",
+    "13-7",
     "5-3",
-    "8-3"
+    "8-4"
    ],
    "away": [
     "17-5",
@@ -722,7 +693,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     104,
     -123
@@ -774,7 +745,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     251,
     -310
@@ -826,7 +797,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     105,
     -125
@@ -878,7 +849,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -217,
     180
@@ -1127,8 +1098,8 @@
     "4-7"
    ],
    "away": [
-    "12-7",
-    "6-3",
+    "13-7",
+    "7-3",
     "6-4"
    ]
   },
@@ -1354,8 +1325,8 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "12-7",
-    "6-3",
+    "13-7",
+    "7-3",
     "6-4"
    ],
    "away": [
@@ -1673,8 +1644,8 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "12-7",
-    "6-3",
+    "13-7",
+    "7-3",
     "6-4"
    ],
    "away": [
@@ -1765,9 +1736,9 @@
     "8-4"
    ],
    "away": [
-    "13-6",
+    "13-7",
     "5-3",
-    "8-3"
+    "8-4"
    ]
   },
   "momios": null
