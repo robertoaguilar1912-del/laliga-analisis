@@ -5,7 +5,7 @@
   "estadio": "Stamford Bridge",
   "local_espn": "Chelsea",
   "visita_espn": "Crystal Palace",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -154,7 +154,7 @@
   "estadio": "The MKM Stadium",
   "local_espn": "Hull City",
   "visita_espn": "Nottingham Forest",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -303,7 +303,7 @@
   "estadio": "Anfield",
   "local_espn": "Liverpool",
   "visita_espn": "Sunderland",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -313,8 +313,11 @@
     450,
     850
    ],
-   "ou_linea": null,
-   "ou": null,
+   "ou_linea": 2.5,
+   "ou": [
+    -165,
+    135
+   ],
    "spread": [
     [
      "-1.5",
@@ -449,7 +452,7 @@
   "estadio": "Etihad Stadium",
   "local_espn": "Manchester City",
   "visita_espn": "Leeds United",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -1339,7 +1342,7 @@
    "ou_linea": 2.5,
    "ou": [
     -145,
-    115
+    120
    ],
    "spread": [
     [
