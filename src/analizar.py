@@ -10,6 +10,7 @@ import json
 import re
 import traceback
 import unicodedata
+from datetime import timedelta
 
 import numpy as np
 import pandas as pd
@@ -838,6 +839,8 @@ def analizar_liga(liga):
         e['ultimos'] = ultimos(hist_h2h, t, nombre)
     pb = RAW / f'bajas_{liga}.json'
     bajas = json.load(open(pb)) if pb.exists() else {}
+    viejo = (ahora() - timedelta(hours=48)).isoformat(timespec='minutes')
+    bajas = {k: v for k, v in bajas.items() if (v.get('visto') or '') >= viejo}     # FotMob dejó de actualizar el 30 nov
     try:                                  # desde el 2 dic 2026: las de API-Football (FotMob ya no responde; ver fuentes.py)
         from fuentes import bajas_api_football
         bajas.update(bajas_api_football(liga))
