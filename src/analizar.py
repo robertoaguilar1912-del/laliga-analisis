@@ -840,7 +840,7 @@ def analizar_liga(liga):
     pb = RAW / f'bajas_{liga}.json'
     bajas = json.load(open(pb)) if pb.exists() else {}
     viejo = (ahora() - timedelta(hours=48)).isoformat(timespec='minutes')
-    bajas = {k: v for k, v in bajas.items() if (v.get('visto') or '') >= viejo}     # FotMob dejó de actualizar el 30 nov
+    bajas = {k: v for k, v in bajas.items() if (v.get('visto') or '') >= viejo}     # FotMob dejó de responder el 1 dic por la tarde
     try:                                  # desde el 2 dic 2026: las de API-Football (FotMob ya no responde; ver fuentes.py)
         from fuentes import bajas_api_football
         bajas.update(bajas_api_football(liga))

@@ -447,8 +447,8 @@ def descargar_lesiones():
 
 
 def bajas_api_football(liga):
-    """Bajas de API-Football con la forma de las de FotMob (descargar_bajas), por id de ESPN. Desde el 30 nov 2026 FotMob no
-    responde a las consultas automáticas (diag_fotmob.py: 'matches' llega vacío). Es la misma fuente con que se probó
+    """Bajas de API-Football con la forma de las de FotMob (descargar_bajas), por id de ESPN. Desde la tarde del 1 dic 2026 (y en una
+    corrida del 30 nov) FotMob no responde a las consultas automáticas (diag_fotmob.py: 'matches' llega vacío). Es la misma fuente con que se probó
     alineacion.BAJAS_HAB el 4 nov (lesionados y sancionados de cada partido de API-Football; 'Questionable' = en duda). No trae
     valor de mercado: _lado_bajas cuenta a los titulares habituales (PESO_TITULAR) y bajas_habituales, sus minutos."""
     les = _leer_json(RAW / f'lesiones_{liga}.json', [])
