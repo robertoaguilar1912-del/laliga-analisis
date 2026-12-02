@@ -18,7 +18,7 @@ from datetime import datetime, timedelta
 
 import requests
 
-from config import RAW, ESPN_DIR, LIGAS, ahora, temporadas, temporada_actual, inicio_temporada, DIAS_PROXIMOS
+from config import RAW, DATOS, ESPN_DIR, LIGAS, ahora, temporadas, temporada_actual, inicio_temporada, DIAS_PROXIMOS
 
 UA = {'User-Agent': 'Mozilla/5.0 (laliga-analisis; uso personal)'}
 ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer'
@@ -431,7 +431,8 @@ def descargar_lesiones():
                 continue
             pl = r_.get('player') or {}
             out.append({'equipo': (r_.get('team') or {}).get('name'), 'jugador': pl.get('name'), 'tipo': pl.get('type'),
-                        'motivo': pl.get('reason'), 'fecha': fecha})
+                        'motivo': pl.get('reason'), 'fecha': fecha, 'fixture': (r_.get('fixture') or {}).get('id'),
+                        'equipo_id': (r_.get('team') or {}).get('id'), 'jugador_id': pl.get('id')})
         e['lesiones_proximas'] = len(out)
         estado['ligas'][liga] = e
         if e['errores']:
@@ -443,6 +444,53 @@ def descargar_lesiones():
         print(f"  API-Football {L['nombre']}: {len(out)} lesiones o sanciones para próximos partidos")
     json.dump(estado, open(estado_p, 'w'), ensure_ascii=False, indent=1)
 
+
+
+def bajas_api_football(liga):
+    """Bajas de API-Football con la forma de las de FotMob (descargar_bajas), por id de ESPN. Desde el 30 nov 2026 FotMob no
+    responde a las consultas automáticas (diag_fotmob.py: 'matches' llega vacío). Es la misma fuente con que se probó
+    alineacion.BAJAS_HAB el 4 nov (lesionados y sancionados de cada partido de API-Football; 'Questionable' = en duda). No trae
+    valor de mercado: _lado_bajas cuenta a los titulares habituales (PESO_TITULAR) y bajas_habituales, sus minutos."""
+    les = _leer_json(RAW / f'lesiones_{liga}.json', [])
+    af = (_leer_json(RAW / f'af_{liga}.json', {}) or {}).get('partidos') or {}
+    if not les or not af:
+        return {}
+    fix = {}
+    for p in sorted((DATOS / 'af' / liga).glob('20*.json'))[-2:]:
+        for i, m in ((_leer_json(p, {}) or {}).get('partidos') or {}).items():
+            if m.get('h') is not None:
+                fix[str(i)] = (m['h'], m['a'])
+    por_fix = {}
+    for x in les:
+        if x.get('fixture') and x.get('jugador'):
+            por_fix.setdefault(str(x['fixture']), []).append(x)
+    out, visto = {}, ahora().isoformat(timespec='minutes')
+    for eid, x in af.items():
+        f = str(x.get('af') or '')
+        filas, ha = por_fix.get(f), fix.get(f)
+        if not filas or not ha:
+            continue
+        lado = {}
+        for nombre, tid in (('local', ha[0]), ('visita', ha[1])):
+            faltan, vistos = [], set()
+            for y in filas:
+                if y.get('equipo_id') != tid or y['jugador'] in vistos:
+                    continue
+                vistos.add(y['jugador'])
+                mot = y.get('motivo') or ''
+                faltan.append({'nombre': y['jugador'], 'tipo': 'Sanción' if re.search(r'suspen|card', mot, re.I) else 'Lesión',
+                               'regreso': '', 'duda': y.get('tipo') == 'Questionable', 'valor': 0.0, 'titular': False,
+                               'importante': False})
+            lado[nombre] = {'faltan': faltan, 'valor_xi': 0, 'perdida': 0.0, 'perdida_duda': 0.0}
+        out[str(eid)] = {'fuente': 'API-Football', 'visto': visto, 'xi': '', **lado}
+    return out
+
+
+def _leer_json(p, defecto):
+    try:
+        return json.load(open(p)) if p.exists() else defecto
+    except (OSError, ValueError):
+        return defecto
 
 
 # ------------------------------------------------------------------ FotMob (bajas)

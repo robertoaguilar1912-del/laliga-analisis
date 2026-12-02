@@ -722,6 +722,7 @@ def aplicar_bajas(partidos, bajas, equipos):
         if b:
             p['bajas'] = {lado: _lado_bajas(b[lado], (equipos.get(t) or {}).get('habituales') or [])
                           for lado, t in (('local', p['local_fd']), ('visita', p['visita_fd']))}
+            p['bajas_fuente'] = b.get('fuente') or 'FotMob'
         if b or p.get('alineacion'):
             ajustar_bajas(p)
         if not b:
@@ -730,7 +731,8 @@ def aplicar_bajas(partidos, bajas, equipos):
             if t in equipos and t not in vistos:
                 vistos.add(t)
                 equipos[t]['lesiones'] = [{'nombre': f['nombre'], 'tipo': 'Duda' if f['duda'] else 'Baja', 'importante': f['importante'],
-                                           'motivo': f"{f['tipo']} · {f['regreso'] if f['duda'] else 'vuelve: ' + f['regreso']}", 'fuente': 'FotMob'}
+                                           'motivo': f['tipo'] + ((f" · {f['regreso']}" if f['duda'] else f" · vuelve: {f['regreso']}") if f['regreso'] else ''),
+                                           'fuente': p['bajas_fuente']}
                                           for f in p['bajas'][lado]['faltan']]
 
 
@@ -836,6 +838,11 @@ def analizar_liga(liga):
         e['ultimos'] = ultimos(hist_h2h, t, nombre)
     pb = RAW / f'bajas_{liga}.json'
     bajas = json.load(open(pb)) if pb.exists() else {}
+    try:                                  # desde el 2 dic 2026: las de API-Football (FotMob ya no responde; ver fuentes.py)
+        from fuentes import bajas_api_football
+        bajas.update(bajas_api_football(liga))
+    except Exception as e:
+        print(f'  bajas de API-Football {liga}: {e!r}')
     try:                                  # once confirmado de API-Football contra el habitual (ver alineacion.py)
         alineacion.aplicar(partidos, liga, bajas)
     except Exception as e:
@@ -931,7 +938,8 @@ def analizar_liga(liga):
            'tramos': TRAMOS, 'liga': resumen_liga, 'tabla': tabla, 'equipos': equipos, 'partidos': partidos,
            'backtest': backtest, 'experimentos': json.load(open(ex)) if ex.exists() else [],
            'con_lesiones': bool(bajas) or (RAW / f'lesiones_{liga}.json').exists(),
-           'fuente_lesiones': 'FotMob' if bajas else ('API-Football' if (RAW / f'lesiones_{liga}.json').exists() else None)}
+           'fuente_lesiones': (('API-Football' if any(v.get('fuente') == 'API-Football' for v in bajas.values()) else 'FotMob') if bajas
+                               else ('API-Football' if (RAW / f'lesiones_{liga}.json').exists() else None))}
     (DATOS / 'ligas').mkdir(exist_ok=True)
     json.dump(limpiar(out), open(DATOS / 'ligas' / f'{liga}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     print(f"  {L['nombre']}: {len(partidos)} partidos próximos, {len(equipos)} equipos, datos hasta {out['datos_hasta']}"
