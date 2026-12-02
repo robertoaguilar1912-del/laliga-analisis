@@ -1,0 +1,74 @@
+[
+ {
+  "prueba": "data/matches",
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ {
+  "prueba": "data/matches",
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ {
+  "prueba": "data/matches+tz",
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ {
+  "prueba": "data/matches+tz",
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ {
+  "prueba": "matches",
+  "cabeceras_extra": false,
+  "http": 404,
+  "tipo": "",
+  "bytes": 0,
+  "inicio": ""
+ },
+ {
+  "prueba": "matches",
+  "cabeceras_extra": true,
+  "http": 404,
+  "tipo": "",
+  "bytes": 0,
+  "inicio": ""
+ },
+ {
+  "prueba": "matches+tz",
+  "cabeceras_extra": false,
+  "http": 404,
+  "tipo": "",
+  "bytes": 0,
+  "inicio": ""
+ },
+ {
+  "prueba": "matches+tz",
+  "cabeceras_extra": true,
+  "http": 404,
+  "tipo": "",
+  "bytes": 0,
+  "inicio": ""
+ },
+ {
+  "prueba": "data/leagues 87",
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ {
+  "prueba": "data/leagues 87",
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ {
+  "prueba": "leagues 87",
+  "cabeceras_extra": false,
+  "http": 404,
+  "tipo": "",
+  "bytes": 0,
+  "inicio": ""
+ },
+ {
+  "prueba": "leagues 87",
+  "cabeceras_extra": true,
+  "http": 404,
+  "tipo": "",
+  "bytes": 0,
+  "inicio": ""
+ }
+]
