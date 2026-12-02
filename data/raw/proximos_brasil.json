@@ -11,9 +11,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -230,
+    -220,
     340,
-    650
+    600
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -27,7 +27,7 @@
     ],
     [
      "+1.5",
-     -175
+     -180
     ]
    ]
   }
@@ -44,9 +44,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    100,
-    275,
-    245
+    105,
+    270,
+    235
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -56,11 +56,11 @@
    "spread": [
     [
      "-0.5",
-     -110
+     -105
     ],
     [
      "+0.5",
-     -130
+     -135
     ]
    ]
   },
@@ -193,23 +193,139 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    100,
-    295,
+    105,
+    285,
     230
    ],
    "ou_linea": 3.5,
    "ou": [
-    120,
-    -160
+    125,
+    -165
    ],
    "spread": [
     [
      "-0.5",
-     -110
+     -105
     ],
     [
      "+0.5",
-     -125
+     -130
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Cruzeiro": [
+    [
+     "108347",
+     "Cássio",
+     "SUB"
+    ],
+    [
+     "280978",
+     "Kaio Jorge",
+     "SUB"
+    ],
+    [
+     "236111",
+     "Fabrício Bruno",
+     "SUB"
+    ],
+    [
+     "216098",
+     "Matheus Pereira",
+     "SUB"
+    ],
+    [
+     "176810",
+     "Lucas Villalba",
+     "SUB"
+    ],
+    [
+     "402423",
+     "Zé Lucas",
+     "SUB"
+    ],
+    [
+     "254032",
+     "Matías Viña",
+     "SUB"
+    ],
+    [
+     "404202",
+     "Felipe Morais",
+     "SUB"
+    ],
+    [
+     "403572",
+     "Kauã Moraes Silva",
+     "SUB"
+    ],
+    [
+     "268221",
+     "Matheus Henrique",
+     "SUB"
+    ],
+    [
+     "210135",
+     "Gerson",
+     "SUB"
+    ]
+   ],
+   "Internacional": [
+    [
+     "361392",
+     "Kauan",
+     "G"
+    ],
+    [
+     "309131",
+     "Brian Aguirre",
+     "D"
+    ],
+    [
+     "222664",
+     "Juninho",
+     "D"
+    ],
+    [
+     "200562",
+     "Guillermo Maripán",
+     "D"
+    ],
+    [
+     "304656",
+     "Matheus Bahia",
+     "M"
+    ],
+    [
+     "287903",
+     "Vitinho",
+     "M"
+    ],
+    [
+     "229574",
+     "Ronaldo",
+     "M"
+    ],
+    [
+     "286704",
+     "Rodrigo Villagra",
+     "M"
+    ],
+    [
+     "213239",
+     "Thiago Maia",
+     "M"
+    ],
+    [
+     "165232",
+     "Alan Patrick",
+     "M"
+    ],
+    [
+     "270260",
+     "Alerrando",
+     "F"
     ]
    ]
   }
@@ -243,6 +359,122 @@
     [
      "+2.5",
      120
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Flamengo": [
+    [
+     "215388",
+     "Agustín Rossi",
+     "G"
+    ],
+    [
+     "170369",
+     "Danilo",
+     "CD-L"
+    ],
+    [
+     "252316",
+     "Léo Ortiz",
+     "CD-R"
+    ],
+    [
+     "125514",
+     "Alex Sandro",
+     "LB"
+    ],
+    [
+     "188368",
+     "Guillermo Varela",
+     "RB"
+    ],
+    [
+     "179767",
+     "Giorgian de Arrascaeta",
+     "AM"
+    ],
+    [
+     "165778",
+     "Jorginho",
+     "LM"
+    ],
+    [
+     "334752",
+     "Evertton",
+     "RM"
+    ],
+    [
+     "235017",
+     "Pedro",
+     "F"
+    ],
+    [
+     "253937",
+     "Samuel Lino",
+     "AM-L"
+    ],
+    [
+     "201683",
+     "Bruno Henrique",
+     "AM-R"
+    ]
+   ],
+   "Chapecoense": [
+    [
+     "269645",
+     "Matheus",
+     "G"
+    ],
+    [
+     "338663",
+     "Kauan",
+     "CD-L"
+    ],
+    [
+     "319649",
+     "Eduardo Doma",
+     "CD-R"
+    ],
+    [
+     "301225",
+     "Fernando",
+     "LB"
+    ],
+    [
+     "250918",
+     "Victor Caetano",
+     "RB"
+    ],
+    [
+     "287768",
+     "Max",
+     "AM"
+    ],
+    [
+     "396967",
+     "David",
+     "LM"
+    ],
+    [
+     "202554",
+     "Yago Felipe",
+     "RM"
+    ],
+    [
+     "3108270",
+     "Túlio Eduardo Silva De Oliveira",
+     "F"
+    ],
+    [
+     "234012",
+     "Bruno",
+     "AM-L"
+    ],
+    [
+     "285446",
+     "Heitor",
+     "AM-R"
     ]
    ]
   }
@@ -408,23 +640,139 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    135,
-    255,
-    190
+    120,
+    265,
+    205
    ],
    "ou_linea": 2.5,
    "ou": [
-    -150,
-    115
+    -160,
+    120
    ],
    "spread": [
     [
      "-0.5",
-     120
+     110
     ],
     [
      "+0.5",
-     -170
+     -150
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Palmeiras": [
+    [
+     "201622",
+     "Marcelo Lomba",
+     "G"
+    ],
+    [
+     "109962",
+     "Emiliano Martínez",
+     "CD"
+    ],
+    [
+     "361457",
+     "Luiz Benedetti",
+     "CD-L"
+    ],
+    [
+     "257050",
+     "Bruno Fuchs",
+     "CD-R"
+    ],
+    [
+     "387989",
+     "Larson",
+     "CM-L"
+    ],
+    [
+     "210143",
+     "Andreas Pereira",
+     "CM-R"
+    ],
+    [
+     "152812",
+     "Felipe Anderson",
+     "LM"
+    ],
+    [
+     "288669",
+     "Khellven",
+     "RM"
+    ],
+    [
+     "329383",
+     "Vitor Roque",
+     "F"
+    ],
+    [
+     "289046",
+     "Maurício",
+     "CF-L"
+    ],
+    [
+     "402695",
+     "Erick Machado",
+     "CF-R"
+    ]
+   ],
+   "Coritiba": [
+    [
+     "364880",
+     "Pedro Luccas",
+     "G"
+    ],
+    [
+     "256018",
+     "Jacy Maranhão",
+     "CD-L"
+    ],
+    [
+     "319507",
+     "Tiago",
+     "CD-R"
+    ],
+    [
+     "272437",
+     "Felipe Jonatan",
+     "LB"
+    ],
+    [
+     "200826",
+     "Tinga",
+     "RB"
+    ],
+    [
+     "276240",
+     "Nicolás Fonseca",
+     "CM"
+    ],
+    [
+     "316781",
+     "Vini Paulista",
+     "LM"
+    ],
+    [
+     "188143",
+     "Thiago Santos",
+     "RM"
+    ],
+    [
+     "150215",
+     "Josué Pesqueira",
+     "F"
+    ],
+    [
+     "216846",
+     "Pedro Rocha",
+     "LF"
+    ],
+    [
+     "236324",
+     "Breno",
+     "RF"
     ]
    ]
   }
@@ -609,6 +957,122 @@
      -130
     ]
    ]
+  },
+  "alineaciones": {
+   "Remo": [
+    [
+     "206952",
+     "Marcelo Rangel",
+     "G"
+    ],
+    [
+     "304826",
+     "Marcelinho",
+     "D"
+    ],
+    [
+     "157743",
+     "Marllon",
+     "D"
+    ],
+    [
+     "319270",
+     "Zé Ivaldo",
+     "D"
+    ],
+    [
+     "215815",
+     "Marlon Lopes",
+     "D"
+    ],
+    [
+     "201793",
+     "José Welison",
+     "M"
+    ],
+    [
+     "286532",
+     "Leonel Picco",
+     "M"
+    ],
+    [
+     "276661",
+     "Zé Ricardo",
+     "M"
+    ],
+    [
+     "359364",
+     "David Francisco",
+     "M"
+    ],
+    [
+     "301185",
+     "Jajá",
+     "M"
+    ],
+    [
+     "274517",
+     "Gabriel Poveda",
+     "F"
+    ]
+   ],
+   "Corinthians": [
+    [
+     "257051",
+     "Hugo Souza",
+     "G"
+    ],
+    [
+     "168981",
+     "Gustavo Henrique",
+     "CD-L"
+    ],
+    [
+     "194090",
+     "André Ramalho",
+     "CD-R"
+    ],
+    [
+     "303591",
+     "Hugo",
+     "LB"
+    ],
+    [
+     "272533",
+     "Mateuzinho",
+     "RB"
+    ],
+    [
+     "270562",
+     "Rodrigo Garro",
+     "AM"
+    ],
+    [
+     "236099",
+     "Raniele",
+     "LM"
+    ],
+    [
+     "338898",
+     "Breno Bidon",
+     "RM"
+    ],
+    [
+     "266666",
+     "Yuri Alberto",
+     "F"
+    ],
+    [
+     "287774",
+     "Matheus Bidu",
+     "AM-L"
+    ],
+    [
+     "347456",
+     "Kaio",
+     "AM-R"
+    ]
+   ]
   }
  },
  {
@@ -630,7 +1094,7 @@
    "ou_linea": 3.5,
    "ou": [
     125,
-    -170
+    -165
    ],
    "spread": [
     [
