@@ -5,10 +5,10 @@
    "nombre": "Jock Landale",
    "pos": "C",
    "estado": "Out",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-02",
    "tipo": "Toe",
-   "regreso": "2026-12-04",
-   "nota": "Landale (toe) is out for Tuesday's game against Miami."
+   "regreso": "2026-12-02",
+   "nota": "Landale (toe) is listed as questionable for Wednesday's game against Indiana."
   },
   {
    "id": "4873201",
@@ -255,6 +255,16 @@
  ],
  "Detroit Pistons": [
   {
+   "id": "4432166",
+   "nombre": "Cade Cunningham",
+   "pos": "G",
+   "estado": "Out",
+   "fecha": "2026-12-02",
+   "tipo": "Knee",
+   "regreso": "2026-12-05",
+   "nota": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis."
+  },
+  {
    "id": "4433621",
    "nombre": "Jalen Duren",
    "pos": "C",
@@ -263,16 +273,6 @@
    "tipo": "Hamstring",
    "regreso": "2026-12-13",
    "nota": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies."
-  },
-  {
-   "id": "4432166",
-   "nombre": "Cade Cunningham",
-   "pos": "G",
-   "estado": "Out",
-   "fecha": "2026-12-01",
-   "tipo": "Knee",
-   "regreso": "2026-12-02",
-   "nota": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis."
   },
   {
    "id": "4278562",
@@ -456,16 +456,6 @@
   }
  ],
  "Memphis Grizzlies": [
-  {
-   "id": "4600663",
-   "nombre": "Zach Edey",
-   "pos": "C",
-   "estado": "Day-To-Day",
-   "fecha": "2026-12-02",
-   "tipo": "Ankle",
-   "regreso": "2026-12-02",
-   "nota": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers."
-  },
   {
    "id": "4431785",
    "nombre": "Scotty Pippen Jr.",
@@ -791,24 +781,54 @@
  ],
  "Philadelphia 76ers": [
   {
+   "id": "4870562",
+   "nombre": "Dominick Barlow",
+   "pos": "F",
+   "estado": "Out",
+   "fecha": "2026-12-02",
+   "tipo": "Back",
+   "regreso": "2026-12-04",
+   "nota": "Barlow recorded 16 points (8-12 FG), nine rebounds, one assist, one block and two steals across 30 minutes during Tuesday's 103-97 win over the Grizzlies."
+  },
+  {
    "id": "3912848",
    "nombre": "Dean Wade",
    "pos": "F",
    "estado": "Out",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-02",
    "tipo": "Hamstring",
-   "regreso": "2026-12-02",
-   "nota": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies."
+   "regreso": "2026-12-04",
+   "nota": "Wade (hamstring) has been ruled out for Wednesday's game against Denver."
   },
   {
    "id": "3917376",
    "nombre": "Jaylen Brown",
    "pos": "G",
    "estado": "Out",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-02",
    "tipo": "Hamstring",
+   "regreso": "2026-12-04",
+   "nota": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,"
+  },
+  {
+   "id": "3059318",
+   "nombre": "Joel Embiid",
+   "pos": "C",
+   "estado": "Out",
+   "fecha": "2026-12-02",
+   "tipo": "Foot",
+   "regreso": "2026-12-04",
+   "nota": "Embiid (foot) is listed as out for Wednesday's game versus Denver."
+  },
+  {
+   "id": "1966",
+   "nombre": "LeBron James",
+   "pos": "F",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-02",
+   "tipo": "Back",
    "regreso": "2026-12-02",
-   "nota": "Brown (hamstring) won't play Tuesday against Memphis."
+   "nota": "James (back) is doubtful for Wednesday's game against Denver."
   },
   {
    "id": "4871141",
@@ -960,6 +980,36 @@
   }
  ],
  "Toronto Raptors": [
+  {
+   "id": "5093267",
+   "nombre": "Collin Murray-Boyles",
+   "pos": "F",
+   "estado": "Out",
+   "fecha": "2026-12-02",
+   "tipo": "Lower Leg",
+   "regreso": "2026-12-07",
+   "nota": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports."
+  },
+  {
+   "id": "4395724",
+   "nombre": "Immanuel Quickley",
+   "pos": "G",
+   "estado": "Out",
+   "fecha": "2026-12-02",
+   "tipo": "Foot",
+   "regreso": "2026-12-07",
+   "nota": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic"
+  },
+  {
+   "id": "4433134",
+   "nombre": "Scottie Barnes",
+   "pos": "F",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-02",
+   "tipo": "Knee",
+   "regreso": "2026-12-02",
+   "nota": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports."
+  },
   {
    "id": "6450",
    "nombre": "Kawhi Leonard",
