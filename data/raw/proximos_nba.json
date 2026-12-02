@@ -38,7 +38,7 @@
   "visita": "TOR",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_END_PERIOD",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Houston Rockets",
   "visita_espn": "Toronto Raptors",
   "revisado": false,
@@ -67,7 +67,7 @@
   "visita": "LAC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Phoenix Suns",
   "visita_espn": "LA Clippers",
   "revisado": false,
@@ -315,16 +315,16 @@
     -109
    ],
    "spread": [
-    1.5,
-    -121,
     -1.5,
-    100
+    -101,
+    1.5,
+    -120
    ],
    "spread_abre": 1.5,
    "total": [
     219.5,
-    -114,
-    -106
+    -110,
+    -110
    ],
    "total_abre": 220.5
   }
