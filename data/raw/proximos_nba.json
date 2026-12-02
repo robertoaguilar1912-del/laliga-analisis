@@ -1,34 +1,5 @@
 [
  {
-  "id": "401910073",
-  "utc": "2026-12-02T02:00Z",
-  "fecha": "2026-12-01",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "PHX",
-  "visita": "LAC",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Phoenix Suns",
-  "visita_espn": "LA Clippers",
-  "revisado": false,
-  "estadio": "Mortgage Matchup Center",
-  "records": {
-   "home": [
-    "9-10",
-    "5-5",
-    "4-5"
-   ],
-   "away": [
-    "4-15",
-    "4-5",
-    "0-10"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910075",
   "utc": "2026-12-02T03:00Z",
   "fecha": "2026-12-01",
@@ -38,7 +9,7 @@
   "visita": "UTAH",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Golden State Warriors",
   "visita_espn": "Utah Jazz",
   "revisado": false,
@@ -67,7 +38,7 @@
   "visita": "MIN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Portland Trail Blazers",
   "visita_espn": "Minnesota Timberwolves",
   "revisado": false,
@@ -84,30 +55,7 @@
     "6-2"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -179,
-    150
-   ],
-   "ml_abre": [
-    -141,
-    119
-   ],
-   "spread": [
-    -4.5,
-    -110,
-    4.5,
-    -110
-   ],
-   "spread_abre": -3.5,
-   "total": [
-    220.5,
-    -110,
-    -110
-   ],
-   "total_abre": 221.5
-  }
+  "momios": null
  },
  {
   "id": "401910076",
@@ -136,7 +84,30 @@
     "10-2"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -258,
+    212
+   ],
+   "ml_abre": [
+    -258,
+    212
+   ],
+   "spread": [
+    -7.5,
+    -106,
+    7.5,
+    -114
+   ],
+   "spread_abre": -7.5,
+   "total": [
+    217.5,
+    -110,
+    -110
+   ],
+   "total_abre": 217.5
+  }
  },
  {
   "id": "401910077",
@@ -249,8 +220,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -109,
-    -109
+    -114,
+    -103
    ],
    "ml_abre": [
     -109,
@@ -258,9 +229,9 @@
    ],
    "spread": [
     -1.5,
-    100,
+    -106,
     1.5,
-    -120
+    -114
    ],
    "spread_abre": 1.5,
    "total": [
@@ -298,7 +269,30 @@
     "5-4"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    241,
+    -297
+   ],
+   "ml_abre": [
+    227,
+    -278
+   ],
+   "spread": [
+    8.5,
+    -110,
+    -8.5,
+    -110
+   ],
+   "spread_abre": 8.5,
+   "total": [
+    220.5,
+    -106,
+    -114
+   ],
+   "total_abre": 219.5
+  }
  },
  {
   "id": "401910081",
@@ -327,7 +321,30 @@
     "8-3"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    300,
+    -378
+   ],
+   "ml_abre": [
+    300,
+    -378
+   ],
+   "spread": [
+    9.5,
+    -110,
+    -9.5,
+    -110
+   ],
+   "spread_abre": 9.5,
+   "total": [
+    230.5,
+    -110,
+    -110
+   ],
+   "total_abre": 230.5
+  }
  },
  {
   "id": "401910082",
@@ -456,8 +473,8 @@
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
-    "9-10",
-    "5-5",
+    "9-11",
+    "5-6",
     "4-5"
    ],
    "away": [
@@ -485,9 +502,9 @@
   "estadio": "Intuit Dome",
   "records": {
    "home": [
-    "4-15",
+    "5-15",
     "4-5",
-    "0-10"
+    "1-10"
    ],
    "away": [
     "15-6",
@@ -814,8 +831,8 @@
     "5-4"
    ],
    "away": [
-    "9-10",
-    "5-5",
+    "9-11",
+    "5-6",
     "4-5"
    ]
   },
@@ -930,9 +947,9 @@
     "6-2"
    ],
    "away": [
-    "4-15",
+    "5-15",
     "4-5",
-    "0-10"
+    "1-10"
    ]
   },
   "momios": null
@@ -1302,8 +1319,8 @@
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
-    "9-10",
-    "5-5",
+    "9-11",
+    "5-6",
     "4-5"
    ],
    "away": [
@@ -1418,9 +1435,9 @@
   "estadio": "Intuit Dome",
   "records": {
    "home": [
-    "4-15",
+    "5-15",
     "4-5",
-    "0-10"
+    "1-10"
    ],
    "away": [
     "17-5",
@@ -1592,8 +1609,8 @@
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
-    "9-10",
-    "5-5",
+    "9-11",
+    "5-6",
     "4-5"
    ],
    "away": [
