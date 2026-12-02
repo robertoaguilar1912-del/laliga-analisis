@@ -1,34 +1,5 @@
 [
  {
-  "id": "401910072",
-  "utc": "2026-12-02T01:30Z",
-  "fecha": "2026-12-01",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "HOU",
-  "visita": "TOR",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Houston Rockets",
-  "visita_espn": "Toronto Raptors",
-  "revisado": false,
-  "estadio": "Toyota Center (Houston)",
-  "records": {
-   "home": [
-    "16-5",
-    "11-1",
-    "5-4"
-   ],
-   "away": [
-    "8-11",
-    "4-7",
-    "4-4"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910073",
   "utc": "2026-12-02T02:00Z",
   "fecha": "2026-12-01",
@@ -67,7 +38,7 @@
   "visita": "UTAH",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Golden State Warriors",
   "visita_espn": "Utah Jazz",
   "revisado": false,
@@ -99,7 +70,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Portland Trail Blazers",
   "visita_espn": "Minnesota Timberwolves",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Moda Center",
   "records": {
    "home": [
@@ -116,8 +87,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -173,
-    145
+    -179,
+    150
    ],
    "ml_abre": [
     -141,
@@ -125,15 +96,15 @@
    ],
    "spread": [
     -4.5,
-    -108,
+    -110,
     4.5,
-    -112
+    -110
    ],
    "spread_abre": -3.5,
    "total": [
-    219.5,
-    -114,
-    -106
+    220.5,
+    -110,
+    -110
    ],
    "total_abre": 221.5
   }
@@ -287,15 +258,15 @@
    ],
    "spread": [
     -1.5,
-    -101,
+    100,
     1.5,
     -120
    ],
    "spread_abre": 1.5,
    "total": [
     219.5,
-    -110,
-    -110
+    -106,
+    -114
    ],
    "total_abre": 220.5
   }
@@ -388,8 +359,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -509,
-    388
+    -552,
+    415
    ],
    "ml_abre": [
     -486,
@@ -461,9 +432,9 @@
     "8-2"
    ],
    "away": [
-    "8-11",
+    "8-12",
     "4-7",
-    "4-4"
+    "4-5"
    ]
   },
   "momios": null
@@ -703,16 +674,16 @@
     -361
    ],
    "spread": [
-    9.5,
-    -108,
-    -9.5,
-    -112
+    8.5,
+    -105,
+    -8.5,
+    -115
    ],
    "spread_abre": 9.5,
    "total": [
-    222.5,
-    -108,
-    -112
+    221.5,
+    -114,
+    -106
    ],
    "total_abre": 221.5
   }
@@ -838,8 +809,8 @@
   "estadio": "Toyota Center (Houston)",
   "records": {
    "home": [
-    "16-5",
-    "11-1",
+    "17-5",
+    "12-1",
     "5-4"
    ],
    "away": [
@@ -1070,9 +1041,9 @@
   "estadio": "Scotiabank Arena",
   "records": {
    "home": [
-    "8-11",
+    "8-12",
     "4-7",
-    "4-4"
+    "4-5"
    ],
    "away": [
     "5-14",
@@ -1307,9 +1278,9 @@
     "1-9"
    ],
    "away": [
-    "8-11",
+    "8-12",
     "4-7",
-    "4-4"
+    "4-5"
    ]
   },
   "momios": null
@@ -1452,8 +1423,8 @@
     "0-10"
    ],
    "away": [
-    "16-5",
-    "11-1",
+    "17-5",
+    "12-1",
     "5-4"
    ]
   },
