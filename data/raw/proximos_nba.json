@@ -1,63 +1,5 @@
 [
  {
-  "id": "401910068",
-  "utc": "2026-12-02T00:00Z",
-  "fecha": "2026-12-01",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "CLE",
-  "visita": "IND",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Cleveland Cavaliers",
-  "visita_espn": "Indiana Pacers",
-  "revisado": false,
-  "estadio": "Rocket Arena",
-  "records": {
-   "home": [
-    "9-11",
-    "7-4",
-    "2-7"
-   ],
-   "away": [
-    "6-14",
-    "3-6",
-    "3-7"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401910069",
-  "utc": "2026-12-02T00:00Z",
-  "fecha": "2026-12-01",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "PHI",
-  "visita": "MEM",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Philadelphia 76ers",
-  "visita_espn": "Memphis Grizzlies",
-  "revisado": false,
-  "estadio": "Xfinity Mobile Arena",
-  "records": {
-   "home": [
-    "16-5",
-    "8-3",
-    "8-2"
-   ],
-   "away": [
-    "15-6",
-    "5-5",
-    "10-1"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910070",
   "utc": "2026-12-02T00:30Z",
   "fecha": "2026-12-01",
@@ -125,7 +67,7 @@
   "visita": "TOR",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Houston Rockets",
   "visita_espn": "Toronto Raptors",
   "revisado": false,
@@ -154,7 +96,7 @@
   "visita": "LAC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Phoenix Suns",
   "visita_espn": "LA Clippers",
   "revisado": false,
@@ -171,30 +113,7 @@
     "0-10"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -249,
-    205
-   ],
-   "ml_abre": [
-    -219,
-    182
-   ],
-   "spread": [
-    -6.5,
-    -109,
-    6.5,
-    -111
-   ],
-   "spread_abre": -6.5,
-   "total": [
-    222.5,
-    -108,
-    -112
-   ],
-   "total_abre": 221.5
-  }
+  "momios": null
  },
  {
   "id": "401910075",
@@ -224,7 +143,7 @@
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
     -191,
     160
@@ -261,7 +180,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Portland Trail Blazers",
   "visita_espn": "Minnesota Timberwolves",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Moda Center",
   "records": {
    "home": [
@@ -276,26 +195,26 @@
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
-    -142,
-    120
+    -161,
+    135
    ],
    "ml_abre": [
     -141,
     119
    ],
    "spread": [
-    -2.5,
-    -110,
-    2.5,
-    -110
+    -3.5,
+    -114,
+    3.5,
+    -106
    ],
    "spread_abre": -3.5,
    "total": [
-    217.5,
-    -112,
-    -108
+    219.5,
+    -110,
+    -110
    ],
    "total_abre": 221.5
   }
@@ -322,9 +241,9 @@
     "8-3"
    ],
    "away": [
-    "15-6",
+    "15-7",
     "5-5",
-    "10-1"
+    "10-2"
    ]
   },
   "momios": null
@@ -346,8 +265,8 @@
   "estadio": "Xfinity Mobile Arena",
   "records": {
    "home": [
-    "16-5",
-    "8-3",
+    "17-5",
+    "9-3",
     "8-2"
    ],
    "away": [
@@ -386,10 +305,10 @@
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
-    -596,
-    442
+    -620,
+    454
    ],
    "ml_abre": [
     -569,
@@ -403,9 +322,9 @@
    ],
    "spread_abre": -13.5,
    "total": [
-    204.5,
-    -110,
-    -110
+    205.5,
+    -114,
+    -106
    ],
    "total_abre": 204.5
   }
@@ -438,26 +357,26 @@
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
-    -114,
-    -103
+    -109,
+    -109
    ],
    "ml_abre": [
     -109,
     -109
    ],
    "spread": [
-    -1.5,
-    -106,
     1.5,
-    -114
+    -121,
+    -1.5,
+    100
    ],
    "spread_abre": 1.5,
    "total": [
     220.5,
-    -114,
-    -106
+    -106,
+    -114
    ],
    "total_abre": 220.5
   }
@@ -548,10 +467,10 @@
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
-    -486,
-    373
+    -509,
+    388
    ],
    "ml_abre": [
     -486,
@@ -566,8 +485,8 @@
    "spread_abre": -11.5,
    "total": [
     222.5,
-    -114,
-    -106
+    -106,
+    -114
    ],
    "total_abre": 222.5
   }
@@ -594,9 +513,9 @@
     "8-3"
    ],
    "away": [
-    "6-14",
+    "7-14",
     "3-6",
-    "3-7"
+    "4-7"
    ]
   },
   "momios": null
@@ -739,8 +658,8 @@
     "4-6"
    ],
    "away": [
-    "9-11",
-    "7-4",
+    "9-12",
+    "7-5",
     "2-7"
    ]
   },
@@ -797,13 +716,13 @@
     "8-3"
    ],
    "away": [
-    "16-5",
-    "8-3",
+    "17-5",
+    "9-3",
     "8-2"
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
     104,
     -123
@@ -855,7 +774,7 @@
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
     251,
     -310
@@ -907,7 +826,7 @@
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
     105,
     -125
@@ -953,13 +872,13 @@
     "8-4"
    ],
    "away": [
-    "15-6",
+    "15-7",
     "5-5",
-    "10-1"
+    "10-2"
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
     -217,
     180
@@ -1058,8 +977,8 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "9-11",
-    "7-4",
+    "9-12",
+    "7-5",
     "2-7"
    ],
    "away": [
@@ -1203,9 +1122,9 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "6-14",
+    "7-14",
     "3-6",
-    "3-7"
+    "4-7"
    ],
    "away": [
     "12-7",
@@ -1382,9 +1301,9 @@
     "4-7"
    ],
    "away": [
-    "6-14",
+    "7-14",
     "3-6",
-    "3-7"
+    "4-7"
    ]
   },
   "momios": null
@@ -1440,8 +1359,8 @@
     "6-4"
    ],
    "away": [
-    "9-11",
-    "7-4",
+    "9-12",
+    "7-5",
     "2-7"
    ]
   },
@@ -1638,9 +1557,9 @@
   "estadio": "FedExForum",
   "records": {
    "home": [
-    "15-6",
+    "15-7",
     "5-5",
-    "10-1"
+    "10-2"
    ],
    "away": [
     "4-18",
@@ -1696,8 +1615,8 @@
   "estadio": "Xfinity Mobile Arena",
   "records": {
    "home": [
-    "16-5",
-    "8-3",
+    "17-5",
+    "9-3",
     "8-2"
    ],
    "away": [
@@ -1725,8 +1644,8 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "9-11",
-    "7-4",
+    "9-12",
+    "7-5",
     "2-7"
    ],
    "away": [
