@@ -13,7 +13,7 @@
    "ml": [
     550,
     450,
-    -245
+    -250
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -50,7 +50,7 @@
    ],
    "ou_linea": 3.5,
    "ou": [
-    -140,
+    -145,
     115
    ],
    "spread": [
@@ -77,23 +77,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    105,
+    100,
     235,
-    265
+    295
    ],
    "ou_linea": 2.5,
    "ou": [
-    100,
+    110,
     -135
    ],
    "spread": [
     [
      "-0.5",
-     -105
+     -110
     ],
     [
      "+0.5",
-     -140
+     -130
     ]
    ]
   }
@@ -143,23 +143,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -125,
-    280,
-    310
+    -135,
+    285,
+    340
    ],
    "ou_linea": 2.5,
    "ou": [
     -140,
-    105
+    110
    ],
    "spread": [
     [
      "-0.5",
-     -140
+     -145
     ],
     [
      "+0.5",
-     -105
+     100
     ]
    ]
   }
@@ -182,8 +182,8 @@
    ],
    "ou_linea": 3.5,
    "ou": [
-    105,
-    -135
+    -105,
+    -125
    ],
    "spread": [
     [
@@ -209,9 +209,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -900,
-    1000,
-    1500
+    -800,
+    950,
+    1300
    ],
    "ou_linea": 4.5,
    "ou": [
@@ -221,11 +221,11 @@
    "spread": [
     [
      "-2.5",
-     -135
+     -125
     ],
     [
      "+2.5",
-     -110
+     -115
     ]
    ]
   }
@@ -243,13 +243,13 @@
    "casa": "DraftKings",
    "ml": [
     105,
-    255,
-    240
+    250,
+    250
    ],
    "ou_linea": 2.5,
    "ou": [
-    -110,
-    -120
+    -105,
+    -125
    ],
    "spread": [
     [
@@ -258,7 +258,7 @@
     ],
     [
      "+0.5",
-     -135
+     -140
     ]
    ]
   }
@@ -275,23 +275,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    370,
+    340,
     330,
-    -155
+    -150
    ],
    "ou_linea": 3.5,
    "ou": [
-    125,
+    120,
     -160
    ],
    "spread": [
     [
      "+0.5",
-     120
+     115
     ],
     [
      "-0.5",
-     -175
+     -165
     ]
    ]
   }
@@ -457,6 +457,138 @@
     [
      "-0.5",
      105
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882771",
+  "utc": "2026-12-12T13:00Z",
+  "estadio": "Estadi Ciutat de València",
+  "local_espn": "Levante",
+  "visita_espn": "Alavés",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    155,
+    230,
+    165
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -115,
+    -115
+   ],
+   "spread": [
+    [
+     "-0.5",
+     140
+    ],
+    [
+     "+0.5",
+     -215
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882767",
+  "utc": "2026-12-12T15:15Z",
+  "estadio": "Estadio de la Cerámica",
+  "local_espn": "Villarreal",
+  "visita_espn": "Rayo Vallecano",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -165,
+    320,
+    380
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -185,
+    135
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -180
+    ],
+    [
+     "+0.5",
+     115
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882770",
+  "utc": "2026-12-12T17:30Z",
+  "estadio": "La Rosaleda",
+  "local_espn": "Málaga",
+  "visita_espn": "Barcelona",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    1100,
+    800,
+    -700
+   ],
+   "ou_linea": 4.5,
+   "ou": [
+    115,
+    -155
+   ],
+   "spread": [
+    [
+     "+2.5",
+     -135
+    ],
+    [
+     "-2.5",
+     -110
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882775",
+  "utc": "2026-12-12T20:00Z",
+  "estadio": "Estadio La Cartuja",
+  "local_espn": "Real Betis",
+  "visita_espn": "Racing Santander",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -265,
+    450,
+    550
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    -140,
+    105
+   ],
+   "spread": [
+    [
+     "-1.5",
+     -120
+    ],
+    [
+     "+1.5",
+     -130
     ]
    ]
   }

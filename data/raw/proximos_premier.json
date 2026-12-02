@@ -44,9 +44,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    285,
-    255,
-    100
+    290,
+    260,
+    -105
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -56,11 +56,11 @@
    "spread": [
     [
      "+0.5",
-     -125
+     -120
     ],
     [
      "-0.5",
-     -110
+     -115
     ]
    ]
   }
@@ -143,9 +143,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    120,
-    265,
-    215
+    115,
+    260,
+    230
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -159,7 +159,7 @@
     ],
     [
      "+0.5",
-     -150
+     -145
     ]
    ]
   }
@@ -178,7 +178,7 @@
    "ml": [
     -105,
     270,
-    270
+    280
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -209,9 +209,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    285,
-    270,
-    -105
+    275,
+    260,
+    100
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -221,11 +221,11 @@
    "spread": [
     [
      "+0.5",
-     -120
+     -125
     ],
     [
      "-0.5",
-     -115
+     -110
     ]
    ]
   }
@@ -572,23 +572,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -115,
-    265,
-    300
+    -120,
+    270,
+    310
    ],
    "ou_linea": 2.5,
    "ou": [
-    -135,
-    105
+    -130,
+    100
    ],
    "spread": [
     [
      "-0.5",
-     -125
+     -130
     ],
     [
      "+0.5",
-     -115
+     -110
     ]
    ]
   }
@@ -624,6 +624,74 @@
      -110
     ]
    ]
+  }
+ },
+ {
+  "id": "401879206",
+  "utc": "2026-12-12T15:00Z",
+  "estadio": "Craven Cottage",
+  "local_espn": "Fulham",
+  "visita_espn": "Brentford",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401878744",
+  "utc": "2026-12-12T15:00Z",
+  "estadio": "Portman Road",
+  "local_espn": "Ipswich Town",
+  "visita_espn": "Newcastle United",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401878743",
+  "utc": "2026-12-12T15:00Z",
+  "estadio": "Anfield",
+  "local_espn": "Liverpool",
+  "visita_espn": "Leeds United",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401878742",
+  "utc": "2026-12-12T17:30Z",
+  "estadio": "Etihad Stadium",
+  "local_espn": "Manchester City",
+  "visita_espn": "Chelsea",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
   }
  }
 ]

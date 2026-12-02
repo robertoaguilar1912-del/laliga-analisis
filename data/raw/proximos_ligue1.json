@@ -11,23 +11,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    450,
+    475,
     390,
     -205
    ],
    "ou_linea": 3.5,
    "ou": [
-    105,
+    110,
     -140
    ],
    "spread": [
     [
      "+1.5",
-     -165
+     -160
     ],
     [
      "-1.5",
-     110
+     115
     ]
    ]
   }
@@ -276,13 +276,13 @@
    "casa": "DraftKings",
    "ml": [
     -105,
-    280,
-    245
+    285,
+    250
    ],
    "ou_linea": 3.5,
    "ou": [
-    120,
-    -170
+    125,
+    -165
    ],
    "spread": [
     [
@@ -325,6 +325,171 @@
     [
      "-0.5",
      -115
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401876370",
+  "utc": "2026-12-12T16:15Z",
+  "estadio": "Parc des Princes",
+  "local_espn": "Paris Saint-Germain",
+  "visita_espn": "Paris FC",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-ligue-1",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -225,
+    390,
+    475
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    100,
+    -140
+   ],
+   "spread": [
+    [
+     "-1.5",
+     105
+    ],
+    [
+     "+1.5",
+     -160
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401876376",
+  "utc": "2026-12-12T19:45Z",
+  "estadio": "Stade Raymond Kopa",
+  "local_espn": "Angers",
+  "visita_espn": "Strasbourg",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-ligue-1",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    310,
+    275,
+    -130
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -160,
+    115
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -110
+    ],
+    [
+     "-0.5",
+     -140
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401876374",
+  "utc": "2026-12-12T19:45Z",
+  "estadio": "Stade Francis-Le Blé",
+  "local_espn": "Brest",
+  "visita_espn": "Troyes",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-ligue-1",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -120,
+    265,
+    300
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -125,
+    -110
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -135
+    ],
+    [
+     "+0.5",
+     -115
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401876373",
+  "utc": "2026-12-12T19:45Z",
+  "estadio": "Stade Océane",
+  "local_espn": "Le Havre AC",
+  "visita_espn": "Le Mans",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-ligue-1",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    155,
+    250,
+    155
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -145,
+    105
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -210
+    ],
+    [
+     "-0.5",
+     135
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401876371",
+  "utc": "2026-12-12T19:45Z",
+  "estadio": "Allianz Riviera",
+  "local_espn": "Nice",
+  "visita_espn": "Lens",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-ligue-1",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    135,
+    245,
+    180
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -165,
+    120
+   ],
+   "spread": [
+    [
+     "-0.5",
+     120
+    ],
+    [
+     "+0.5",
+     -185
     ]
    ]
   }

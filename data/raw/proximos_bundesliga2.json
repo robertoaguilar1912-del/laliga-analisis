@@ -44,23 +44,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    170,
-    255,
-    140
+    155,
+    250,
+    150
    ],
    "ou_linea": 2.5,
    "ou": [
     -180,
-    130
+    125
    ],
    "spread": [
     [
-     "+0.5",
-     -190
+     "-0.5",
+     140
     ],
     [
-     "-0.5",
-     130
+     "+0.5",
+     -210
     ]
    ]
   }
@@ -110,23 +110,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -135,
-    290,
-    300
+    -115,
+    265,
+    265
    ],
    "ou_linea": 2.5,
    "ou": [
-    -160,
-    110
+    -155,
+    105
    ],
    "spread": [
     [
      "-0.5",
-     -145
+     -125
     ],
     [
      "+0.5",
-     -105
+     -120
     ]
    ]
   }
@@ -176,23 +176,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    190,
-    265,
-    115
+    185,
+    260,
+    125
    ],
    "ou_linea": 3.5,
    "ou": [
     120,
-    -175
+    -180
    ],
    "spread": [
     [
      "+0.5",
-     -160
+     -170
     ],
     [
      "-0.5",
-     105
+     110
     ]
    ]
   }
@@ -242,9 +242,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    140,
+    135,
     255,
-    160
+    165
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -258,7 +258,7 @@
     ],
     [
      "+0.5",
-     -195
+     -190
     ]
    ]
   }
@@ -313,6 +313,50 @@
   "estadio": "SchücoArena",
   "local_espn": "Arminia Bielefeld",
   "visita_espn": "Kaiserslautern",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-2-bundesliga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885029",
+  "utc": "2026-12-12T12:00Z",
+  "estadio": "Olympic Stadium Berlin",
+  "local_espn": "Hertha Berlin",
+  "visita_espn": "SV Darmstadt 98",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-2-bundesliga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885026",
+  "utc": "2026-12-12T12:00Z",
+  "estadio": "Holstein-Stadion",
+  "local_espn": "Holstein Kiel",
+  "visita_espn": "Hannover 96",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-2-bundesliga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885023",
+  "utc": "2026-12-12T12:00Z",
+  "estadio": "Eintracht-Stadion",
+  "local_espn": "TSV Eintracht Braunschweig",
+  "visita_espn": "Karlsruher SC",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-2-bundesliga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885027",
+  "utc": "2026-12-12T19:30Z",
+  "estadio": "Rudolf Harbig Stadium",
+  "local_espn": "Dynamo Dresden",
+  "visita_espn": "Energie Cottbus",
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-german-2-bundesliga",
   "neutral": false,
