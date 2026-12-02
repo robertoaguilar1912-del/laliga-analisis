@@ -141,7 +141,11 @@
   "ev": 0.1998,
   "casa": "DraftKings",
   "visto": "2026-12-02T08:50+00:00",
-  "ultimo": "2026-12-02T08:50+00:00"
+  "ultimo": "2026-12-02T08:50+00:00",
+  "retirado": "2026-12-02T15:38+00:00",
+  "p_fin": 0.6544,
+  "momio_fin": "1.87",
+  "motivo": "regla"
  },
  {
   "id": "401841338",
@@ -234,6 +238,21 @@
   "p_fin": 0.6105,
   "momio_fin": "2.10",
   "motivo": "regla"
+ },
+ {
+  "id": "401841342",
+  "liga": "brasil",
+  "utc": "2026-12-03T00:30Z",
+  "local": "Vasco da Gama",
+  "visita": "Vitória",
+  "k": "U:2.5",
+  "mercado": "Menos de 2.5 goles",
+  "p": 0.469,
+  "momio": "2.35",
+  "ev": 0.1022,
+  "casa": "DraftKings",
+  "visto": "2026-12-02T15:38+00:00",
+  "ultimo": "2026-12-02T15:38+00:00"
  },
  {
   "id": "401841343",
@@ -401,7 +420,9 @@
   "casa": "DraftKings",
   "visto": "2026-12-02T06:35+00:00",
   "ultimo": "2026-12-02T08:50+00:00",
-  "temprano": 7.2
+  "temprano": 7.2,
+  "retirado": "2026-12-02T15:38+00:00",
+  "motivo": "línea"
  },
  {
   "id": "401910088",
@@ -643,7 +664,7 @@
   "ev": 0.064,
   "casa": "DraftKings",
   "visto": "2026-12-01T19:00+00:00",
-  "ultimo": "2026-12-02T08:50+00:00"
+  "ultimo": "2026-12-02T15:38+00:00"
  },
  {
   "id": "401909451",
@@ -1186,7 +1207,7 @@
   "ev": 0.1608,
   "casa": "DraftKings",
   "visto": "2026-12-01T08:06+00:00",
-  "ultimo": "2026-12-02T08:50+00:00"
+  "ultimo": "2026-12-02T15:38+00:00"
  },
  {
   "id": "401915367",
@@ -1208,6 +1229,21 @@
   "motivo": "momio"
  },
  {
+  "id": "401873109",
+  "liga": "nfl",
+  "utc": "2026-12-11T01:15Z",
+  "local": "New England Patriots",
+  "visita": "Minnesota Vikings",
+  "k": "ML1",
+  "mercado": "Gana New England Patriots",
+  "p": 0.3299,
+  "momio": "3.35",
+  "ev": 0.1048,
+  "casa": "Draft Kings",
+  "visto": "2026-12-02T15:38+00:00",
+  "ultimo": "2026-12-02T15:38+00:00"
+ },
+ {
   "id": "401882773",
   "liga": "laliga",
   "utc": "2026-12-11T20:00Z",
@@ -1220,6 +1256,6 @@
   "ev": 0.0604,
   "casa": "DraftKings",
   "visto": "2026-12-01T00:05+00:00",
-  "ultimo": "2026-12-02T08:50+00:00"
+  "ultimo": "2026-12-02T15:38+00:00"
  }
 ]
