@@ -45,22 +45,22 @@
    "casa": "DraftKings",
    "ml": [
     -125,
-    295,
-    270
+    300,
+    275
    ],
    "ou_linea": 3.5,
    "ou": [
-    120,
-    -180
+    125,
+    -175
    ],
    "spread": [
     [
      "-0.5",
-     -140
+     -135
     ],
     [
      "+0.5",
-     -110
+     -105
     ]
    ]
   }
@@ -148,6 +148,17 @@
   "estadio": "Melbourne Rectangular Stadium",
   "local_espn": "Melbourne Victory",
   "visita_espn": "Newcastle Jets",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401892123",
+  "utc": "2026-12-13T06:00Z",
+  "estadio": "CommBank Stadium",
+  "local_espn": "Western Sydney Wanderers FC",
+  "visita_espn": "Wellington Phoenix",
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,

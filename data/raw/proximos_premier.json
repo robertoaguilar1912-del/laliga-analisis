@@ -176,23 +176,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -215,
-    400,
-    500
+    -205,
+    390,
+    475
    ],
    "ou_linea": 3.5,
    "ou": [
-    115,
+    120,
     -145
    ],
    "spread": [
     [
      "-1.5",
-     115
+     125
     ],
     [
      "+1.5",
-     -160
+     -175
     ]
    ]
   }
@@ -210,13 +210,13 @@
    "casa": "DraftKings",
    "ml": [
     185,
-    250,
-    145
+    240,
+    150
    ],
    "ou_linea": 2.5,
    "ou": [
-    -125,
-    100
+    -120,
+    -105
    ],
    "spread": [
     [
@@ -242,9 +242,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    220,
-    290,
-    110
+    235,
+    300,
+    100
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -254,11 +254,11 @@
    "spread": [
     [
      "+0.5",
-     -140
+     -125
     ],
     [
      "-0.5",
-     100
+     -110
     ]
    ]
   }
@@ -341,9 +341,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    270,
+    255,
     250,
-    100
+    105
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -353,11 +353,11 @@
    "spread": [
     [
      "+0.5",
-     -130
+     -135
     ],
     [
      "-0.5",
-     -110
+     -105
     ]
    ]
   }
@@ -419,6 +419,91 @@
   "estadio": "Etihad Stadium",
   "local_espn": "Manchester City",
   "visita_espn": "Chelsea",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401878746",
+  "utc": "2026-12-13T14:00Z",
+  "estadio": "Emirates Stadium",
+  "local_espn": "Arsenal",
+  "visita_espn": "AFC Bournemouth",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401878745",
+  "utc": "2026-12-13T14:00Z",
+  "estadio": "American Express Stadium",
+  "local_espn": "Brighton & Hove Albion",
+  "visita_espn": "Everton",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401878741",
+  "utc": "2026-12-13T14:00Z",
+  "estadio": "Stadium of Light",
+  "local_espn": "Sunderland",
+  "visita_espn": "Nottingham Forest",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401879208",
+  "utc": "2026-12-13T16:30Z",
+  "estadio": "Coventry Building Society Arena",
+  "local_espn": "Coventry City",
+  "visita_espn": "Aston Villa",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
+ },
+ {
+  "id": "401879207",
+  "utc": "2026-12-13T19:00Z",
+  "estadio": "Selhurst Park",
+  "local_espn": "Crystal Palace",
+  "visita_espn": "Manchester United",
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,

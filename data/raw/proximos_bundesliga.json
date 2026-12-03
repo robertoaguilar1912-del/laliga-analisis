@@ -44,9 +44,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    140,
-    230,
-    180
+    145,
+    225,
+    175
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -143,9 +143,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -185,
-    360,
-    370
+    -195,
+    370,
+    390
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -159,7 +159,7 @@
     ],
     [
      "+1.5",
-     -170
+     -165
     ]
    ]
   }
@@ -490,6 +490,105 @@
     [
      "-0.5",
      120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401884706",
+  "utc": "2026-12-13T14:30Z",
+  "estadio": "MEWA ARENA",
+  "local_espn": "Mainz",
+  "visita_espn": "SC Freiburg",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-bundesliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    140,
+    250,
+    150
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -155,
+    110
+   ],
+   "spread": [
+    [
+     "-0.5",
+     130
+    ],
+    [
+     "+0.5",
+     -205
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401884707",
+  "utc": "2026-12-13T16:30Z",
+  "estadio": "PreZero Arena",
+  "local_espn": "TSG Hoffenheim",
+  "visita_espn": "Bayern Munich",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-bundesliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    370,
+    380,
+    -215
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    -165,
+    120
+   ],
+   "spread": [
+    [
+     "+1.5",
+     -165
+    ],
+    [
+     "-1.5",
+     110
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401884702",
+  "utc": "2026-12-13T18:30Z",
+  "estadio": "Weserstadion",
+  "local_espn": "Werder Bremen",
+  "visita_espn": "Bayer Leverkusen",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-bundesliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    220,
+    275,
+    -110
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    -105,
+    -135
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -130
+    ],
+    [
+     "-0.5",
+     -120
     ]
    ]
   }

@@ -89,11 +89,11 @@
    "spread": [
     [
      "-0.5",
-     -145
+     -140
     ],
     [
      "+0.5",
-     105
+     100
     ]
    ]
   }
@@ -117,7 +117,7 @@
    "ou_linea": 3.5,
    "ou": [
     100,
-    -125
+    -120
    ],
    "spread": [
     [
@@ -209,9 +209,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    360,
-    340,
-    -160
+    380,
+    350,
+    -165
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -221,11 +221,11 @@
    "spread": [
     [
      "+0.5",
-     120
+     125
     ],
     [
      "-0.5",
-     -175
+     -185
     ]
    ]
   }
@@ -275,9 +275,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -160,
-    330,
-    380
+    -155,
+    320,
+    360
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -287,11 +287,11 @@
    "spread": [
     [
      "-0.5",
-     -175
+     -170
     ],
     [
      "+0.5",
-     120
+     115
     ]
    ]
   }
@@ -523,6 +523,138 @@
     [
      "+1.5",
      -130
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882776",
+  "utc": "2026-12-13T13:00Z",
+  "estadio": "Riyadh Air Metropolitano",
+  "local_espn": "Atlético Madrid",
+  "visita_espn": "Valencia",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -320,
+    425,
+    750
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -150,
+    110
+   ],
+   "spread": [
+    [
+     "-1.5",
+     -120
+    ],
+    [
+     "+1.5",
+     -130
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882774",
+  "utc": "2026-12-13T15:15Z",
+  "estadio": "Riazor",
+  "local_espn": "Deportivo",
+  "visita_espn": "Athletic Club",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    205,
+    230,
+    125
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -110,
+    -125
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -175
+    ],
+    [
+     "-0.5",
+     110
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882768",
+  "utc": "2026-12-13T17:30Z",
+  "estadio": "Reale Arena",
+  "local_espn": "Real Sociedad",
+  "visita_espn": "Getafe",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -175,
+    300,
+    425
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -130,
+    -105
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -190
+    ],
+    [
+     "+0.5",
+     125
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882769",
+  "utc": "2026-12-13T20:00Z",
+  "estadio": "Santiago Bernabéu",
+  "local_espn": "Real Madrid",
+  "visita_espn": "Osasuna",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -650,
+    700,
+    1200
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    -135,
+    100
+   ],
+   "spread": [
+    [
+     "-2.5",
+     100
+    ],
+    [
+     "+2.5",
+     -155
     ]
    ]
   }
