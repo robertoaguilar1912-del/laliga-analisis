@@ -9,7 +9,7 @@
   "visita": "MEM",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Detroit Pistons",
   "visita_espn": "Memphis Grizzlies",
   "revisado": false,
@@ -299,15 +299,15 @@
    ],
    "spread": [
     -9.5,
-    -105,
+    -103,
     9.5,
-    -115
+    -117
    ],
    "spread_abre": -10.5,
    "total": [
     220.5,
     -115,
-    -106
+    -105
    ],
    "total_abre": 225.5
   }
@@ -325,7 +325,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "LA Clippers",
   "visita_espn": "Minnesota Timberwolves",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Intuit Dome",
   "records": {
    "home": [
@@ -357,9 +357,9 @@
    ],
    "spread_abre": 4.5,
    "total": [
-    216.5,
-    -108,
-    -112
+    217.5,
+    -107,
+    -113
    ],
    "total_abre": 216.5
   }
