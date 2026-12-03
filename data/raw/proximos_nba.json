@@ -29,35 +29,6 @@
   "momios": null
  },
  {
-  "id": "401910080",
-  "utc": "2026-12-03T01:00Z",
-  "fecha": "2026-12-02",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "MIL",
-  "visita": "NY",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Milwaukee Bucks",
-  "visita_espn": "New York Knicks",
-  "revisado": false,
-  "estadio": "Fiserv Forum",
-  "records": {
-   "home": [
-    "4-18",
-    "3-9",
-    "1-9"
-   ],
-   "away": [
-    "12-9",
-    "7-5",
-    "5-4"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910081",
   "utc": "2026-12-03T01:00Z",
   "fecha": "2026-12-02",
@@ -116,35 +87,6 @@
   "momios": null
  },
  {
-  "id": "401910085",
-  "utc": "2026-12-03T01:00Z",
-  "fecha": "2026-12-02",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "ATL",
-  "visita": "IND",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Atlanta Hawks",
-  "visita_espn": "Indiana Pacers",
-  "revisado": false,
-  "estadio": "State Farm Arena",
-  "records": {
-   "home": [
-    "13-7",
-    "5-3",
-    "8-4"
-   ],
-   "away": [
-    "7-14",
-    "3-6",
-    "4-7"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910088",
   "utc": "2026-12-03T01:00Z",
   "fecha": "2026-12-02",
@@ -183,7 +125,7 @@
   "visita": "SAC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Phoenix Suns",
   "visita_espn": "Sacramento Kings",
   "revisado": false,
@@ -230,26 +172,26 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    140,
-    -167
+    143,
+    -170
    ],
    "ml_abre": [
     167,
     -200
    ],
    "spread": [
-    3.5,
-    -108,
-    -3.5,
-    -111
+    4.5,
+    -117,
+    -4.5,
+    -104
    ],
    "spread_abre": 4.5,
    "total": [
     221.5,
-    -107,
-    -113
+    -113,
+    -107
    ],
    "total_abre": 216.5
   }
@@ -282,7 +224,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -478,
     368
@@ -381,8 +323,8 @@
   "estadio": "State Farm Arena",
   "records": {
    "home": [
-    "13-7",
-    "5-3",
+    "13-8",
+    "5-4",
     "8-4"
    ],
    "away": [
@@ -392,7 +334,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     101,
     -119
@@ -444,7 +386,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     251,
     -310
@@ -496,7 +438,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     114,
     -135
@@ -548,7 +490,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -205,
     171
@@ -623,8 +565,8 @@
     "3-7"
    ],
    "away": [
-    "4-18",
-    "3-9",
+    "5-18",
+    "4-9",
     "1-9"
    ]
   },
@@ -676,9 +618,9 @@
   "estadio": "Madison Square Garden",
   "records": {
    "home": [
-    "12-9",
+    "12-10",
     "7-5",
-    "5-4"
+    "5-5"
    ],
    "away": [
     "7-14",
@@ -792,9 +734,9 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "7-14",
+    "8-14",
     "3-6",
-    "4-7"
+    "5-7"
    ],
    "away": [
     "13-7",
@@ -913,9 +855,9 @@
     "1-8"
    ],
    "away": [
-    "12-9",
+    "12-10",
     "7-5",
-    "5-4"
+    "5-5"
    ]
   },
   "momios": null
@@ -971,9 +913,9 @@
     "4-7"
    ],
    "away": [
-    "7-14",
+    "8-14",
     "3-6",
-    "4-7"
+    "5-7"
    ]
   },
   "momios": null
@@ -1053,8 +995,8 @@
   "estadio": "Fiserv Forum",
   "records": {
    "home": [
-    "4-18",
-    "3-9",
+    "5-18",
+    "4-9",
     "1-9"
    ],
    "away": [
@@ -1232,8 +1174,8 @@
     "10-3"
    ],
    "away": [
-    "4-18",
-    "3-9",
+    "5-18",
+    "4-9",
     "1-9"
    ]
   },
@@ -1348,9 +1290,9 @@
     "6-4"
    ],
    "away": [
-    "12-9",
+    "12-10",
     "7-5",
-    "5-4"
+    "5-5"
    ]
   },
   "momios": null
@@ -1435,8 +1377,8 @@
     "8-4"
    ],
    "away": [
-    "13-7",
-    "5-3",
+    "13-8",
+    "5-4",
     "8-4"
    ]
   },
@@ -1517,9 +1459,9 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "7-14",
+    "8-14",
     "3-6",
-    "4-7"
+    "5-7"
    ],
    "away": [
     "14-7",
