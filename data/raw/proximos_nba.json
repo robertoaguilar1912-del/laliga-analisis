@@ -1,121 +1,5 @@
 [
  {
-  "id": "401910079",
-  "utc": "2026-12-03T01:00Z",
-  "fecha": "2026-12-02",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "DAL",
-  "visita": "ORL",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Dallas Mavericks",
-  "visita_espn": "Orlando Magic",
-  "revisado": false,
-  "estadio": "American Airlines Center",
-  "records": {
-   "home": [
-    "12-8",
-    "7-3",
-    "5-5"
-   ],
-   "away": [
-    "9-10",
-    "1-6",
-    "8-4"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401910081",
-  "utc": "2026-12-03T01:00Z",
-  "fecha": "2026-12-02",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "NO",
-  "visita": "LAL",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "New Orleans Pelicans",
-  "visita_espn": "Los Angeles Lakers",
-  "revisado": false,
-  "estadio": "Smoothie King Center",
-  "records": {
-   "home": [
-    "7-15",
-    "4-8",
-    "3-7"
-   ],
-   "away": [
-    "16-5",
-    "8-2",
-    "8-3"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401910082",
-  "utc": "2026-12-03T01:00Z",
-  "fecha": "2026-12-02",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "OKC",
-  "visita": "BKN",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Oklahoma City Thunder",
-  "visita_espn": "Brooklyn Nets",
-  "revisado": false,
-  "estadio": "Paycom Center",
-  "records": {
-   "home": [
-    "11-10",
-    "6-2",
-    "5-8"
-   ],
-   "away": [
-    "5-15",
-    "1-7",
-    "4-8"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401910088",
-  "utc": "2026-12-03T01:00Z",
-  "fecha": "2026-12-02",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "SA",
-  "visita": "TOR",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "San Antonio Spurs",
-  "visita_espn": "Toronto Raptors",
-  "revisado": false,
-  "estadio": "Frost Bank Center",
-  "records": {
-   "home": [
-    "17-5",
-    "9-3",
-    "8-2"
-   ],
-   "away": [
-    "8-12",
-    "4-7",
-    "4-5"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910083",
   "utc": "2026-12-03T02:00Z",
   "fecha": "2026-12-02",
@@ -154,10 +38,10 @@
   "visita": "MIN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "LA Clippers",
   "visita_espn": "Minnesota Timberwolves",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Intuit Dome",
   "records": {
    "home": [
@@ -171,30 +55,7 @@
     "7-2"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    143,
-    -170
-   ],
-   "ml_abre": [
-    167,
-    -200
-   ],
-   "spread": [
-    4.5,
-    -117,
-    -4.5,
-    -104
-   ],
-   "spread_abre": 4.5,
-   "total": [
-    221.5,
-    -113,
-    -107
-   ],
-   "total_abre": 216.5
-  }
+  "momios": null
  },
  {
   "id": "401910086",
@@ -375,13 +236,13 @@
   "estadio": "American Airlines Center",
   "records": {
    "home": [
-    "12-8",
-    "7-3",
+    "12-9",
+    "7-4",
     "5-5"
    ],
    "away": [
-    "17-5",
-    "9-3",
+    "18-5",
+    "10-3",
     "8-2"
    ]
   },
@@ -594,9 +455,9 @@
     "2-7"
    ],
    "away": [
-    "9-10",
+    "10-10",
     "1-6",
-    "8-4"
+    "9-4"
    ]
   },
   "momios": null
@@ -676,14 +537,14 @@
   "estadio": "Paycom Center",
   "records": {
    "home": [
-    "11-10",
-    "6-2",
+    "11-11",
+    "6-3",
     "5-8"
    ],
    "away": [
-    "16-5",
+    "17-5",
     "8-2",
-    "8-3"
+    "9-3"
    ]
   },
   "momios": null
@@ -763,9 +624,9 @@
   "estadio": "Scotiabank Arena",
   "records": {
    "home": [
-    "8-12",
+    "8-13",
     "4-7",
-    "4-5"
+    "4-6"
    ],
    "away": [
     "5-15",
@@ -797,9 +658,9 @@
     "4-6"
    ],
    "away": [
-    "5-15",
+    "6-15",
     "1-7",
-    "4-8"
+    "5-8"
    ]
   },
   "momios": null
@@ -821,8 +682,8 @@
   "estadio": "Smoothie King Center",
   "records": {
    "home": [
-    "7-15",
-    "4-8",
+    "7-16",
+    "4-9",
     "3-7"
    ],
    "away": [
@@ -879,9 +740,9 @@
   "estadio": "Kia Center",
   "records": {
    "home": [
-    "9-10",
+    "10-10",
     "1-6",
-    "8-4"
+    "9-4"
    ],
    "away": [
     "8-12",
@@ -937,13 +798,13 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "5-15",
+    "6-15",
     "1-7",
-    "4-8"
+    "5-8"
    ],
    "away": [
-    "7-15",
-    "4-8",
+    "7-16",
+    "4-9",
     "3-7"
    ]
   },
@@ -1000,9 +861,9 @@
     "1-9"
    ],
    "away": [
-    "8-12",
+    "8-13",
     "4-7",
-    "4-5"
+    "4-6"
    ]
   },
   "momios": null
@@ -1029,8 +890,8 @@
     "4-5"
    ],
    "away": [
-    "11-10",
-    "6-2",
+    "11-11",
+    "6-3",
     "5-8"
    ]
   },
@@ -1082,9 +943,9 @@
   "estadio": "crypto.com Arena",
   "records": {
    "home": [
-    "16-5",
+    "17-5",
     "8-2",
-    "8-3"
+    "9-3"
    ],
    "away": [
     "5-17",
@@ -1232,9 +1093,9 @@
     "8-2"
    ],
    "away": [
-    "9-10",
+    "10-10",
     "1-6",
-    "8-4"
+    "9-4"
    ]
   },
   "momios": null
@@ -1401,9 +1262,9 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "5-15",
+    "6-15",
     "1-7",
-    "4-8"
+    "5-8"
    ],
    "away": [
     "14-8",
@@ -1430,14 +1291,14 @@
   "estadio": "Paycom Center",
   "records": {
    "home": [
-    "11-10",
-    "6-2",
+    "11-11",
+    "6-3",
     "5-8"
    ],
    "away": [
-    "8-12",
+    "8-13",
     "4-7",
-    "4-5"
+    "4-6"
    ]
   },
   "momios": null
@@ -1517,8 +1378,8 @@
   "estadio": "Frost Bank Center",
   "records": {
    "home": [
-    "17-5",
-    "9-3",
+    "18-5",
+    "10-3",
     "8-2"
    ],
    "away": [
@@ -1551,8 +1412,8 @@
     "1-6"
    ],
    "away": [
-    "7-15",
-    "4-8",
+    "7-16",
+    "4-9",
     "3-7"
    ]
   },
