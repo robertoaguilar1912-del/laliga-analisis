@@ -2,13 +2,35 @@
  {
   "id": "401937601",
   "utc": "2026-12-06T00:30Z",
-  "estadio": "",
-  "local_espn": "TBD Home",
+  "estadio": "Gillette Stadium",
+  "local_espn": "New England Revolution",
   "visita_espn": "Columbus Crew",
   "estado": "STATUS_SCHEDULED",
   "tipo": "eastern-conference-playoffs---semifinals",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    140,
+    240,
+    170
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -165,
+    130
+   ],
+   "spread": [
+    [
+     "-0.5",
+     135
+    ],
+    [
+     "+0.5",
+     -185
+    ]
+   ]
+  }
  },
  {
   "id": "401937455",
@@ -22,14 +44,14 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    100,
-    290,
+    105,
+    280,
     195
    ],
    "ou_linea": 3.5,
    "ou": [
-    -115,
-    -115
+    -105,
+    -125
    ],
    "spread": [
     [
@@ -48,21 +70,65 @@
   "utc": "2026-12-06T20:30Z",
   "estadio": "Toyota Stadium",
   "local_espn": "FC Dallas",
-  "visita_espn": "TBD Away",
+  "visita_espn": "St. Louis CITY SC",
   "estado": "STATUS_SCHEDULED",
   "tipo": "western-conference-playoffs---semifinals",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -105,
+    250,
+    230
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -160,
+    120
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -110
+    ],
+    [
+     "+0.5",
+     -135
+    ]
+   ]
+  }
  },
  {
   "id": "401937447",
   "utc": "2026-12-06T23:30Z",
   "estadio": "BC Place",
   "local_espn": "Vancouver Whitecaps",
-  "visita_espn": "TBD Away",
+  "visita_espn": "San Jose Earthquakes",
   "estado": "STATUS_SCHEDULED",
   "tipo": "western-conference-playoffs---semifinals",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -275,
+    400,
+    500
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    110,
+    -145
+   ],
+   "spread": [
+    [
+     "-1.5",
+     -105
+    ],
+    [
+     "+1.5",
+     -140
+    ]
+   ]
+  }
  }
 ]
