@@ -1,34 +1,5 @@
 [
  {
-  "id": "401910083",
-  "utc": "2026-12-03T02:00Z",
-  "fecha": "2026-12-02",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "PHX",
-  "visita": "SAC",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Phoenix Suns",
-  "visita_espn": "Sacramento Kings",
-  "revisado": false,
-  "estadio": "Mortgage Matchup Center",
-  "records": {
-   "home": [
-    "9-11",
-    "5-6",
-    "4-5"
-   ],
-   "away": [
-    "2-18",
-    "1-12",
-    "1-6"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401910084",
   "utc": "2026-12-03T03:30Z",
   "fecha": "2026-12-02",
@@ -38,7 +9,7 @@
   "visita": "MIN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_END_PERIOD",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "LA Clippers",
   "visita_espn": "Minnesota Timberwolves",
   "revisado": false,
@@ -85,7 +56,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -478,
     368
@@ -136,7 +107,30 @@
     "2-7"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    137,
+    -163
+   ],
+   "ml_abre": [
+    137,
+    -163
+   ],
+   "spread": [
+    4.5,
+    -105,
+    -4.5,
+    -115
+   ],
+   "spread_abre": 4.5,
+   "total": [
+    238.5,
+    -110,
+    -110
+   ],
+   "total_abre": 240.5
+  }
  },
  {
   "id": "401910089",
@@ -165,7 +159,30 @@
     "3-7"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -422,
+    330
+   ],
+   "ml_abre": [
+    -478,
+    368
+   ],
+   "spread": [
+    -10.5,
+    -110,
+    10.5,
+    -110
+   ],
+   "spread_abre": -11.5,
+   "total": [
+    224.5,
+    -110,
+    -110
+   ],
+   "total_abre": 224.5
+  }
  },
  {
   "id": "401909450",
@@ -195,7 +212,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     101,
     -119
@@ -247,7 +264,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     251,
     -310
@@ -299,7 +316,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     114,
     -135
@@ -351,7 +368,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -205,
     171
@@ -397,8 +414,8 @@
     "5-4"
    ],
    "away": [
-    "9-11",
-    "5-6",
+    "10-11",
+    "6-6",
     "4-5"
    ]
   },
@@ -571,9 +588,9 @@
     "6-5"
    ],
    "away": [
-    "2-18",
+    "2-19",
     "1-12",
-    "1-6"
+    "1-7"
    ]
   },
   "momios": null
@@ -885,8 +902,8 @@
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
-    "9-11",
-    "5-6",
+    "10-11",
+    "6-6",
     "4-5"
    ],
    "away": [
@@ -972,9 +989,9 @@
   "estadio": "Golden 1 Center",
   "records": {
    "home": [
-    "2-18",
+    "2-19",
     "1-12",
-    "1-6"
+    "1-7"
    ],
    "away": [
     "16-6",
@@ -1175,8 +1192,8 @@
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
-    "9-11",
-    "5-6",
+    "10-11",
+    "6-6",
     "4-5"
    ],
    "away": [
@@ -1407,9 +1424,9 @@
   "estadio": "Golden 1 Center",
   "records": {
    "home": [
-    "2-18",
+    "2-19",
     "1-12",
-    "1-6"
+    "1-7"
    ],
    "away": [
     "7-16",
