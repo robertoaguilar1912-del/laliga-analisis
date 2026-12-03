@@ -161,11 +161,21 @@
  ],
  "Dallas Mavericks": [
   {
+   "id": "4432107",
+   "nombre": "Marcus Sasser",
+   "pos": "G",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-03",
+   "tipo": "Leg",
+   "regreso": "2026-12-04",
+   "nota": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy."
+  },
+  {
    "id": "3138160",
    "nombre": "Caleb Martin",
    "pos": "F",
-   "estado": "Out",
-   "fecha": "2026-12-02",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-03",
    "tipo": "Ankle",
    "regreso": "2026-12-04",
    "nota": "Martin (ankle) has been ruled out for Wednesday's game against the Magic."
@@ -179,16 +189,6 @@
    "tipo": "Groin",
    "regreso": "2026-12-14",
    "nota": "Lawal (groin) won't play Wednesday versus the Magic."
-  },
-  {
-   "id": "4432107",
-   "nombre": "Marcus Sasser",
-   "pos": "G",
-   "estado": "Out",
-   "fecha": "2026-12-01",
-   "tipo": "Leg",
-   "regreso": "2026-12-04",
-   "nota": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy."
   },
   {
    "id": "5148538",
@@ -554,7 +554,7 @@
    "id": "3032976",
    "nombre": "Rudy Gobert",
    "pos": "C",
-   "estado": "Out",
+   "estado": "Day-To-Day",
    "fecha": "2026-12-03",
    "tipo": "Foot",
    "regreso": "2026-12-06",
@@ -603,6 +603,16 @@
  ],
  "New Orleans Pelicans": [
   {
+   "id": "4277813",
+   "nombre": "Herbert Jones",
+   "pos": "F",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-03",
+   "tipo": "Knee",
+   "regreso": "2026-12-07",
+   "nota": "Jones (knee) is out for Wednesday's game against the Lakers."
+  },
+  {
    "id": "4683634",
    "nombre": "Bennedict Mathurin",
    "pos": "G",
@@ -621,16 +631,6 @@
    "tipo": "Illness",
    "regreso": "2026-12-07",
    "nota": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports."
-  },
-  {
-   "id": "4277813",
-   "nombre": "Herbert Jones",
-   "pos": "F",
-   "estado": "Out",
-   "fecha": "2026-12-02",
-   "tipo": "Knee",
-   "regreso": "2026-12-07",
-   "nota": "Jones (knee) is out for Wednesday's game against the Lakers."
   },
   {
    "id": "4712862",
@@ -655,6 +655,16 @@
  ],
  "New York Knicks": [
   {
+   "id": "3136195",
+   "nombre": "Karl-Anthony Towns",
+   "pos": "C",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-03",
+   "tipo": "Achilles",
+   "regreso": "2026-12-06",
+   "nota": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports."
+  },
+  {
    "id": "2528426",
    "nombre": "Jordan Clarkson",
    "pos": "G",
@@ -663,16 +673,6 @@
    "tipo": "Foot",
    "regreso": "2026-12-06",
    "nota": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee."
-  },
-  {
-   "id": "3136195",
-   "nombre": "Karl-Anthony Towns",
-   "pos": "C",
-   "estado": "Out",
-   "fecha": "2026-12-03",
-   "tipo": "Achilles",
-   "regreso": "2026-12-06",
-   "nota": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports."
   },
   {
    "id": "6585",
@@ -859,7 +859,7 @@
    "estado": "Out",
    "fecha": "2026-12-03",
    "tipo": "Ankle",
-   "regreso": "2026-12-07",
+   "regreso": "2026-12-06",
    "nota": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports."
   },
   {
@@ -962,8 +962,8 @@
    "id": "4845367",
    "nombre": "Stephon Castle",
    "pos": "G",
-   "estado": "Out",
-   "fecha": "2026-12-01",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-03",
    "tipo": "Hip",
    "regreso": "2026-12-04",
    "nota": "Castle (hip) is listed as out for Wednesday's game against the Raptors."
@@ -991,10 +991,20 @@
  ],
  "Toronto Raptors": [
   {
+   "id": "5093267",
+   "nombre": "Collin Murray-Boyles",
+   "pos": "F",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-03",
+   "tipo": "Lower Leg",
+   "regreso": "2026-12-07",
+   "nota": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports."
+  },
+  {
    "id": "4431684",
    "nombre": "Trayce Jackson-Davis",
    "pos": "F",
-   "estado": "Out",
+   "estado": "Day-To-Day",
    "fecha": "2026-12-03",
    "tipo": "Ankle",
    "regreso": "2026-12-07",
@@ -1004,28 +1014,18 @@
    "id": "4433134",
    "nombre": "Scottie Barnes",
    "pos": "F",
-   "estado": "Out",
+   "estado": "Day-To-Day",
    "fecha": "2026-12-03",
    "tipo": "Knee",
    "regreso": "2026-12-07",
    "nota": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports."
   },
   {
-   "id": "5093267",
-   "nombre": "Collin Murray-Boyles",
-   "pos": "F",
-   "estado": "Out",
-   "fecha": "2026-12-02",
-   "tipo": "Lower Leg",
-   "regreso": "2026-12-07",
-   "nota": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports."
-  },
-  {
    "id": "4395724",
    "nombre": "Immanuel Quickley",
    "pos": "G",
-   "estado": "Out",
-   "fecha": "2026-12-02",
+   "estado": "Day-To-Day",
+   "fecha": "2026-12-03",
    "tipo": "Foot",
    "regreso": "2026-12-07",
    "nota": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic"
