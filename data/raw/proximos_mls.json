@@ -5,15 +5,31 @@
   "estadio": "Gillette Stadium",
   "local_espn": "New England Revolution",
   "visita_espn": "Philadelphia Union",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "eastern-conference-playoffs---round-one",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
-   "ou_linea": null,
-   "ou": null,
-   "spread": []
+   "ml": [
+    180,
+    235,
+    135
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -135,
+    105
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -175
+    ],
+    [
+     "-0.5",
+     125
+    ]
+   ]
   },
   "alineaciones": {
    "New England Revolution": [
@@ -179,7 +195,7 @@
    "ml": [
     100,
     230,
-    255
+    265
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -193,7 +209,7 @@
     ],
     [
      "+0.5",
-     -135
+     -130
     ]
    ]
   }
