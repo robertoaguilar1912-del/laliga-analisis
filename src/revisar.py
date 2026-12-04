@@ -21,6 +21,37 @@ def _xi_af(liga):
         return {}
 
 
+# NFL (3 dic 2026): los inactivos salen ~90 minutos antes y la rápida no tocaba la NFL, así que el jueves llegaba con datos de
+# 6 horas. En las NFL_ANTES minutos antes del juego (y 10 después) se vuelve a bajar ESPN (momios y lesiones) si los datos de la
+# página tienen NFL_CADA minutos o más.
+NFL_ANTES, NFL_CADA = 100, 30
+
+
+def _edad_nfl(ahora):
+    """Minutos desde la última vez que se analizó la NFL (data/ligas/nfl.json)."""
+    try:
+        t = json.load(open(RAIZ / 'data' / 'ligas' / 'nfl.json')).get('actualizado')
+        return (ahora - datetime.fromisoformat(t.replace('Z', '+00:00'))).total_seconds() / 60
+    except (OSError, ValueError, TypeError, AttributeError):
+        return 1e9
+
+
+def _nfl_por_refrescar(ahora):
+    """Juegos de la NFL dentro de la ventana con los datos de la página viejos."""
+    try:
+        prox = json.load(open(RAIZ / 'data' / 'raw' / 'proximos_nfl.json'))
+    except (OSError, ValueError):
+        return []
+    if _edad_nfl(ahora) < NFL_CADA:
+        return []
+    out = []
+    for e in prox:
+        faltan = (datetime.fromisoformat(e['utc'].replace('Z', '+00:00')) - ahora).total_seconds() / 60
+        if -10 <= faltan <= NFL_ANTES and e.get('estado') not in SIN_JUEGO:
+            out.append(f"nfl: {e.get('local_espn')} vs {e.get('visita_espn')} en {faltan:.0f} min (lesiones y momios)")
+    return out
+
+
 def cadena(ahora=None):
     """Partidos que empiezan en los próximos 75 minutos (o empezaron hace menos de 20) y todavía no tienen alineación
     (ESPN o API-Football) o, en la NBA, el último parte de lesiones."""
@@ -29,6 +60,7 @@ def cadena(ahora=None):
     for p in sorted((RAIZ / 'data' / 'raw').glob('proximos_*.json')):
         liga = p.stem.replace('proximos_', '')
         if liga == 'nfl':
+            out += _nfl_por_refrescar(ahora)
             continue
         xi = _xi_af(liga)
         try:                               # partidos con id de API-Football: hay que esperar su once (el que ajusta la
@@ -54,7 +86,17 @@ def despertar(ahora=None):
     mejor = None
     for p in sorted((RAIZ / 'data' / 'raw').glob('proximos_*.json')):
         liga = p.stem.replace('proximos_', '')
-        if liga == 'nfl':
+        if liga == 'nfl':           # se abre NFL_ANTES minutos antes; dentro de la ventana, cuando los datos cumplen NFL_CADA min
+            try:
+                prox = json.load(open(p))
+            except (OSError, ValueError):
+                continue
+            for e in prox:
+                faltan = (datetime.fromisoformat(e['utc'].replace('Z', '+00:00')) - ahora).total_seconds()
+                seg = faltan - NFL_ANTES * 60 if faltan > NFL_ANTES * 60 else \
+                    (NFL_CADA - _edad_nfl(ahora)) * 60 if faltan > -600 else None
+                if seg is not None and seg > 120 and (mejor is None or seg < mejor[0]):
+                    mejor = (seg, f"nfl: {e.get('local_espn')} vs {e.get('visita_espn')} ({e['utc']})")
             continue
         antes = 60 if liga == 'nba' else 75
         try:
@@ -136,6 +178,8 @@ def pendientes():
                     t['alineaciones'].append(f"{e.get('local_espn')} vs {e.get('visita_espn')} (once de API-Football)")
             except Exception:
                 pass
+        if liga == 'nfl':              # inactivos y momios en la última hora y media (ver NFL_ANTES)
+            t['alineaciones'] += _nfl_por_refrescar(ahora)
         # NFL y NBA: guardar el cierre de varias casas (The Odds API) de los juegos que empiezan en 5 a 40 minutos
         if liga in ('nfl', 'nba') and os.environ.get('ODDS_API_KEY'):
             try:
