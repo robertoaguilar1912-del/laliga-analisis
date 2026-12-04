@@ -213,7 +213,7 @@
   "equipo": "1. FC Köln",
   "jugador": "T. Krauss",
   "tipo": "Questionable",
-  "motivo": "Injury",
+  "motivo": "Muscle Injury",
   "fecha": "2026-12-05",
   "fixture": 1575244,
   "equipo_id": 192,
@@ -248,6 +248,16 @@
   "fixture": 1575241,
   "equipo_id": 168,
   "jugador_id": 503467
+ },
+ {
+  "equipo": "Bayer Leverkusen",
+  "jugador": "F. Medina",
+  "tipo": "Missing Fixture",
+  "motivo": "Red Card",
+  "fecha": "2026-12-05",
+  "fixture": 1575241,
+  "equipo_id": 168,
+  "jugador_id": 6231
  },
  {
   "equipo": "Bayer Leverkusen",
@@ -581,16 +591,6 @@
  },
  {
   "equipo": "Hamburger SV",
-  "jugador": "K. Amoako",
-  "tipo": "Questionable",
-  "motivo": "Injury",
-  "fecha": "2026-12-05",
-  "fixture": 1575245,
-  "equipo_id": 175,
-  "jugador_id": 355176
- },
- {
-  "equipo": "Hamburger SV",
   "jugador": "N. Capaldo",
   "tipo": "Questionable",
   "motivo": "Personal Reasons",
@@ -888,5 +888,15 @@
   "fixture": 1575247,
   "equipo_id": 172,
   "jugador_id": 394734
+ },
+ {
+  "equipo": "Bayern München",
+  "jugador": "D. Upamecano",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury",
+  "fecha": "2026-12-04",
+  "fixture": 1575239,
+  "equipo_id": 157,
+  "jugador_id": 1149
  }
 ]
