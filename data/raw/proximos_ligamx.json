@@ -5,15 +5,31 @@
   "estadio": "Estadio BBVA",
   "local_espn": "Monterrey",
   "visita_espn": "Guadalajara",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "apertura---semifinals",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
-   "ou_linea": null,
-   "ou": null,
-   "spread": []
+   "ml": [
+    200,
+    235,
+    135
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    110,
+    -145
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -175
+    ],
+    [
+     "-0.5",
+     125
+    ]
+   ]
   },
   "alineaciones": {
    "Monterrey": [
