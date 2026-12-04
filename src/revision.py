@@ -65,6 +65,8 @@ def liquidar(k, r):
         'G1T': lambda: _linea(lambda x: r[8] + r[9] - x, L) if r[8] is not None else None,
         'G2T': lambda: _linea(lambda x: t - r[8] - r[9] - x, L) if r[8] is not None else None,
         'GAMB': lambda: b(r[8] + r[9] > 0 and t - r[8] - r[9] > 0) if r[8] is not None else None,
+        'MT1': lambda: b(r[8] > r[9]) if r[8] is not None else None, 'MTX': lambda: b(r[8] == r[9]) if r[8] is not None else None,
+        'MT2': lambda: b(r[9] > r[8]) if r[8] is not None else None,
         'O': lambda: _linea(lambda x: t - x, L), 'U': lambda: _linea(lambda x: x - t, L),
         'H1': lambda: _linea(lambda x: gl - gv + x, L), 'H2': lambda: _linea(lambda x: gv - gl + x, L),
         'CO': lambda: _linea(lambda x: cl + cv - x, L) if cl is not None and cv is not None else None,
@@ -94,7 +96,7 @@ def tipo_de(r):
         return {'ML1': 'Ganador', 'ML2': 'Ganador', 'H1': 'Spread', 'H2': 'Spread', 'O': 'Más de', 'U': 'Menos de'}.get(k, k)
     return {'1': 'Gana', '2': 'Gana', 'X': 'Empate', '1X': 'Doble oportunidad', 'X2': 'Doble oportunidad', 'H1': 'Hándicap',
             'H2': 'Hándicap', 'O': 'Más de', 'U': 'Menos de', 'CO': 'Córners', 'CU': 'Córners', 'C1O': 'Córners', 'C2O': 'Córners',
-            'C1U': 'Córners', 'C2U': 'Córners', 'BTTS': 'Ambos anotan', 'G1T': 'Goles por tiempo', 'G2T': 'Goles por tiempo',
+            'C1U': 'Córners', 'C2U': 'Córners', 'BTTS': 'Ambos anotan', 'G1T': 'Goles por tiempo', 'G2T': 'Goles por tiempo', 'MT1': 'Resultado 1er tiempo', 'MTX': 'Resultado 1er tiempo', 'MT2': 'Resultado 1er tiempo',
             'GAMB': 'Goles por tiempo', 'DNB1': 'Empate no va', 'DNB2': 'Empate no va'}.get(k, 'Remates' if k[:1] == 'R' else k)
 
 

@@ -553,6 +553,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
     pinnacle: 'El momio está por debajo del precio justo de Pinnacle (la casa más afilada; si no hay Pinnacle, del promedio de las casas): más de 2% por debajo en resultado y hándicap, o cualquier cosa por debajo en más/menos goles. En la prueba con temporadas pasadas (15 ligas, 2020-26) los PICK más de 2% por debajo perdían 7.7%; en goles, los que pagaban igual o más que Pinnacle ganaron 37% (66 PICK) y los que pagaban menos, casi nada. Cuando el modelo ve valor pero Pinnacle no, casi siempre tiene razón Pinnacle.',
     liga: 'En esta liga el modelo no marca PICK: en la prueba con temporadas pasadas sus PICK perdieron en todos los mercados. Úsala para ver probabilidades y momios justos.',
     ancla: 'Todavía no hay momios del mercado para este partido. En esta competición la probabilidad se ajusta al mercado (el modelo solo perdía en la prueba), así que sin momios no hay PICK: vuelve cuando la casa los publique.',
+    mt: 'El resultado del 1er tiempo es un mercado nuevo en la página (3 dic 2026): las probabilidades cuadran con 21,720 partidos de 9 ligas de Europa (empate al descanso: 41.2% del modelo contra 41.3% real), pero no hay momios de temporadas pasadas para probar si los PICK ganan. Por ahora no es PICK con ningún momio; se mide en vivo contra Pinnacle unas semanas y solo si le gana se activa.',
     visita: 'En las ligas de América y las nórdicas, "Gana visita" no es PICK: en la prueba con temporadas pasadas (2020-26) esos PICK perdieron 17% (664), en 5 de 6 ligas y 6 de 7 años, y aun pagando igual o más que Pinnacle perdían; en vivo, oct-nov 2026, 28 PICK ganaron solo 5 (−14 u). Casi siempre son visitantes a 3.00 o más, a los que el modelo les da de más.',
     lejos: 'En esta liga, con EV de +20% o más al momio de la casa ("lejos del mercado") no es PICK: en la prueba con temporadas pasadas esos PICK perdieron en todos los periodos (cuando el modelo se aleja tanto de la casa, casi siempre es el modelo el que no sabe algo).' };
   const refPin = (m, k) => { const pn = pinDe(m, k); if (pn) return pn; const o = m.otras_casas, c = o && o.cons && o.cons[normK(k)]; return c ? { p: c[0], prom: true } : null; };
@@ -560,7 +561,8 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
   const pinMinDe = (m, k) => !m.reglas || m.reglas.pin_min == null ? null : /^[OU]:/.test(k) && m.reglas.pin_min_goles != null ? m.reglas.pin_min_goles : m.reglas.pin_min;
   const bajoPin = (m, k, dec) => { const t = pinMinDe(m, k); if (t == null || !(dec > 1)) return false; const pn = refPin(m, k); return !!pn && dec * pn.p - 1 < t - 1e-9; };
   const VISITA_K = new Set(['2', 'H2:-0.5']);     // "Gana visita" (picks.VISITA): sin PICK en América y las nórdicas
-  const reglaDe = (m, k, dec, ev) => !m.reglas ? null : m.reglas.sin_pick ? 'liga' : m.reglas.sin_ancla ? 'ancla' : bajoPin(m, k, dec) ? 'pinnacle' : (m.reglas.sin_visita && VISITA_K.has(k)) ? 'visita' : (m.reglas.gana_max && GANA_K.has(k) && dec >= m.reglas.gana_max - 1e-9) ? 'gana' : (/^U(:|$)/.test(k) && m.reglas.sin_menos) ? (m.reglas.menos_liga ? 'menos_liga' : 'menos')
+  const MT_K = new Set(['MT1', 'MTX', 'MT2']);     // resultado del 1er tiempo: sin PICK hasta medirlo en vivo (3 dic 2026)
+  const reglaDe = (m, k, dec, ev) => MT_K.has(k) ? 'mt' : !m.reglas ? null : m.reglas.sin_pick ? 'liga' : m.reglas.sin_ancla ? 'ancla' : bajoPin(m, k, dec) ? 'pinnacle' : (m.reglas.sin_visita && VISITA_K.has(k)) ? 'visita' : (m.reglas.gana_max && GANA_K.has(k) && dec >= m.reglas.gana_max - 1e-9) ? 'gana' : (/^U(:|$)/.test(k) && m.reglas.sin_menos) ? (m.reglas.menos_liga ? 'menos_liga' : 'menos')
     : (m.reglas.ev_max && ev != null && ev >= m.reglas.ev_max) ? 'lejos' : null;
   const minus = t => t.charAt(0).toLowerCase() + t.slice(1);
   const notaRegla = rg => rg ? `<br><b>Por qué esa regla:</b> ${esc(minus(REGLA_TXT[rg]))}` : '';
@@ -1248,6 +1250,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
           minimo = minEx ? `<br><b>Para que sea PICK tu momio tiene que ser de ${Math.max(minPick, minEx).toFixed(2)} o más</b>${porMercado}. ${esc(REGLA_TXT[reglaDe(m, o.k, 1)])}`
                          : `<br><b>No llega a PICK con ningún momio.</b> ${esc(REGLA_TXT[reglaDe(m, o.k, 1)])}`;
         else if (reglaDe(m, o.k, 1) === 'visita') minimo = `<br><b>No llega a PICK con ningún momio.</b> ${esc(REGLA_TXT.visita)}`;
+        else if (reglaDe(m, o.k, 1) === 'mt') minimo = `<br><b>Todavía sin PICK.</b> ${esc(REGLA_TXT.mt)}`;
         else if (reglaDe(m, o.k, 1) === 'menos')
           minimo = desde ? `<br><b>Para que sea PICK tu momio tiene que ser de ${desde.toFixed(2)} o más</b>${porMercado}. ${esc(REGLA_TXT.menos)}`
                          : `<br><b>No llega a PICK con ningún momio.</b> ${esc(REGLA_TXT.menos)}`;
@@ -1271,18 +1274,18 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
       // mercado, el valor es real y la regla no aplica
       const evMk = mk ? (() => { let W = mk.W, Lo = mk.Lo; if (pa != null) { const x = pa - p; W += x; Lo -= x; } return W * (dec - 1) - Lo; })() : null;
       // tope de EV (Allsvenskan): con el momio de DraftKings si lo hay (mide lo lejos que está el modelo del mercado), si no con el tuyo
-      const rg0 = reglaDe(m, o.k, dec, (pa != null ? pa : o.W) * ((dkm || dec) - 1) - (pa != null ? 1 - pa : o.Lo)), rg = rg0 === 'pinnacle' || rg0 === 'visita' ? rg0 : rg0 && !(evMk != null && evMk >= EXC_MERCADO) ? rg0 : null;
+      const rg0 = reglaDe(m, o.k, dec, (pa != null ? pa : o.W) * ((dkm || dec) - 1) - (pa != null ? 1 - pa : o.Lo)), rg = rg0 === 'pinnacle' || rg0 === 'visita' || rg0 === 'mt' ? rg0 : rg0 && !(evMk != null && evMk >= EXC_MERCADO) ? rg0 : null;
       const sinPickDK = v => v === 'PICK' && menorQueDK ? 'SKIP' : v === 'PICK' && rg ? 'MAYBE' : v;   // con un momio menor que el de DraftKings nunca es PICK; ni con las reglas de Europa
       // el mismo veredicto para cualquier momio x (para decir desde qué momio sería PICK; 28 nov 2026)
       const juzgar = x => {
         const pv = pa != null ? pa : p, evx = pa != null ? pa * x - 1 : o.W * (x - 1) - o.Lo, menor = !!(dkm && x < dkm - 0.005);
         const evMkx = mk ? (() => { let W = mk.W, Lo = mk.Lo; if (pa != null) { const d = pa - p; W += d; Lo -= d; } return W * (x - 1) - Lo; })() : null;
-        const r0 = reglaDe(m, o.k, x, (pa != null ? pa : o.W) * ((dkm || x) - 1) - (pa != null ? 1 - pa : o.Lo)), r = r0 === 'pinnacle' || r0 === 'visita' ? r0 : r0 && !(evMkx != null && evMkx >= EXC_MERCADO) ? r0 : null;
+        const r0 = reglaDe(m, o.k, x, (pa != null ? pa : o.W) * ((dkm || x) - 1) - (pa != null ? 1 - pa : o.Lo)), r = r0 === 'pinnacle' || r0 === 'visita' || r0 === 'mt' ? r0 : r0 && !(evMkx != null && evMkx >= EXC_MERCADO) ? r0 : null;
         const vR = vB(verdictOf(evx, pv)), v0 = vR === 'PICK' && menor ? 'SKIP' : vR === 'PICK' && r ? 'MAYBE' : vR, op = v0 === 'PICK' ? otroPick(m, o.k, pv) : null;
         return { v: op ? 'MAYBE' : v0, vR, r, op, menor, ev: evx, pv };
       };
       const CORTO = { gana: 'aquí "Gana" con momio alto no es PICK', menos: '"Menos de" no es PICK en las primeras 13 semanas', menos_liga: 'en esta liga "Menos de" no es PICK',
-        liga: 'en esta liga el modelo no marca PICK', ancla: 'todavía no hay momios del mercado', visita: 'en estas ligas "Gana visita" no es PICK', lejos: 'el modelo está demasiado lejos del mercado' };
+        liga: 'en esta liga el modelo no marca PICK', ancla: 'todavía no hay momios del mercado', visita: 'en estas ligas "Gana visita" no es PICK', mt: 'el resultado del 1er tiempo todavía no tiene PICK (mercado nuevo, se mide en vivo)', lejos: 'el modelo está demasiado lejos del mercado' };
       const resumen = () => {
         const J = juzgar(dec);
         if (J.v === 'PICK') return '<br><b>Es PICK con tu momio.</b>';
@@ -1293,7 +1296,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
           : J.r === 'pinnacle' && pr ? `tu momio queda ${spct(dec * pr.p - 1, 1)} contra el precio justo de ${pr.prom ? 'las casas' : 'Pinnacle'} (${(1 / pr.p).toFixed(2)}) y lo más que se acepta es ${spct(tP, 0)}`
           : CORTO[J.r] || 'una regla de la liga (abajo)';
         let desde = null;
-        if (!J.op && !['liga', 'ancla', 'visita'].includes(J.r) && J.pv >= 0.30)
+        if (!J.op && !['liga', 'ancla', 'visita', 'mt'].includes(J.r) && J.pv >= 0.30)
           for (let c = Math.round(dec * 100) + 1, fin = Math.round(Math.min(Math.max(dec * 2, dec + 1), dec + 10) * 100); c <= fin; c++) if (juzgar(c / 100).v === 'PICK') { desde = c / 100; break; }
         return `<br><b>No es PICK con ${dec.toFixed(2)}: ${por}.</b> ${desde ? `Con <b>${desde.toFixed(2)} o más</b> sí sería PICK.` : 'No llega a PICK aunque tu casa pague más.'}`;
       };
@@ -1560,6 +1563,9 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
       case 'G1T': return r[8] != null ? linea(x => r[8] + r[9] - x, L) : null;    // goles por tiempo: r[8] y r[9], goles del 1er tiempo
       case 'G2T': return r[8] != null ? linea(x => t - r[8] - r[9] - x, L) : null;
       case 'GAMB': return r[8] != null ? b(r[8] + r[9] > 0 && t - r[8] - r[9] > 0) : null;
+      case 'MT1': return r[8] != null ? b(r[8] > r[9]) : null;    // resultado del 1er tiempo
+      case 'MTX': return r[8] != null ? b(r[8] === r[9]) : null;
+      case 'MT2': return r[8] != null ? b(r[9] > r[8]) : null;
       case 'O': return linea(x => t - x, L);
       case 'U': return linea(x => x - t, L);
       case 'H1': return linea(x => gl - gv + x, L);

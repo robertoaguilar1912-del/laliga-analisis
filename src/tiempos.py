@@ -54,3 +54,21 @@ def lam_mercado(linea, q_mas):
     menos = poisson.cdf(np.ceil(L) - 1, _TAB)
     q = mas / (mas + menos)
     return float(np.interp(q_mas, q, _TAB))
+
+
+def resultado_1t(lam, mu):
+    """(P(gana el local el 1er tiempo), P(empate al descanso), P(gana la visita el 1er tiempo)) con los goles esperados del
+    partido de cada equipo: Poisson con la parte del 1er tiempo (PARTE_1T) para cada uno.
+
+    Medido el 3 dic 2026 (scratchpad mt/): prueba.predecir con los goles esperados del modelo, 9 ligas de Europa con el
+    marcador al descanso (football-data, 2019-20 a 2026-27, 21,720 partidos). Log loss 1.0372 contra 1.0789 de solo las
+    frecuencias. En promedio da local 34.2%, empate 41.2% y visita 24.6%; real 33.9%, 41.3% y 24.9% (2022-27). Ajustar la parte
+    de cada equipo y un factor de empate (6,915 partidos hasta 2021-22) dejaba el log loss igual (1.0363 contra 1.0365): se usa
+    lo simple. Por liga el empate cuadra a 1-2 puntos (La Liga 41.4% contra 43.8% real, Segunda 44.5% contra 46.0%).
+    Sin PICK hasta medirlo en vivo contra Pinnacle (la página dice MAYBE con cualquier momio)."""
+    g = np.arange(11)
+    ph, pa = poisson.pmf(g, PARTE_1T * lam), poisson.pmf(g, PARTE_1T * mu)
+    M = np.outer(ph, pa)
+    d = g[:, None] - g[None, :]
+    s = M.sum()
+    return float(M[d > 0].sum() / s), float(M[d == 0].sum() / s), float(M[d < 0].sum() / s)

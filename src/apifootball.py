@@ -82,6 +82,8 @@ def _clave(apuesta, valor):
     m = re.match(r'^(Over|Under)\s+([0-9.]+)$', v)
     if apuesta == 'Match Winner':
         return {'Home': '1', 'Draw': 'X', 'Away': '2'}.get(v)
+    if apuesta == 'First Half Winner':      # resultado del 1er tiempo (3 dic 2026)
+        return {'Home': 'MT1', 'Draw': 'MTX', 'Away': 'MT2'}.get(v)
     if apuesta == 'Double Chance':
         return {'Home/Draw': '1X', 'Draw/Away': 'X2', 'Home/Away': '12'}.get(v)
     if apuesta == 'Both Teams Score':
@@ -130,6 +132,8 @@ def _grupo(k):
     """Las claves que se reparten la probabilidad con k (para quitar el margen)."""
     if k in ('1', 'X', '2'):
         return ['1', 'X', '2']
+    if k in ('MT1', 'MTX', 'MT2'):
+        return ['MT1', 'MTX', 'MT2']
     if k in ('BTTS:S', 'BTTS:N'):
         return ['BTTS:S', 'BTTS:N']
     t, _, ln = k.partition(':')

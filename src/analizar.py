@@ -23,7 +23,7 @@ from mercado import implicitas
 from picks import un_pick_por_familia, reglas_europa, reglas_america, inicio_copa_uefa, GANA_MAX, GANA_MAX_COPAS, SIN_MENOS_DIAS
 from config import COPAS_UEFA, COPAS_CONMEBOL
 from corners import CornerModel, RematesModel
-from tiempos import por_tiempo, lam_mercado, INFO as TIEMPOS_INFO
+from tiempos import por_tiempo, lam_mercado, resultado_1t, INFO as TIEMPOS_INFO
 import apifootball
 import oddsapi
 import xg
@@ -249,6 +249,11 @@ def analizar_partidos(liga, prox, mapa, nombre, nuevos, modelo, corners_model, e
         add('G1T:0.5', 'Más de 0.5 goles en el 1er tiempo', 'Goles por tiempo', p1t)
         add('G2T:0.5', 'Más de 0.5 goles en el 2º tiempo', 'Goles por tiempo', p2t)
         add('GAMB', 'Gol en los dos tiempos', 'Goles por tiempo', pat)
+        # resultado del 1er tiempo (tiempos.resultado_1t, 3 dic 2026): sin PICK hasta medirlo en vivo
+        h1t, x1t, a1t = resultado_1t(lam, mu)
+        add('MT1', f'Gana {L} el 1er tiempo', 'Resultado 1er tiempo', h1t)
+        add('MTX', 'Empate al medio tiempo', 'Resultado 1er tiempo', x1t)
+        add('MT2', f'Gana {V} el 1er tiempo', 'Resultado 1er tiempo', a1t)
         lam_m = None
         if mom.get('ou'):
             dec_ou = [am_to_dec(x) for x in mom['ou']]
