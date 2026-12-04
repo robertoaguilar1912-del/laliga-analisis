@@ -11,14 +11,14 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -750,
-    700,
-    1400
+    -700,
+    750,
+    1500
    ],
    "ou_linea": 3.5,
    "ou": [
     -105,
-    -130
+    -125
    ],
    "spread": [
     [
@@ -27,7 +27,7 @@
     ],
     [
      "+2.5",
-     -165
+     -160
     ]
    ]
   }
@@ -50,17 +50,17 @@
    ],
    "ou_linea": 3.5,
    "ou": [
-    -110,
-    -125
+    -105,
+    -130
    ],
    "spread": [
     [
      "+2.5",
-     -160
+     -170
     ],
     [
      "-2.5",
-     110
+     115
     ]
    ]
   }
@@ -243,13 +243,13 @@
    "casa": "DraftKings",
    "ml": [
     100,
-    210,
-    290
+    215,
+    295
    ],
    "ou_linea": 2.5,
    "ou": [
-    -110,
-    -135
+    -105,
+    -130
    ],
    "spread": [
     [
@@ -258,7 +258,7 @@
     ],
     [
      "+0.5",
-     -140
+     -135
     ]
    ]
   }
@@ -379,6 +379,17 @@
   "estadio": "Estádio do Dragão",
   "local_espn": "FC Porto",
   "visita_espn": "Estrela",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-portuguese-primeira-liga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885368",
+  "utc": "2026-12-14T20:15Z",
+  "estadio": "Estádio da Luz",
+  "local_espn": "Benfica",
+  "visita_espn": "Braga",
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-portuguese-primeira-liga",
   "neutral": false,

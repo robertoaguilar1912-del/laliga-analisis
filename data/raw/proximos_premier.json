@@ -248,8 +248,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -110,
-    -115
+    -105,
+    -120
    ],
    "spread": [
     [
@@ -308,9 +308,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    275,
-    250,
-    100
+    295,
+    255,
+    -105
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -320,11 +320,11 @@
    "spread": [
     [
      "+0.5",
-     -130
+     -120
     ],
     [
      "-0.5",
-     -110
+     -115
     ]
    ]
   }
@@ -622,6 +622,39 @@
     [
      "-0.5",
      -105
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401879205",
+  "utc": "2026-12-14T20:00Z",
+  "estadio": "The MKM Stadium",
+  "local_espn": "Hull City",
+  "visita_espn": "Tottenham Hotspur",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    380,
+    295,
+    -155
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -155,
+    115
+   ],
+   "spread": [
+    [
+     "+0.5",
+     110
+    ],
+    [
+     "-0.5",
+     -170
     ]
    ]
   }

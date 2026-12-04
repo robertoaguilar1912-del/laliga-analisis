@@ -44,9 +44,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    135,
-    225,
-    195
+    150,
+    220,
+    180
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -56,11 +56,11 @@
    "spread": [
     [
      "-0.5",
-     125
+     135
     ],
     [
      "+0.5",
-     -180
+     -200
     ]
    ]
   }
@@ -154,9 +154,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -135,
+    -140,
     280,
-    340
+    350
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -166,11 +166,11 @@
    "spread": [
     [
      "-0.5",
-     -150
+     -155
     ],
     [
      "+0.5",
-     100
+     105
     ]
    ]
   }
@@ -254,13 +254,13 @@
    "casa": "DraftKings",
    "ml": [
     -140,
-    270,
-    340
+    285,
+    350
    ],
    "ou_linea": 2.5,
    "ou": [
-    -135,
-    -105
+    -140,
+    100
    ],
    "spread": [
     [
@@ -269,7 +269,7 @@
     ],
     [
      "+0.5",
-     100
+     105
     ]
    ]
   }
@@ -474,6 +474,17 @@
   "estadio": "Estadio José Zorrilla",
   "local_espn": "Real Valladolid",
   "visita_espn": "Tenerife",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401882289",
+  "utc": "2026-12-14T19:30Z",
+  "estadio": "Estadio Municipal Nuevo Pepico Amat",
+  "local_espn": "Eldense",
+  "visita_espn": "FC Andorra",
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
