@@ -303,7 +303,7 @@
   "estadio": "Elland Road",
   "local_espn": "Leeds United",
   "visita_espn": "Ipswich Town",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -457,26 +457,10 @@
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": [
-    -160,
-    320,
-    425
-   ],
+   "ml": null,
    "ou_linea": 3.5,
-   "ou": [
-    130,
-    -160
-   ],
-   "spread": [
-    [
-     "-0.5",
-     -175
-    ],
-    [
-     "+0.5",
-     125
-    ]
-   ]
+   "ou": null,
+   "spread": []
   },
   "alineaciones": {
    "Manchester United": [
@@ -626,6 +610,122 @@
      115
     ]
    ]
+  },
+  "alineaciones": {
+   "Nottingham Forest": [
+    [
+     "179497",
+     "Matz Sels",
+     "G"
+    ],
+    [
+     "338876",
+     "Jair Cunha",
+     "D"
+    ],
+    [
+     "338894",
+     "Murillo",
+     "D"
+    ],
+    [
+     "343964",
+     "Ousmane Diomande",
+     "D"
+    ],
+    [
+     "146679",
+     "Daniel Muñoz",
+     "M"
+    ],
+    [
+     "243396",
+     "Morgan Gibbs-White",
+     "M"
+    ],
+    [
+     "291638",
+     "Neco Williams",
+     "M"
+    ],
+    [
+     "275842",
+     "Dan Ndoye",
+     "M"
+    ],
+    [
+     "241253",
+     "Ryan Yates",
+     "M"
+    ],
+    [
+     "238886",
+     "Xaver Schlager",
+     "M"
+    ],
+    [
+     "287869",
+     "Igor Jesus",
+     "F"
+    ]
+   ],
+   "Brighton & Hove Albion": [
+    [
+     "291609",
+     "Bart Verbruggen",
+     "G"
+    ],
+    [
+     "364962",
+     "Luka Vuskovic",
+     "D"
+    ],
+    [
+     "274285",
+     "Costinha",
+     "D"
+    ],
+    [
+     "246771",
+     "Pascal Struijk",
+     "D"
+    ],
+    [
+     "238318",
+     "Ferdi Kadioglu",
+     "D"
+    ],
+    [
+     "192278",
+     "Diego Gómez",
+     "M"
+    ],
+    [
+     "301327",
+     "Maxim De Cuyper",
+     "M"
+    ],
+    [
+     "387489",
+     "Chema Andrés",
+     "M"
+    ],
+    [
+     "304242",
+     "Yasin Ayari",
+     "M"
+    ],
+    [
+     "132659",
+     "Pascal Gross",
+     "M"
+    ],
+    [
+     "278061",
+     "Georginio Rutter",
+     "F"
+    ]
+   ]
   }
  },
  {
@@ -751,11 +851,11 @@
    "spread": [
     [
      "+0.5",
-     -120
+     -125
     ],
     [
      "-0.5",
-     -115
+     -110
     ]
    ]
   }
