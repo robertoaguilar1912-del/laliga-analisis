@@ -452,15 +452,31 @@
   "estadio": "Old Trafford",
   "local_espn": "Manchester United",
   "visita_espn": "Coventry City",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
+   "ml": [
+    -160,
+    320,
+    425
+   ],
    "ou_linea": 3.5,
-   "ou": null,
-   "spread": []
+   "ou": [
+    130,
+    -160
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -175
+    ],
+    [
+     "+0.5",
+     125
+    ]
+   ]
   },
   "alineaciones": {
    "Manchester United": [
