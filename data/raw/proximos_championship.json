@@ -5,7 +5,7 @@
   "estadio": "Cardiff City Stadium",
   "local_espn": "Cardiff City",
   "visita_espn": "Lincoln City",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
@@ -154,13 +154,13 @@
   "estadio": "The Valley",
   "local_espn": "Charlton Athletic",
   "visita_espn": "Birmingham City",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    270,
+    260,
     265,
     100
    ],
@@ -303,7 +303,7 @@
   "estadio": "Carrow Road",
   "local_espn": "Norwich City",
   "visita_espn": "Wrexham",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
@@ -452,15 +452,15 @@
   "estadio": "Fratton Park",
   "local_espn": "Portsmouth",
   "visita_espn": "West Bromwich Albion",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    255,
+    245,
     225,
-    120
+    125
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -470,11 +470,11 @@
    "spread": [
     [
      "+0.5",
-     -150
+     -155
     ],
     [
      "-0.5",
-     110
+     115
     ]
    ]
   },
@@ -596,304 +596,6 @@
   }
  },
  {
-  "id": "401880115",
-  "utc": "2026-12-05T15:00Z",
-  "estadio": "bet365 Stadium",
-  "local_espn": "Stoke City",
-  "visita_espn": "Queens Park Rangers",
-  "estado": "STATUS_SCHEDULED",
-  "tipo": "regular-season",
-  "neutral": false,
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    170,
-    205,
-    185
-   ],
-   "ou_linea": 2.5,
-   "ou": [
-    105,
-    -135
-   ],
-   "spread": [
-    [
-     "-0.5",
-     150
-    ],
-    [
-     "+0.5",
-     -215
-    ]
-   ]
-  },
-  "alineaciones": {
-   "Stoke City": [
-    [
-     "258902",
-     "Viktor Johansson",
-     "G"
-    ],
-    [
-     "323201",
-     "Bosun Lawal",
-     "D"
-    ],
-    [
-     "246945",
-     "Ben Wilmot",
-     "D"
-    ],
-    [
-     "40299",
-     "Luke Graham",
-     "D"
-    ],
-    [
-     "303512",
-     "Jack McGlynn",
-     "M"
-    ],
-    [
-     "381072",
-     "Luca Bombino",
-     "M"
-    ],
-    [
-     "163274",
-     "Ethan Galbraith",
-     "M"
-    ],
-    [
-     "9426",
-     "Ben Johnson",
-     "M"
-    ],
-    [
-     "241325",
-     "George Hirst",
-     "F"
-    ],
-    [
-     "305628",
-     "Million Manhoef",
-     "F"
-    ],
-    [
-     "291468",
-     "Justin Devenny",
-     "F"
-    ]
-   ],
-   "Queens Park Rangers": [
-    [
-     "352759",
-     "Pierce Charles",
-     "G"
-    ],
-    [
-     "276039",
-     "Tariq Lamptey",
-     "D"
-    ],
-    [
-     "301487",
-     "Dennis Cirkin",
-     "D"
-    ],
-    [
-     "300966",
-     "Ronnie Edwards",
-     "D"
-    ],
-    [
-     "219781",
-     "Jake Clark-Salter",
-     "D"
-    ],
-    [
-     "261089",
-     "Ilias Chair",
-     "M"
-    ],
-    [
-     "292221",
-     "Kwame Poku",
-     "M"
-    ],
-    [
-     "272629",
-     "Nicolas Madsen",
-     "M"
-    ],
-    [
-     "175064",
-     "Glen Kamara",
-     "M"
-    ],
-    [
-     "378784",
-     "Richard Kone",
-     "F"
-    ],
-    [
-     "281722",
-     "Rumarn Burrell",
-     "F"
-    ]
-   ]
-  }
- },
- {
-  "id": "401880113",
-  "utc": "2026-12-05T15:00Z",
-  "estadio": "Molineux Stadium",
-  "local_espn": "Wolverhampton Wanderers",
-  "visita_espn": "Southampton",
-  "estado": "STATUS_SCHEDULED",
-  "tipo": "regular-season",
-  "neutral": false,
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -135,
-    300,
-    340
-   ],
-   "ou_linea": 2.5,
-   "ou": [
-    -140,
-    110
-   ],
-   "spread": [
-    [
-     "-0.5",
-     -150
-    ],
-    [
-     "+0.5",
-     110
-    ]
-   ]
-  },
-  "alineaciones": {
-   "Wolverhampton Wanderers": [
-    [
-     "181278",
-     "José Sá",
-     "G"
-    ],
-    [
-     "151714",
-     "Ladislav Krejcí",
-     "CD-L"
-    ],
-    [
-     "301462",
-     "Yerson Mosquera",
-     "CD-R"
-    ],
-    [
-     "189777",
-     "Hugo Bueno",
-     "LB"
-    ],
-    [
-     "143637",
-     "Kieran Trippier",
-     "RB"
-    ],
-    [
-     "284641",
-     "Tommy Doyle",
-     "AM"
-    ],
-    [
-     "97867",
-     "Jordan James",
-     "LM"
-    ],
-    [
-     "304216",
-     "André",
-     "RM"
-    ],
-    [
-     "194116",
-     "Adam Armstrong",
-     "F"
-    ],
-    [
-     "305692",
-     "Rafiki Said",
-     "AM-L"
-    ],
-    [
-     "380196",
-     "Mateus Mané",
-     "AM-R"
-    ]
-   ],
-   "Southampton": [
-    [
-     "305926",
-     "Daniel Peretz",
-     "G"
-    ],
-    [
-     "274893",
-     "Keven Schlotterbeck",
-     "D"
-    ],
-    [
-     "204286",
-     "James Bree",
-     "D"
-    ],
-    [
-     "152475",
-     "Jack Stephens",
-     "D"
-    ],
-    [
-     "251399",
-     "Ryan Manning",
-     "D"
-    ],
-    [
-     "163111",
-     "James Ward-Prowse",
-     "M"
-    ],
-    [
-     "308560",
-     "Tom Fellows",
-     "M"
-    ],
-    [
-     "307119",
-     "Samuel Edozie",
-     "M"
-    ],
-    [
-     "251631",
-     "Finn Azaz",
-     "M"
-    ],
-    [
-     "328052",
-     "Cameron Bragg",
-     "M"
-    ],
-    [
-     "205024",
-     "Cyle Larin",
-     "F"
-    ]
-   ]
-  }
- },
- {
   "id": "401880122",
   "utc": "2026-12-06T12:00Z",
   "estadio": "Turf Moor",
@@ -905,9 +607,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -145,
+    -140,
     310,
-    360
+    350
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -917,11 +619,11 @@
    "spread": [
     [
      "-0.5",
-     -160
+     -150
     ],
     [
      "+0.5",
-     115
+     110
     ]
    ]
   }
