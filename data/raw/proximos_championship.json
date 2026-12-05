@@ -452,7 +452,7 @@
   "estadio": "Vicarage Road",
   "local_espn": "Watford",
   "visita_espn": "Millwall",
-  "estado": "STATUS_SECOND_HALF",
+  "estado": "STATUS_IN_PROGRESS",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
@@ -646,8 +646,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -115,
-    -110
+    -120,
+    -105
    ],
    "spread": [
     [
@@ -657,6 +657,122 @@
     [
      "-0.5",
      -110
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Charlton Athletic": [
+    [
+     "280554",
+     "Arthur Okonkwo",
+     "G"
+    ],
+    [
+     "289548",
+     "Ivan Mesik",
+     "D"
+    ],
+    [
+     "260748",
+     "Dan McNamara",
+     "D"
+    ],
+    [
+     "296469",
+     "Billy Koumetio",
+     "D"
+    ],
+    [
+     "367427",
+     "Tyler Bindon",
+     "D"
+    ],
+    [
+     "243713",
+     "Sonny Carey",
+     "M"
+    ],
+    [
+     "212520",
+     "Karlan Grant",
+     "M"
+    ],
+    [
+     "261448",
+     "Oliver Skipp",
+     "M"
+    ],
+    [
+     "243354",
+     "Joe Rankin-Costello",
+     "M"
+    ],
+    [
+     "336361",
+     "Tyreece Campbell",
+     "M"
+    ],
+    [
+     "237985",
+     "Matthew Godden",
+     "F"
+    ]
+   ],
+   "Birmingham City": [
+    [
+     "134929",
+     "Ryan Allsop",
+     "G"
+    ],
+    [
+     "238884",
+     "Phil Neumann",
+     "D"
+    ],
+    [
+     "251627",
+     "Alex Cochrane",
+     "D"
+    ],
+    [
+     "263133",
+     "Christoph Klarer",
+     "D"
+    ],
+    [
+     "291434",
+     "Ethan Laird",
+     "D"
+    ],
+    [
+     "271879",
+     "Liam Millar",
+     "M"
+    ],
+    [
+     "285048",
+     "Jhon Solis",
+     "M"
+    ],
+    [
+     "172019",
+     "Carlos Vicente",
+     "M"
+    ],
+    [
+     "301248",
+     "Jay Stansfield",
+     "M"
+    ],
+    [
+     "286056",
+     "Tomoki Iwata",
+     "M"
+    ],
+    [
+     "330460",
+     "August Priske",
+     "F"
     ]
    ]
   }
@@ -784,11 +900,11 @@
    "spread": [
     [
      "-0.5",
-     -145
+     -150
     ],
     [
      "+0.5",
-     105
+     110
     ]
    ]
   }

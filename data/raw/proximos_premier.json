@@ -5,7 +5,7 @@
   "estadio": "Stamford Bridge",
   "local_espn": "Chelsea",
   "visita_espn": "Liverpool",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -179,6 +179,122 @@
      -135
     ]
    ]
+  },
+  "alineaciones": {
+   "AFC Bournemouth": [
+    [
+     "289824",
+     "Djordje Petrovic",
+     "G"
+    ],
+    [
+     "305684",
+     "Adrien Truffert",
+     "D"
+    ],
+    [
+     "122268",
+     "Adam Smith",
+     "D"
+    ],
+    [
+     "279155",
+     "James Hill",
+     "D"
+    ],
+    [
+     "346588",
+     "António Silva",
+     "D"
+    ],
+    [
+     "357719",
+     "Rayan",
+     "M"
+    ],
+    [
+     "243364",
+     "Marcus Tavernier",
+     "M"
+    ],
+    [
+     "245916",
+     "Justin Kluivert",
+     "M"
+    ],
+    [
+     "314790",
+     "Alex Scott",
+     "M"
+    ],
+    [
+     "222776",
+     "Tyler Adams",
+     "M"
+    ],
+    [
+     "102368",
+     "Evanilson",
+     "F"
+    ]
+   ],
+   "Hull City": [
+    [
+     "284199",
+     "Konstantinos Tzolakis",
+     "G"
+    ],
+    [
+     "168424",
+     "John Egan",
+     "D"
+    ],
+    [
+     "311173",
+     "Brooke Norton-Cuffy",
+     "D"
+    ],
+    [
+     "243576",
+     "Ryan Giles",
+     "D"
+    ],
+    [
+     "178051",
+     "Semi Ajayi",
+     "D"
+    ],
+    [
+     "356212",
+     "Nobel Mendy",
+     "D"
+    ],
+    [
+     "250478",
+     "Sorba Thomas",
+     "M"
+    ],
+    [
+     "303338",
+     "Lucas Gourna-Douath",
+     "M"
+    ],
+    [
+     "249851",
+     "Regan Slater",
+     "M"
+    ],
+    [
+     "153613",
+     "Matt Crooks",
+     "M"
+    ],
+    [
+     "306557",
+     "Mohamed-Ali Cho",
+     "F"
+    ]
+   ]
   }
  },
  {
@@ -193,23 +309,139 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -160,
-    320,
-    425
+    -175,
+    330,
+    450
    ],
    "ou_linea": 3.5,
    "ou": [
     135,
-    -170
+    -165
    ],
    "spread": [
     [
-     "-0.5",
-     -175
+     "-1.5",
+     135
     ],
     [
-     "+0.5",
-     125
+     "+1.5",
+     -190
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Aston Villa": [
+    [
+     "265958",
+     "Zion Suzuki",
+     "G"
+    ],
+    [
+     "251100",
+     "Pau Torres",
+     "CD-L"
+    ],
+    [
+     "204679",
+     "Victor Lindelöf",
+     "CD-R"
+    ],
+    [
+     "281125",
+     "Ian Maatsen",
+     "LB"
+    ],
+    [
+     "234698",
+     "Matty Cash",
+     "RB"
+    ],
+    [
+     "214375",
+     "Emiliano Buendía",
+     "AM"
+    ],
+    [
+     "301524",
+     "João Gomes",
+     "LM"
+    ],
+    [
+     "281121",
+     "Taylor Harwood-Bellis",
+     "RM"
+    ],
+    [
+     "308524",
+     "Nicolas Jackson",
+     "F"
+    ],
+    [
+     "386992",
+     "Johan Manzambi",
+     "AM-L"
+    ],
+    [
+     "162843",
+     "John McGinn",
+     "AM-R"
+    ]
+   ],
+   "Crystal Palace": [
+    [
+     "234172",
+     "Dean Henderson",
+     "G"
+    ],
+    [
+     "231718",
+     "Axel Disasi",
+     "CD"
+    ],
+    [
+     "386252",
+     "Jaydee Canvot",
+     "CD-L"
+    ],
+    [
+     "272585",
+     "Chris Richards",
+     "CD-R"
+    ],
+    [
+     "219362",
+     "Daichi Kamada",
+     "CM-L"
+    ],
+    [
+     "333419",
+     "Adam Wharton",
+     "CM-R"
+    ],
+    [
+     "225426",
+     "Ben Chilwell",
+     "LM"
+    ],
+    [
+     "276546",
+     "Óscar Mingueza",
+     "RM"
+    ],
+    [
+     "241187",
+     "Jean-Philippe Mateta",
+     "F"
+    ],
+    [
+     "297370",
+     "Yéremy Pino",
+     "CF-L"
+    ],
+    [
+     "315668",
+     "Darío Osorio",
+     "CF-R"
     ]
    ]
   }
@@ -226,9 +458,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -225,
+    -230,
     360,
-    600
+    650
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -242,7 +474,123 @@
     ],
     [
      "+1.5",
-     -165
+     -160
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Leeds United": [
+    [
+     "307118",
+     "James Trafford",
+     "G"
+    ],
+    [
+     "231863",
+     "James Justin",
+     "D"
+    ],
+    [
+     "212237",
+     "Nico Elvedi",
+     "D"
+    ],
+    [
+     "318390",
+     "Tarik Muharemovic",
+     "D"
+    ],
+    [
+     "250166",
+     "Gabriel Gudmundsson",
+     "M"
+    ],
+    [
+     "241317",
+     "Ethan Ampadu",
+     "M"
+    ],
+    [
+     "270641",
+     "Noah Okafor",
+     "M"
+    ],
+    [
+     "251658",
+     "Sean Longstaff",
+     "M"
+    ],
+    [
+     "243408",
+     "Jayden Bogle",
+     "M"
+    ],
+    [
+     "253173",
+     "Ao Tanaka",
+     "M"
+    ],
+    [
+     "197717",
+     "Dominic Calvert-Lewin",
+     "F"
+    ]
+   ],
+   "Ipswich Town": [
+    [
+     "168746",
+     "Christian Walton",
+     "G"
+    ],
+    [
+     "243440",
+     "Dara O'Shea",
+     "D"
+    ],
+    [
+     "230963",
+     "Issa Diop",
+     "D"
+    ],
+    [
+     "291174",
+     "Jacob Greaves",
+     "D"
+    ],
+    [
+     "256607",
+     "Florentino",
+     "M"
+    ],
+    [
+     "318680",
+     "Fatawu Issahaku",
+     "M"
+    ],
+    [
+     "20975",
+     "Julio Enciso",
+     "M"
+    ],
+    [
+     "222300",
+     "Sasa Lukic",
+     "M"
+    ],
+    [
+     "283086",
+     "Leif Davis",
+     "M"
+    ],
+    [
+     "336794",
+     "Abdoul Ouattara",
+     "M"
+    ],
+    [
+     "322654",
+     "Emersonn",
+     "F"
     ]
    ]
   }
@@ -265,8 +613,8 @@
    ],
    "ou_linea": 3.5,
    "ou": [
-    125,
-    -155
+    130,
+    -160
    ],
    "spread": [
     [
@@ -276,6 +624,122 @@
     [
      "+0.5",
      130
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Manchester United": [
+    [
+     "301425",
+     "Senne Lammens",
+     "G"
+    ],
+    [
+     "167127",
+     "Luke Shaw",
+     "D"
+    ],
+    [
+     "157073",
+     "Harry Maguire",
+     "D"
+    ],
+    [
+     "238902",
+     "Diogo Dalot",
+     "D"
+    ],
+    [
+     "340206",
+     "Leny Yoro",
+     "D"
+    ],
+    [
+     "314858",
+     "Andrey Santos",
+     "M"
+    ],
+    [
+     "124091",
+     "Bruno Fernandes",
+     "M"
+    ],
+    [
+     "271170",
+     "Bryan Mbeumo",
+     "M"
+    ],
+    [
+     "231167",
+     "Mason Mount",
+     "M"
+    ],
+    [
+     "193297",
+     "Youri Tielemans",
+     "M"
+    ],
+    [
+     "259902",
+     "Matheus Cunha",
+     "F"
+    ]
+   ],
+   "Coventry City": [
+    [
+     "307069",
+     "Carl Rushworth",
+     "G"
+    ],
+    [
+     "303931",
+     "Bobby Thomas",
+     "D"
+    ],
+    [
+     "241093",
+     "Ethan Pinnock",
+     "D"
+    ],
+    [
+     "374220",
+     "Stephen Mfuni",
+     "D"
+    ],
+    [
+     "281139",
+     "Milan van Ewijk",
+     "D"
+    ],
+    [
+     "302002",
+     "Tatsuhiro Sakamoto",
+     "M"
+    ],
+    [
+     "191337",
+     "Matt Grimes",
+     "M"
+    ],
+    [
+     "286967",
+     "Jack Rudoni",
+     "M"
+    ],
+    [
+     "256015",
+     "Victor Torp",
+     "M"
+    ],
+    [
+     "277383",
+     "Yann Gboho",
+     "M"
+    ],
+    [
+     "240495",
+     "Brandon Thomas-Asante",
+     "F"
     ]
    ]
   }
@@ -590,22 +1054,22 @@
    "casa": "DraftKings",
    "ml": [
     -175,
-    310,
-    425
+    320,
+    450
    ],
    "ou_linea": 2.5,
    "ou": [
-    -140,
+    -135,
     105
    ],
    "spread": [
     [
      "-0.5",
-     -195
+     -190
     ],
     [
      "+0.5",
-     125
+     130
     ]
    ]
   }
@@ -623,22 +1087,22 @@
    "casa": "DraftKings",
    "ml": [
     -160,
-    300,
-    390
+    310,
+    400
    ],
    "ou_linea": 2.5,
    "ou": [
-    -150,
+    -145,
     110
    ],
    "spread": [
     [
      "-0.5",
-     -180
+     -175
     ],
     [
      "+0.5",
-     115
+     120
     ]
    ]
   }
@@ -655,23 +1119,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    205,
-    220,
+    210,
+    225,
     135
    ],
    "ou_linea": 2.5,
    "ou": [
-    105,
-    -145
+    110,
+    -140
    ],
    "spread": [
     [
      "+0.5",
-     -185
+     -180
     ],
     [
      "-0.5",
-     120
+     125
     ]
    ]
   }
