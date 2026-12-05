@@ -1,6 +1,41 @@
 {
  "Arizona Cardinals": [
   {
+   "nombre": "Zaven Collins",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Hip"
+  },
+  {
+   "nombre": "Jeremiyah Love",
+   "pos": "RB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-05",
+   "tipo": "Ankle"
+  },
+  {
+   "nombre": "Evan Hull",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Harrison Wallace III",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Tyler Allgeier",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
    "nombre": "Bam Knight",
    "pos": "RB",
    "estado": "Out",
@@ -22,32 +57,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Harrison Wallace III",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Quadriceps"
-  },
-  {
-   "nombre": "Jeremiyah Love",
-   "pos": "RB",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-03",
-   "tipo": "Ankle"
-  },
-  {
    "nombre": "Max Melton",
    "pos": "CB",
    "estado": "Questionable",
    "fecha": "2026-12-03",
    "tipo": "Foot"
-  },
-  {
-   "nombre": "Zaven Collins",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Groin"
   },
   {
    "nombre": "Josh Johnson",
@@ -155,32 +169,60 @@
    "tipo": ""
   },
   {
-   "nombre": "Tyler Allgeier",
-   "pos": "RB",
-   "estado": "Active",
-   "fecha": "2026-11-30",
-   "tipo": ""
-  },
-  {
    "nombre": "Trey McBride",
    "pos": "TE",
    "estado": "Active",
    "fecha": "2026-11-30",
    "tipo": ""
-  },
-  {
-   "nombre": "Joey Aguilar",
-   "pos": "QB",
-   "estado": "Active",
-   "fecha": "2026-11-29",
-   "tipo": ""
   }
  ],
  "Atlanta Falcons": [
   {
+   "nombre": "Matthew Bergeron",
+   "pos": "G",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Back"
+  },
+  {
+   "nombre": "DeMarcco Hellams",
+   "pos": "S",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Foot"
+  },
+  {
+   "nombre": "Billy Bowman Jr.",
+   "pos": "CB",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Hamstring"
+  },
+  {
    "nombre": "Divine Deablo",
    "pos": "LB",
    "estado": "Doubtful",
+   "fecha": "2026-12-04",
+   "tipo": "Hamstring"
+  },
+  {
+   "nombre": "Jack Strand",
+   "pos": "QB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Zachariah Branch",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Hamstring"
+  },
+  {
+   "nombre": "Jahan Dotson",
+   "pos": "WR",
+   "estado": "Out",
    "fecha": "2026-12-04",
    "tipo": "Hamstring"
   },
@@ -199,13 +241,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Billy Bowman Jr.",
-   "pos": "CB",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Hamstring"
-  },
-  {
    "nombre": "Andy Dalton",
    "pos": "QB",
    "estado": "Active",
@@ -218,20 +253,6 @@
    "estado": "Questionable",
    "fecha": "2026-12-04",
    "tipo": "Back"
-  },
-  {
-   "nombre": "Zachariah Branch",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Jahan Dotson",
-   "pos": "WR",
-   "estado": "Out",
-   "fecha": "2026-12-03",
-   "tipo": "Hamstring"
   },
   {
    "nombre": "Cameron Thomas",
@@ -248,13 +269,6 @@
    "tipo": ""
   },
   {
-   "nombre": "DeMarcco Hellams",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Foot"
-  },
-  {
    "nombre": "Khalil Herbert",
    "pos": "RB",
    "estado": "Active",
@@ -267,13 +281,6 @@
    "estado": "Active",
    "fecha": "2026-12-01",
    "tipo": ""
-  },
-  {
-   "nombre": "Matthew Bergeron",
-   "pos": "G",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Back"
   },
   {
    "nombre": "Olamide Zaccheaus",
@@ -308,13 +315,6 @@
    "pos": "RB",
    "estado": "Active",
    "fecha": "2026-12-01",
-   "tipo": ""
-  },
-  {
-   "nombre": "Jack Strand",
-   "pos": "QB",
-   "estado": "Active",
-   "fecha": "2026-11-30",
    "tipo": ""
   },
   {
@@ -532,25 +532,25 @@
  ],
  "Buffalo Bills": [
   {
-   "nombre": "James Cook III",
-   "pos": "RB",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Illness"
-  },
-  {
    "nombre": "T.J. Sanders",
    "pos": "DT",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "tipo": "Shoulder"
   },
   {
    "nombre": "Christian Benford",
    "pos": "CB",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "tipo": "Groin"
+  },
+  {
+   "nombre": "James Cook III",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
   },
   {
    "nombre": "Joshua Palmer",
@@ -709,6 +709,27 @@
  ],
  "Carolina Panthers": [
   {
+   "nombre": "Rasheed Walker",
+   "pos": "OT",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Groin"
+  },
+  {
+   "nombre": "Monroe Freeling",
+   "pos": "OT",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Bobby Okereke",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Foot"
+  },
+  {
    "nombre": "Feleipe Franks",
    "pos": "TE",
    "estado": "Questionable",
@@ -744,32 +765,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Rasheed Walker",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Groin"
-  },
-  {
-   "nombre": "Bobby Okereke",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Foot"
-  },
-  {
    "nombre": "Jonathon Brooks",
    "pos": "RB",
    "estado": "Active",
    "fecha": "2026-12-02",
    "tipo": ""
-  },
-  {
-   "nombre": "Monroe Freeling",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
   },
   {
    "nombre": "Xavier Legette",
@@ -886,25 +886,32 @@
  ],
  "Chicago Bears": [
   {
-   "nombre": "Kyler Gordon",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Shoulder"
-  },
-  {
    "nombre": "Darnell Wright",
    "pos": "OT",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-05",
    "tipo": "Calf"
   },
   {
    "nombre": "Elijah Hicks",
    "pos": "S",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Kyler Gordon",
+   "pos": "CB",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Concussion"
+   "fecha": "2026-12-05",
+   "tipo": "Shoulder"
+  },
+  {
+   "nombre": "Caleb Williams",
+   "pos": "QB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
   },
   {
    "nombre": "Salvon Ahmed",
@@ -926,13 +933,6 @@
    "estado": "Injured Reserve",
    "fecha": "2026-12-03",
    "tipo": "Abdomen"
-  },
-  {
-   "nombre": "Caleb Williams",
-   "pos": "QB",
-   "estado": "Active",
-   "fecha": "2026-12-02",
-   "tipo": ""
   },
   {
    "nombre": "Coby Bryant",
@@ -1063,6 +1063,13 @@
  ],
  "Cincinnati Bengals": [
   {
+   "nombre": "Demetrius Knight Jr.",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
    "nombre": "Tee Higgins",
    "pos": "WR",
    "estado": "Questionable",
@@ -1070,11 +1077,18 @@
    "tipo": "Hamstring"
   },
   {
-   "nombre": "Joe Burrow",
-   "pos": "QB",
+   "nombre": "B.J. Hill",
+   "pos": "DT",
    "estado": "Active",
    "fecha": "2026-12-04",
    "tipo": ""
+  },
+  {
+   "nombre": "Joe Burrow",
+   "pos": "QB",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Ankle"
   },
   {
    "nombre": "Jalen Davis",
@@ -1089,13 +1103,6 @@
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "B.J. Hill",
-   "pos": "DT",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Ankle"
   },
   {
    "nombre": "Boye Mafe",
@@ -1144,6 +1151,13 @@
    "pos": "PK",
    "estado": "Active",
    "fecha": "2026-12-01",
+   "tipo": ""
+  },
+  {
+   "nombre": "Myles Hinton",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-11-30",
    "tipo": ""
   },
   {
@@ -1222,23 +1236,58 @@
    "estado": "Active",
    "fecha": "2026-11-24",
    "tipo": ""
-  },
-  {
-   "nombre": "Dylan Fairchild",
-   "pos": "G",
-   "estado": "Active",
-   "fecha": "2026-11-23",
-   "tipo": ""
-  },
-  {
-   "nombre": "Oren Burks",
-   "pos": "LB",
-   "estado": "Injured Reserve",
-   "fecha": "2026-11-21",
-   "tipo": "Groin"
   }
  ],
  "Cleveland Browns": [
+  {
+   "nombre": "Mason Graham",
+   "pos": "DT",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Malachi Corley",
+   "pos": "WR",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Quadriceps"
+  },
+  {
+   "nombre": "Derek Barnett",
+   "pos": "DE",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Hamstring"
+  },
+  {
+   "nombre": "Elgton Jenkins",
+   "pos": "C",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Austin Barber",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jerry Jeudy",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "KC Concepcion",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
   {
    "nombre": "Harold Fannin Jr.",
    "pos": "TE",
@@ -1254,60 +1303,11 @@
    "tipo": "Quadriceps"
   },
   {
-   "nombre": "Malachi Corley",
-   "pos": "WR",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Quadriceps"
-  },
-  {
-   "nombre": "Derek Barnett",
-   "pos": "DE",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Jerry Jeudy",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Hip"
-  },
-  {
-   "nombre": "Mason Graham",
-   "pos": "DT",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Shoulder"
-  },
-  {
-   "nombre": "KC Concepcion",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Hamstring"
-  },
-  {
    "nombre": "Grant Delpit",
    "pos": "S",
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Elgton Jenkins",
-   "pos": "C",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
-  },
-  {
-   "nombre": "Austin Barber",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
   },
   {
    "nombre": "Deshaun Watson",
@@ -1417,11 +1417,32 @@
  ],
  "Dallas Cowboys": [
   {
+   "nombre": "Malik Davis",
+   "pos": "RB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-05",
+   "tipo": "Hip"
+  },
+  {
    "nombre": "KaVontae Turpin",
    "pos": "WR",
    "estado": "Out",
    "fecha": "2026-12-04",
    "tipo": "Toe"
+  },
+  {
+   "nombre": "Camden Brown",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Illness"
+  },
+  {
+   "nombre": "Jake Ferguson",
+   "pos": "TE",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Knee"
   },
   {
    "nombre": "Tyler Booker",
@@ -1442,7 +1463,7 @@
    "pos": "DT",
    "estado": "Questionable",
    "fecha": "2026-12-04",
-   "tipo": "Oblique"
+   "tipo": "Ribs"
   },
   {
    "nombre": "Jonathan Mingo",
@@ -1457,13 +1478,6 @@
    "estado": "Injured Reserve",
    "fecha": "2026-12-04",
    "tipo": "Ankle"
-  },
-  {
-   "nombre": "Jake Ferguson",
-   "pos": "TE",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Knee"
   },
   {
    "nombre": "LT Overton",
@@ -1529,13 +1543,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Camden Brown",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-28",
-   "tipo": ""
-  },
-  {
    "nombre": "Ryan Flournoy",
    "pos": "WR",
    "estado": "Active",
@@ -1583,16 +1590,23 @@
    "estado": "Active",
    "fecha": "2026-11-27",
    "tipo": ""
-  },
-  {
-   "nombre": "Dak Prescott",
-   "pos": "QB",
-   "estado": "Active",
-   "fecha": "2026-11-27",
-   "tipo": ""
   }
  ],
  "Denver Broncos": [
+  {
+   "nombre": "Caleb Lohner",
+   "pos": "TE",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-05",
+   "tipo": "Foot"
+  },
+  {
+   "nombre": "RJ Harvey",
+   "pos": "RB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Knee"
+  },
   {
    "nombre": "Ja'Quan McMillian",
    "pos": "CB",
@@ -1606,13 +1620,6 @@
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "RJ Harvey",
-   "pos": "RB",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
   },
   {
    "nombre": "Adam Prentice",
@@ -1760,22 +1767,57 @@
    "estado": "Injured Reserve",
    "fecha": "2026-11-27",
    "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Caleb Lohner",
-   "pos": "TE",
-   "estado": "Injured Reserve",
-   "fecha": "2026-11-26",
-   "tipo": "Foot"
   }
  ],
  "Detroit Lions": [
   {
+   "nombre": "Tate Ratledge",
+   "pos": "G",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Ennis Rakestraw Jr.",
+   "pos": "CB",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Shoulder"
+  },
+  {
    "nombre": "Derrick Moore",
    "pos": "DE",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-05",
    "tipo": "Ankle"
+  },
+  {
+   "nombre": "DJ Wonnum",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Back"
+  },
+  {
+   "nombre": "Malcolm Rodriguez",
+   "pos": "LB",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Ankle"
+  },
+  {
+   "nombre": "Brian Branch",
+   "pos": "S",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Shoulder"
+  },
+  {
+   "nombre": "Isiah Pacheco",
+   "pos": "RB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Back"
   },
   {
    "nombre": "Devin White",
@@ -1790,48 +1832,6 @@
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Malcolm Rodriguez",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Ankle"
-  },
-  {
-   "nombre": "Isiah Pacheco",
-   "pos": "RB",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-02",
-   "tipo": "Back"
-  },
-  {
-   "nombre": "Brian Branch",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Shoulder"
-  },
-  {
-   "nombre": "Tate Ratledge",
-   "pos": "G",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
-  },
-  {
-   "nombre": "DJ Wonnum",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Back"
-  },
-  {
-   "nombre": "Ennis Rakestraw Jr.",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Shoulder"
   },
   {
    "nombre": "Jack Campbell",
@@ -1948,46 +1948,81 @@
  ],
  "Green Bay Packers": [
   {
-   "nombre": "Christian Watson",
-   "pos": "WR",
+   "nombre": "Kevin Zeitler",
+   "pos": "G",
    "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Concussion"
+   "fecha": "2026-12-05",
+   "tipo": "Back"
   },
   {
-   "nombre": "Jonnu Smith",
-   "pos": "TE",
+   "nombre": "Lukas Van Ness",
+   "pos": "DE",
    "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": ""
-  },
-  {
-   "nombre": "Josh Jacobs",
-   "pos": "RB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Finger"
+   "fecha": "2026-12-05",
+   "tipo": "Toe"
   },
   {
    "nombre": "Keisean Nixon",
    "pos": "CB",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-05",
    "tipo": "Foot"
   },
   {
    "nombre": "Javon Bullard",
    "pos": "S",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-05",
    "tipo": "Neck"
+  },
+  {
+   "nombre": "Zaire Franklin",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Shin"
+  },
+  {
+   "nombre": "Micah Parsons",
+   "pos": "DE",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jonnu Smith",
+   "pos": "TE",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Hip"
+  },
+  {
+   "nombre": "Chris McClellan",
+   "pos": "DT",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
   },
   {
    "nombre": "Matthew Golden",
    "pos": "WR",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "tipo": "Ankle"
+  },
+  {
+   "nombre": "Josh Jacobs",
+   "pos": "RB",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Finger"
+  },
+  {
+   "nombre": "Christian Watson",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Concussion"
   },
   {
    "nombre": "Barryn Sorrell",
@@ -2002,41 +2037,6 @@
    "estado": "Injured Reserve",
    "fecha": "2026-12-03",
    "tipo": "Calf"
-  },
-  {
-   "nombre": "Micah Parsons",
-   "pos": "DE",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
-  },
-  {
-   "nombre": "Chris McClellan",
-   "pos": "DT",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Ankle"
-  },
-  {
-   "nombre": "Kevin Zeitler",
-   "pos": "G",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Back"
-  },
-  {
-   "nombre": "Lukas Van Ness",
-   "pos": "DE",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Toe"
-  },
-  {
-   "nombre": "Zaire Franklin",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Shin"
   },
   {
    "nombre": "Donovan Jennings",
@@ -2125,6 +2125,76 @@
  ],
  "Houston Texans": [
   {
+   "nombre": "Wade Woodaz",
+   "pos": "LB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Will Anderson Jr.",
+   "pos": "DE",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Nikko Remigio",
+   "pos": "WR",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Concussion"
+  },
+  {
+   "nombre": "Danielle Hunter",
+   "pos": "DE",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Hamstring"
+  },
+  {
+   "nombre": "Brevin Jordan",
+   "pos": "TE",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Tank Dell",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Shoulder"
+  },
+  {
+   "nombre": "Kayshon Boutte",
+   "pos": "WR",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Hip"
+  },
+  {
+   "nombre": "David Montgomery",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jake Hummel",
+   "pos": "LB",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Abdomen"
+  },
+  {
+   "nombre": "Jake Hansen",
+   "pos": "LB",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Back"
+  },
+  {
    "nombre": "Marvin Harrison Jr.",
    "pos": "WR",
    "estado": "Questionable",
@@ -2146,60 +2216,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Kayshon Boutte",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Hip"
-  },
-  {
-   "nombre": "Will Anderson Jr.",
-   "pos": "DE",
-   "estado": "Active",
-   "fecha": "2026-12-03",
-   "tipo": ""
-  },
-  {
-   "nombre": "David Montgomery",
-   "pos": "RB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Foot"
-  },
-  {
    "nombre": "Kenneth Murray Jr.",
    "pos": "LB",
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Nikko Remigio",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Concussion"
-  },
-  {
-   "nombre": "Brevin Jordan",
-   "pos": "TE",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Finger"
-  },
-  {
-   "nombre": "Jake Hummel",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Abdomen"
-  },
-  {
-   "nombre": "Danielle Hunter",
-   "pos": "DE",
-   "estado": "Doubtful",
-   "fecha": "2026-12-02",
-   "tipo": "Hamstring"
   },
   {
    "nombre": "Reed Blankenship",
@@ -2265,13 +2286,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Tank Dell",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-30",
-   "tipo": ""
-  },
-  {
    "nombre": "Woody Marks",
    "pos": "RB",
    "estado": "Active",
@@ -2284,20 +2298,6 @@
    "estado": "Active",
    "fecha": "2026-11-30",
    "tipo": ""
-  },
-  {
-   "nombre": "C.J. Stroud",
-   "pos": "QB",
-   "estado": "Active",
-   "fecha": "2026-11-30",
-   "tipo": ""
-  },
-  {
-   "nombre": "Jake Hansen",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-11-29",
-   "tipo": "Back"
   }
  ],
  "Indianapolis Colts": [
@@ -2479,25 +2479,102 @@
  ],
  "Jacksonville Jaguars": [
   {
+   "nombre": "Wyatt Milum",
+   "pos": "G",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Concussion"
+  },
+  {
+   "nombre": "Kaevon Merriweather",
+   "pos": "S",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Foot"
+  },
+  {
+   "nombre": "Caleb Ransaw",
+   "pos": "S",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Patrick Mekari",
+   "pos": "G",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Back"
+  },
+  {
+   "nombre": "Quintin Morris",
+   "pos": "TE",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Ameer Abdullah",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Josh Cameron",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Walker Little",
+   "pos": "OT",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Jarrian Jones",
+   "pos": "CB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Knee - ACL"
+  },
+  {
+   "nombre": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jakobi Meyers",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Brenton Strange",
+   "pos": "TE",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Concussion"
+  },
+  {
    "nombre": "Bhayshul Tuten",
    "pos": "RB",
-   "estado": "Questionable",
+   "estado": "Out",
    "fecha": "2026-12-04",
    "tipo": "Ankle"
   },
   {
    "nombre": "Parker Washington",
    "pos": "WR",
-   "estado": "Questionable",
+   "estado": "Out",
    "fecha": "2026-12-04",
    "tipo": "Shoulder"
-  },
-  {
-   "nombre": "Jakobi Meyers",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Ankle"
   },
   {
    "nombre": "Dennis Gardeck",
@@ -2507,53 +2584,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Brenton Strange",
-   "pos": "TE",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Concussion"
-  },
-  {
-   "nombre": "Kaevon Merriweather",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Foot"
-  },
-  {
-   "nombre": "Wyatt Milum",
-   "pos": "G",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Concussion"
-  },
-  {
    "nombre": "B.J. Green II",
    "pos": "DE",
    "estado": "Injured Reserve",
    "fecha": "2026-12-03",
    "tipo": "Forearm"
-  },
-  {
-   "nombre": "Quintin Morris",
-   "pos": "TE",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Ankle"
-  },
-  {
-   "nombre": "Jarrian Jones",
-   "pos": "CB",
-   "estado": "Out",
-   "fecha": "2026-12-03",
-   "tipo": "Knee - ACL"
-  },
-  {
-   "nombre": "Caleb Ransaw",
-   "pos": "S",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
   },
   {
    "nombre": "LeQuint Allen Jr.",
@@ -2572,13 +2607,6 @@
   {
    "nombre": "Nate Boerkircher",
    "pos": "TE",
-   "estado": "Active",
-   "fecha": "2026-12-01",
-   "tipo": ""
-  },
-  {
-   "nombre": "Ameer Abdullah",
-   "pos": "RB",
    "estado": "Active",
    "fecha": "2026-12-01",
    "tipo": ""
@@ -2619,42 +2647,49 @@
    "tipo": ""
   },
   {
-   "nombre": "Walker Little",
-   "pos": "OT",
-   "estado": "Out",
-   "fecha": "2026-11-30",
-   "tipo": "Knee"
-  },
-  {
    "nombre": "Travis Hunter",
    "pos": "WR",
    "estado": "Active",
    "fecha": "2026-11-30",
    "tipo": ""
-  },
-  {
-   "nombre": "Josh Cameron",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-29",
-   "tipo": ""
-  },
-  {
-   "nombre": "Brian Thomas Jr.",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-29",
-   "tipo": ""
-  },
-  {
-   "nombre": "Chris Rodriguez Jr.",
-   "pos": "RB",
-   "estado": "Active",
-   "fecha": "2026-11-29",
-   "tipo": ""
   }
  ],
  "Kansas City Chiefs": [
+  {
+   "nombre": "Jaydn Ott",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Cyrus Allen",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Noah Gray",
+   "pos": "TE",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Justin Tucker",
+   "pos": "PK",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Xavier Worthy",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
   {
    "nombre": "Emmett Johnson",
    "pos": "RB",
@@ -2733,13 +2768,6 @@
    "tipo": "Coach's Decision"
   },
   {
-   "nombre": "Justin Tucker",
-   "pos": "PK",
-   "estado": "Active",
-   "fecha": "2026-12-03",
-   "tipo": ""
-  },
-  {
    "nombre": "Jaylon Moore",
    "pos": "OT",
    "estado": "Out",
@@ -2800,34 +2828,6 @@
    "pos": "LB",
    "estado": "Active",
    "fecha": "2026-11-29",
-   "tipo": ""
-  },
-  {
-   "nombre": "Alohi Gilman",
-   "pos": "S",
-   "estado": "Active",
-   "fecha": "2026-11-29",
-   "tipo": ""
-  },
-  {
-   "nombre": "Nick Bolton",
-   "pos": "LB",
-   "estado": "Active",
-   "fecha": "2026-11-29",
-   "tipo": ""
-  },
-  {
-   "nombre": "Noah Gray",
-   "pos": "TE",
-   "estado": "Active",
-   "fecha": "2026-11-27",
-   "tipo": ""
-  },
-  {
-   "nombre": "Cyrus Allen",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-27",
    "tipo": ""
   }
  ],
@@ -3010,6 +3010,76 @@
  ],
  "Los Angeles Chargers": [
   {
+   "nombre": "Logan Taylor",
+   "pos": "G",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Concussion"
+  },
+  {
+   "nombre": "Brenen Thompson",
+   "pos": "WR",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Hamstring"
+  },
+  {
+   "nombre": "Daiyan Henley",
+   "pos": "LB",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Derius Davis",
+   "pos": "WR",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Concussion"
+  },
+  {
+   "nombre": "Tarheeb Still",
+   "pos": "CB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Ankle"
+  },
+  {
+   "nombre": "Akheem Mesidor",
+   "pos": "LB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "David Njoku",
+   "pos": "TE",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Shoulder"
+  },
+  {
+   "nombre": "Tre' Harris",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Back"
+  },
+  {
+   "nombre": "Kimani Vidal",
+   "pos": "RB",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Knee - MCL"
+  },
+  {
+   "nombre": "Keaton Mitchell",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
    "nombre": "Justin Herbert",
    "pos": "QB",
    "estado": "Questionable",
@@ -3024,81 +3094,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Logan Taylor",
-   "pos": "G",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Concussion"
-  },
-  {
-   "nombre": "Brenen Thompson",
-   "pos": "WR",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Kimani Vidal",
-   "pos": "RB",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Knee - MCL"
-  },
-  {
-   "nombre": "Derius Davis",
-   "pos": "WR",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Concussion"
-  },
-  {
-   "nombre": "Daiyan Henley",
-   "pos": "LB",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Knee"
-  },
-  {
-   "nombre": "Keaton Mitchell",
-   "pos": "RB",
-   "estado": "Active",
-   "fecha": "2026-12-04",
-   "tipo": ""
-  },
-  {
-   "nombre": "Akheem Mesidor",
-   "pos": "LB",
-   "estado": "Active",
-   "fecha": "2026-12-04",
-   "tipo": ""
-  },
-  {
-   "nombre": "Tarheeb Still",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Ankle"
-  },
-  {
    "nombre": "Tuli Tuipulotu",
    "pos": "LB",
    "estado": "Active",
    "fecha": "2026-12-04",
    "tipo": ""
-  },
-  {
-   "nombre": "David Njoku",
-   "pos": "TE",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Shoulder"
-  },
-  {
-   "nombre": "Tre' Harris",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Back"
   },
   {
    "nombre": "Travis Burke",
@@ -3187,11 +3187,67 @@
  ],
  "Los Angeles Rams": [
   {
-   "nombre": "Tyler Higbee",
+   "nombre": "Ethan Evans",
+   "pos": "P",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Max Klare",
    "pos": "TE",
    "estado": "Active",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "tipo": ""
+  },
+  {
+   "nombre": "CJ Daniels",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Xavier Smith",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Tutu Atwell",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Brandon McManus",
+   "pos": "PK",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Colby Parkinson",
+   "pos": "TE",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Konata Mumpfield",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Myles Garrett",
+   "pos": "DE",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Hamstring"
   },
   {
    "nombre": "Matthew Stafford",
@@ -3199,6 +3255,13 @@
    "estado": "Questionable",
    "fecha": "2026-12-04",
    "tipo": "Shoulder"
+  },
+  {
+   "nombre": "Tyler Higbee",
+   "pos": "TE",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
   },
   {
    "nombre": "Kyren Williams",
@@ -3213,20 +3276,6 @@
    "estado": "Active",
    "fecha": "2026-12-04",
    "tipo": ""
-  },
-  {
-   "nombre": "Myles Garrett",
-   "pos": "DE",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Ethan Evans",
-   "pos": "P",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Knee"
   },
   {
    "nombre": "Ty Simpson",
@@ -3311,64 +3360,64 @@
    "estado": "Injured Reserve",
    "fecha": "2026-11-28",
    "tipo": "Ankle"
-  },
-  {
-   "nombre": "Davante Adams",
-   "pos": "WR",
-   "estado": "Injured Reserve",
-   "fecha": "2026-11-28",
-   "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Max Klare",
-   "pos": "TE",
-   "estado": "Active",
-   "fecha": "2026-11-28",
-   "tipo": ""
-  },
-  {
-   "nombre": "Brandon McManus",
-   "pos": "PK",
-   "estado": "Active",
-   "fecha": "2026-11-26",
-   "tipo": ""
-  },
-  {
-   "nombre": "CJ Daniels",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-26",
-   "tipo": ""
-  },
-  {
-   "nombre": "Tutu Atwell",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-26",
-   "tipo": ""
-  },
-  {
-   "nombre": "Xavier Smith",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-26",
-   "tipo": ""
-  },
-  {
-   "nombre": "Ronnie Rivers",
-   "pos": "RB",
-   "estado": "Active",
-   "fecha": "2026-11-26",
-   "tipo": ""
   }
  ],
  "Miami Dolphins": [
   {
-   "nombre": "Malik Willis",
-   "pos": "QB",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-04",
-   "tipo": "Abdomen"
+   "nombre": "Bradley Pinion",
+   "pos": "P",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Groin"
+  },
+  {
+   "nombre": "Austin Jackson",
+   "pos": "OT",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Elbow"
+  },
+  {
+   "nombre": "Jacob Rodriguez",
+   "pos": "LB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jason Marshall Jr.",
+   "pos": "CB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Chris Johnson",
+   "pos": "CB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Willie Gay Jr.",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Neck"
+  },
+  {
+   "nombre": "JuJu Brents",
+   "pos": "CB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Neck"
+  },
+  {
+   "nombre": "Zayne Anderson",
+   "pos": "S",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Neck"
   },
   {
    "nombre": "Jared Wayne",
@@ -3378,25 +3427,32 @@
    "tipo": "Quadriceps"
   },
   {
-   "nombre": "Bradley Pinion",
-   "pos": "P",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Groin"
-  },
-  {
-   "nombre": "Austin Jackson",
-   "pos": "OT",
-   "estado": "Out",
-   "fecha": "2026-12-04",
-   "tipo": "Knee"
-  },
-  {
    "nombre": "Greg Dulcich",
    "pos": "TE",
-   "estado": "Questionable",
+   "estado": "Active",
    "fecha": "2026-12-04",
-   "tipo": "Knee"
+   "tipo": ""
+  },
+  {
+   "nombre": "Jaylin Simpson",
+   "pos": "S",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Dante Trader Jr.",
+   "pos": "S",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Malik Willis",
+   "pos": "QB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Abdomen"
   },
   {
    "nombre": "Ollie Gordon II",
@@ -3411,62 +3467,6 @@
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Jason Marshall Jr.",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Shoulder"
-  },
-  {
-   "nombre": "JuJu Brents",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Neck"
-  },
-  {
-   "nombre": "Chris Johnson",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Toe"
-  },
-  {
-   "nombre": "Willie Gay Jr.",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Neck"
-  },
-  {
-   "nombre": "Jacob Rodriguez",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Hand"
-  },
-  {
-   "nombre": "Jaylin Simpson",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
-  },
-  {
-   "nombre": "Dante Trader Jr.",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Groin"
-  },
-  {
-   "nombre": "Zayne Anderson",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Neck"
   },
   {
    "nombre": "Aaron Brewer",
@@ -3541,18 +3541,32 @@
  ],
  "Minnesota Vikings": [
   {
+   "nombre": "Christian Darrisaw",
+   "pos": "OT",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Shoulder"
+  },
+  {
    "nombre": "Isaiah Rodgers",
    "pos": "CB",
    "estado": "Out",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "tipo": "Thigh"
   },
   {
    "nombre": "Blake Cashman",
    "pos": "LB",
    "estado": "Out",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "tipo": "Back"
+  },
+  {
+   "nombre": "Myles Price",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Groin"
   },
   {
    "nombre": "Jordan Addison",
@@ -3560,13 +3574,6 @@
    "estado": "Questionable",
    "fecha": "2026-12-04",
    "tipo": "Thumb"
-  },
-  {
-   "nombre": "Myles Price",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Groin"
   },
   {
    "nombre": "Jalen Redmond",
@@ -3602,13 +3609,6 @@
    "estado": "Active",
    "fecha": "2026-12-01",
    "tipo": ""
-  },
-  {
-   "nombre": "Christian Darrisaw",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Shoulder"
   },
   {
    "nombre": "Gavin Bartholomew",
@@ -3718,13 +3718,6 @@
  ],
  "New England Patriots": [
   {
-   "nombre": "Romeo Doubs",
-   "pos": "WR",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-04",
-   "tipo": "Shoulder"
-  },
-  {
    "nombre": "Christian Barmore",
    "pos": "DT",
    "estado": "Out",
@@ -3739,8 +3732,43 @@
    "tipo": "Knee"
   },
   {
+   "nombre": "Christian Elliss",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Foot"
+  },
+  {
+   "nombre": "Romeo Doubs",
+   "pos": "WR",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Shoulder"
+  },
+  {
    "nombre": "Mack Hollins",
    "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Reggie Gilliam",
+   "pos": "FB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Morgan Moses",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Charles Woods",
+   "pos": "CB",
    "estado": "Questionable",
    "fecha": "2026-12-04",
    "tipo": "Ankle"
@@ -3767,32 +3795,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Christian Elliss",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Foot"
-  },
-  {
    "nombre": "Alijah Vera-Tucker",
    "pos": "G",
    "estado": "Questionable",
    "fecha": "2026-12-02",
    "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Morgan Moses",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Foot"
-  },
-  {
-   "nombre": "Reggie Gilliam",
-   "pos": "FB",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
   },
   {
    "nombre": "Will Campbell",
@@ -3884,16 +3891,58 @@
    "estado": "Active",
    "fecha": "2026-11-30",
    "tipo": ""
-  },
-  {
-   "nombre": "Eli Raridon",
-   "pos": "TE",
-   "estado": "Active",
-   "fecha": "2026-11-30",
-   "tipo": ""
   }
  ],
  "New Orleans Saints": [
+  {
+   "nombre": "Asim Richards",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Taliese Fuaga",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Quincy Riley",
+   "pos": "CB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Back"
+  },
+  {
+   "nombre": "Martin Emerson Jr.",
+   "pos": "CB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Shin"
+  },
+  {
+   "nombre": "Noah Fant",
+   "pos": "TE",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Juwan Johnson",
+   "pos": "TE",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "David Edwards",
+   "pos": "G",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
   {
    "nombre": "Travis Etienne Jr.",
    "pos": "RB",
@@ -3902,39 +3951,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Noah Fant",
-   "pos": "TE",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Calf"
-  },
-  {
-   "nombre": "Juwan Johnson",
-   "pos": "TE",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Martin Emerson Jr.",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Shin"
-  },
-  {
    "nombre": "Spencer Rattler",
    "pos": "QB",
    "estado": "Active",
    "fecha": "2026-12-02",
    "tipo": ""
-  },
-  {
-   "nombre": "David Edwards",
-   "pos": "G",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Hamstring"
   },
   {
    "nombre": "Tyler Shough",
@@ -3949,20 +3970,6 @@
    "estado": "Active",
    "fecha": "2026-12-02",
    "tipo": ""
-  },
-  {
-   "nombre": "Asim Richards",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Knee"
-  },
-  {
-   "nombre": "Taliese Fuaga",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Knee"
   },
   {
    "nombre": "Charlie Smyth",
@@ -4012,13 +4019,6 @@
    "estado": "Active",
    "fecha": "2026-11-29",
    "tipo": ""
-  },
-  {
-   "nombre": "Quincy Riley",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-11-29",
-   "tipo": "Back"
   },
   {
    "nombre": "CJ Donaldson",
@@ -4072,6 +4072,69 @@
  ],
  "New York Giants": [
   {
+   "nombre": "Francis Mauigoa",
+   "pos": "OT",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Neck"
+  },
+  {
+   "nombre": "Tavierre Thomas",
+   "pos": "S",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Hamstring"
+  },
+  {
+   "nombre": "Elijah Campbell",
+   "pos": "S",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Deonte Banks",
+   "pos": "CB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Hamstring"
+  },
+  {
+   "nombre": "Abdul Carter",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Neck"
+  },
+  {
+   "nombre": "Jaxson Dart",
+   "pos": "QB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-05",
+   "tipo": "Knee - Meniscus"
+  },
+  {
+   "nombre": "Devin Singletary",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jordan Stout",
+   "pos": "P",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jameis Winston",
+   "pos": "QB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
    "nombre": "Tyrone Tracy Jr.",
    "pos": "RB",
    "estado": "Injured Reserve",
@@ -4088,16 +4151,9 @@
   {
    "nombre": "Cam Skattebo",
    "pos": "RB",
-   "estado": "Questionable",
+   "estado": "Out",
    "fecha": "2026-12-04",
    "tipo": "Calf"
-  },
-  {
-   "nombre": "Francis Mauigoa",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Neck"
   },
   {
    "nombre": "Korie Black",
@@ -4114,13 +4170,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Jameis Winston",
-   "pos": "QB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Hamstring"
-  },
-  {
    "nombre": "Jevon Holland",
    "pos": "S",
    "estado": "Active",
@@ -4133,13 +4182,6 @@
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Jordan Stout",
-   "pos": "P",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Groin"
   },
   {
    "nombre": "Tyler Nubin",
@@ -4156,13 +4198,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Tavierre Thomas",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Hamstring"
-  },
-  {
    "nombre": "Shelby Harris",
    "pos": "DT",
    "estado": "Active",
@@ -4177,20 +4212,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Abdul Carter",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Neck"
-  },
-  {
-   "nombre": "Deonte Banks",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Hamstring"
-  },
-  {
    "nombre": "Micah McFadden",
    "pos": "LB",
    "estado": "Active",
@@ -4203,13 +4224,6 @@
    "estado": "Active",
    "fecha": "2026-12-01",
    "tipo": ""
-  },
-  {
-   "nombre": "Elijah Campbell",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Hamstring"
   },
   {
    "nombre": "Thomas Fidone II",
@@ -4230,20 +4244,6 @@
    "pos": "PK",
    "estado": "Active",
    "fecha": "2026-12-01",
-   "tipo": ""
-  },
-  {
-   "nombre": "Josh Sills",
-   "pos": "G",
-   "estado": "Active",
-   "fecha": "2026-11-30",
-   "tipo": ""
-  },
-  {
-   "nombre": "J.C. Davis",
-   "pos": "OT",
-   "estado": "Active",
-   "fecha": "2026-11-30",
    "tipo": ""
   }
  ],
@@ -4426,11 +4426,81 @@
  ],
  "Philadelphia Eagles": [
   {
-   "nombre": "Saquon Barkley",
+   "nombre": "Arnold Ebiketie",
+   "pos": "LB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jonathan Jones",
+   "pos": "CB",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Ankle"
+  },
+  {
+   "nombre": "Cooper DeJean",
+   "pos": "CB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Marcus Epps",
+   "pos": "S",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Foot"
+  },
+  {
+   "nombre": "Jalen Hurts",
+   "pos": "QB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-05",
+   "tipo": "Calf"
+  },
+  {
+   "nombre": "Tank Bigsby",
    "pos": "RB",
-   "estado": "Questionable",
+   "estado": "Injured Reserve",
    "fecha": "2026-12-04",
-   "tipo": "Neck"
+   "tipo": "Abdomen"
+  },
+  {
+   "nombre": "Will Shipley",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Smael Mondon Jr.",
+   "pos": "LB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Drew Kendall",
+   "pos": "C",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Markel Bell",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Dallas Goedert",
+   "pos": "TE",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Shoulder"
   },
   {
    "nombre": "DeVonta Smith",
@@ -4440,18 +4510,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Tank Bigsby",
+   "nombre": "Saquon Barkley",
    "pos": "RB",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-03",
-   "tipo": "Abdomen"
-  },
-  {
-   "nombre": "Will Shipley",
-   "pos": "RB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Foot"
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
   },
   {
    "nombre": "Michael Carter II",
@@ -4461,67 +4524,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Dallas Goedert",
-   "pos": "TE",
-   "estado": "Doubtful",
-   "fecha": "2026-12-03",
-   "tipo": "Shoulder"
-  },
-  {
    "nombre": "Gabe Hall",
    "pos": "DT",
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Jonathan Jones",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Ankle"
-  },
-  {
-   "nombre": "Cooper DeJean",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Concussion"
-  },
-  {
-   "nombre": "Marcus Epps",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Foot"
-  },
-  {
-   "nombre": "Drew Kendall",
-   "pos": "C",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Heel"
-  },
-  {
-   "nombre": "Smael Mondon Jr.",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Ankle"
-  },
-  {
-   "nombre": "Markel Bell",
-   "pos": "OT",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Illness"
-  },
-  {
-   "nombre": "Arnold Ebiketie",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Oblique"
   },
   {
    "nombre": "A.J. Epenesa",
@@ -4592,16 +4599,23 @@
    "estado": "Active",
    "fecha": "2026-11-27",
    "tipo": ""
-  },
-  {
-   "nombre": "Darius Cooper",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-11-27",
-   "tipo": ""
   }
  ],
  "Pittsburgh Steelers": [
+  {
+   "nombre": "Jack Sawyer",
+   "pos": "LB",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Brandin Echols",
+   "pos": "CB",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Quadriceps"
+  },
   {
    "nombre": "Michael Pittman Jr.",
    "pos": "WR",
@@ -4610,25 +4624,25 @@
    "tipo": "Foot"
   },
   {
-   "nombre": "Jaylen Warren",
-   "pos": "RB",
+   "nombre": "Pat Freiermuth",
+   "pos": "TE",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Illness"
+  },
+  {
+   "nombre": "DK Metcalf",
+   "pos": "WR",
    "estado": "Active",
    "fecha": "2026-12-04",
    "tipo": ""
   },
   {
-   "nombre": "DK Metcalf",
-   "pos": "WR",
-   "estado": "Questionable",
+   "nombre": "Jaylen Warren",
+   "pos": "RB",
+   "estado": "Active",
    "fecha": "2026-12-04",
-   "tipo": "Groin"
-  },
-  {
-   "nombre": "Pat Freiermuth",
-   "pos": "TE",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Illness"
+   "tipo": ""
   },
   {
    "nombre": "DeShon Elliott",
@@ -4650,13 +4664,6 @@
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Brandin Echols",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Quadriceps"
   },
   {
    "nombre": "Esezi Otomewo",
@@ -4769,99 +4776,99 @@
    "estado": "Active",
    "fecha": "2026-11-28",
    "tipo": ""
-  },
-  {
-   "nombre": "Rico Dowdle",
-   "pos": "RB",
-   "estado": "Active",
-   "fecha": "2026-11-28",
-   "tipo": ""
   }
  ],
  "San Francisco 49ers": [
   {
-   "nombre": "Siran Neal",
-   "pos": "S",
+   "nombre": "Dominick Puni",
+   "pos": "G",
    "estado": "Questionable",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "tipo": "Knee"
-  },
-  {
-   "nombre": "Renardo Green",
-   "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Knee"
-  },
-  {
-   "nombre": "Jordan Watkins",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Groin"
   },
   {
    "nombre": "Mac Jones",
    "pos": "QB",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-05",
    "tipo": "Ankle"
   },
   {
-   "nombre": "Mike Evans",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Achilles"
-  },
-  {
-   "nombre": "Brock Purdy",
-   "pos": "QB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Ankle"
-  },
-  {
-   "nombre": "Ji'Ayir Brown",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Illness"
-  },
-  {
-   "nombre": "Dre Greenlaw",
-   "pos": "LB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Neck"
-  },
-  {
-   "nombre": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Shoulder"
+   "nombre": "Renardo Green",
+   "pos": "CB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
   },
   {
    "nombre": "DeForest Buckner",
    "pos": "DT",
    "estado": "Questionable",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-05",
    "tipo": "Neck"
+  },
+  {
+   "nombre": "Ji'Ayir Brown",
+   "pos": "S",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Dre Greenlaw",
+   "pos": "LB",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Brock Purdy",
+   "pos": "QB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Personal"
   },
   {
    "nombre": "C.J. West",
    "pos": "DT",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Knee"
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
   },
   {
    "nombre": "Upton Stout",
    "pos": "CB",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jordan Watkins",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "estado": "Out",
+   "fecha": "2026-12-04",
    "tipo": "Shoulder"
+  },
+  {
+   "nombre": "Mike Evans",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Achilles"
+  },
+  {
+   "nombre": "Siran Neal",
+   "pos": "S",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
   },
   {
    "nombre": "De'Zhaun Stribling",
@@ -4927,13 +4934,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Dominick Puni",
-   "pos": "G",
-   "estado": "Doubtful",
-   "fecha": "2026-12-01",
-   "tipo": "Knee"
-  },
-  {
    "nombre": "Enrique Cruz Jr.",
    "pos": "OT",
    "estado": "Active",
@@ -4956,6 +4956,41 @@
   }
  ],
  "Seattle Seahawks": [
+  {
+   "nombre": "Cooper Kupp",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Hip"
+  },
+  {
+   "nombre": "Rylie Mills",
+   "pos": "DT",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Quenton Nelson",
+   "pos": "G",
+   "estado": "Active",
+   "fecha": "2026-12-05",
+   "tipo": ""
+  },
+  {
+   "nombre": "Jadarian Price",
+   "pos": "RB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Drew Lock",
+   "pos": "QB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Elbow"
+  },
   {
    "nombre": "Uchenna Nwosu",
    "pos": "LB",
@@ -4985,20 +5020,6 @@
    "tipo": "Knee"
   },
   {
-   "nombre": "Cooper Kupp",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-04",
-   "tipo": "Hip"
-  },
-  {
-   "nombre": "Jadarian Price",
-   "pos": "RB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Knee"
-  },
-  {
    "nombre": "Leonard Williams",
    "pos": "DT",
    "estado": "Questionable",
@@ -5006,25 +5027,11 @@
    "tipo": "Upper Body"
   },
   {
-   "nombre": "Rylie Mills",
-   "pos": "DT",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Groin"
-  },
-  {
    "nombre": "Anthony Bradford",
    "pos": "G",
    "estado": "Questionable",
    "fecha": "2026-12-03",
    "tipo": "Knee"
-  },
-  {
-   "nombre": "Drew Lock",
-   "pos": "QB",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-03",
-   "tipo": "Elbow"
   },
   {
    "nombre": "Chris Stoll",
@@ -5090,13 +5097,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Quenton Nelson",
-   "pos": "G",
-   "estado": "Questionable",
-   "fecha": "2026-12-01",
-   "tipo": "Knee"
-  },
-  {
    "nombre": "Sam Darnold",
    "pos": "QB",
    "estado": "Active",
@@ -5134,6 +5134,27 @@
  ],
  "Tampa Bay Buccaneers": [
   {
+   "nombre": "Josh Hayes",
+   "pos": "CB",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-05",
+   "tipo": "Knee"
+  },
+  {
+   "nombre": "Antoine Winfield Jr.",
+   "pos": "S",
+   "estado": "Out",
+   "fecha": "2026-12-05",
+   "tipo": "Ankle"
+  },
+  {
+   "nombre": "Jalen McMillan",
+   "pos": "WR",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Knee - PCL"
+  },
+  {
    "nombre": "SirVocea Dennis",
    "pos": "LB",
    "estado": "Active",
@@ -5148,25 +5169,11 @@
    "tipo": ""
   },
   {
-   "nombre": "Antoine Winfield Jr.",
-   "pos": "S",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Ankle"
-  },
-  {
    "nombre": "Sean Tucker",
    "pos": "RB",
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Jalen McMillan",
-   "pos": "WR",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-02",
-   "tipo": "Knee - PCL"
   },
   {
    "nombre": "Kenny Gainwell",
@@ -5295,13 +5302,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Josh Hayes",
-   "pos": "CB",
-   "estado": "Injured Reserve",
-   "fecha": "2026-11-29",
-   "tipo": "Knee"
-  },
-  {
    "nombre": "Benjamin Morrison",
    "pos": "CB",
    "estado": "Injured Reserve",
@@ -5311,18 +5311,67 @@
  ],
  "Tennessee Titans": [
   {
+   "nombre": "Jackson Slater",
+   "pos": "G",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-05",
+   "tipo": "Foot"
+  },
+  {
    "nombre": "Dan Moore Jr.",
    "pos": "OT",
    "estado": "Out",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "tipo": "Biceps"
   },
   {
    "nombre": "Chandler Zavala",
    "pos": "G",
    "estado": "Out",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "tipo": "Hamstring"
+  },
+  {
+   "nombre": "Alontae Taylor",
+   "pos": "CB",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Neck"
+  },
+  {
+   "nombre": "John Franklin-Myers",
+   "pos": "DE",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Back"
+  },
+  {
+   "nombre": "Xavier Restrepo",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Carnell Tate",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-04",
+   "tipo": "Shoulder"
+  },
+  {
+   "nombre": "Calvin Ridley",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Elic Ayomanor",
+   "pos": "WR",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
   },
   {
    "nombre": "Chimere Dike",
@@ -5330,34 +5379,6 @@
    "estado": "Out",
    "fecha": "2026-12-04",
    "tipo": "Shoulder"
-  },
-  {
-   "nombre": "Alontae Taylor",
-   "pos": "CB",
-   "estado": "Active",
-   "fecha": "2026-12-03",
-   "tipo": ""
-  },
-  {
-   "nombre": "Carnell Tate",
-   "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Shoulder"
-  },
-  {
-   "nombre": "Jackson Slater",
-   "pos": "G",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-03",
-   "tipo": "Foot"
-  },
-  {
-   "nombre": "John Franklin-Myers",
-   "pos": "DE",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Back"
   },
   {
    "nombre": "Cor'Dale Flott",
@@ -5390,27 +5411,6 @@
   {
    "nombre": "Daniel Bellinger",
    "pos": "TE",
-   "estado": "Active",
-   "fecha": "2026-12-01",
-   "tipo": ""
-  },
-  {
-   "nombre": "Calvin Ridley",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-12-01",
-   "tipo": ""
-  },
-  {
-   "nombre": "Xavier Restrepo",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-12-01",
-   "tipo": ""
-  },
-  {
-   "nombre": "Elic Ayomanor",
-   "pos": "WR",
    "estado": "Active",
    "fecha": "2026-12-01",
    "tipo": ""
@@ -5488,39 +5488,53 @@
  ],
  "Washington Commanders": [
   {
+   "nombre": "Lucas Patrick",
+   "pos": "G",
+   "estado": "Questionable",
+   "fecha": "2026-12-05",
+   "tipo": "Back"
+  },
+  {
    "nombre": "Ale Kaho",
    "pos": "LB",
    "estado": "Out",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "tipo": "Hamstring"
-  },
-  {
-   "nombre": "Amik Robertson",
-   "pos": "CB",
-   "estado": "Out",
-   "fecha": "2026-12-03",
-   "tipo": "Ankle"
   },
   {
    "nombre": "Luke McCaffrey",
    "pos": "WR",
    "estado": "Out",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-05",
    "tipo": "Neck"
   },
   {
-   "nombre": "Austin Ekeler",
-   "pos": "RB",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Knee"
+   "nombre": "Amik Robertson",
+   "pos": "CB",
+   "estado": "Out",
+   "fecha": "2026-12-04",
+   "tipo": "Ankle"
+  },
+  {
+   "nombre": "Dyami Brown",
+   "pos": "WR",
+   "estado": "Injured Reserve",
+   "fecha": "2026-12-04",
+   "tipo": "Calf"
   },
   {
    "nombre": "Treylon Burks",
    "pos": "WR",
-   "estado": "Questionable",
-   "fecha": "2026-12-03",
-   "tipo": "Hip"
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
+  },
+  {
+   "nombre": "Austin Ekeler",
+   "pos": "RB",
+   "estado": "Active",
+   "fecha": "2026-12-04",
+   "tipo": ""
   },
   {
    "nombre": "Andrew Wylie",
@@ -5542,20 +5556,6 @@
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
-  },
-  {
-   "nombre": "Dyami Brown",
-   "pos": "WR",
-   "estado": "Injured Reserve",
-   "fecha": "2026-12-02",
-   "tipo": "Calf"
-  },
-  {
-   "nombre": "Lucas Patrick",
-   "pos": "G",
-   "estado": "Questionable",
-   "fecha": "2026-12-02",
-   "tipo": "Back"
   },
   {
    "nombre": "Antonio Williams",

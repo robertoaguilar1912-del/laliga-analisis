@@ -11,14 +11,14 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -190,
-    370,
+    -195,
+    380,
     425
    ],
    "ou_linea": 3.5,
    "ou": [
-    105,
-    -140
+    100,
+    -135
    ],
    "spread": [
     [
@@ -27,7 +27,7 @@
     ],
     [
      "+1.5",
-     -175
+     -170
     ]
    ]
   }
@@ -44,14 +44,14 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -125,
+    -120,
     300,
-    275
+    285
    ],
    "ou_linea": 3.5,
    "ou": [
-    125,
-    -175
+    130,
+    -170
    ],
    "spread": [
     [
@@ -159,6 +159,17 @@
   "estadio": "CommBank Stadium",
   "local_espn": "Western Sydney Wanderers FC",
   "visita_espn": "Wellington Phoenix",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401892157",
+  "utc": "2026-12-15T08:30Z",
+  "estadio": "Hindmarsh Stadium",
+  "local_espn": "Adelaide United FC",
+  "visita_espn": "Brisbane Roar FC",
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
