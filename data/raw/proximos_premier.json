@@ -5,7 +5,7 @@
   "estadio": "Vitality Stadium",
   "local_espn": "AFC Bournemouth",
   "visita_espn": "Hull City",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -18,12 +18,12 @@
    "ou_linea": 2.5,
    "ou": [
     -140,
-    115
+    110
    ],
    "spread": [
     [
      "-1.5",
-     100
+     -105
     ],
     [
      "+1.5",
@@ -154,7 +154,7 @@
   "estadio": "Villa Park",
   "local_espn": "Aston Villa",
   "visita_espn": "Crystal Palace",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -167,16 +167,16 @@
    "ou_linea": 3.5,
    "ou": [
     135,
-    -165
+    -170
    ],
    "spread": [
     [
-     "-1.5",
-     135
+     "-0.5",
+     -190
     ],
     [
-     "+1.5",
-     -185
+     "+0.5",
+     135
     ]
    ]
   },
@@ -303,7 +303,7 @@
   "estadio": "Elland Road",
   "local_espn": "Leeds United",
   "visita_espn": "Ipswich Town",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
@@ -321,11 +321,11 @@
    "spread": [
     [
      "-1.5",
-     110
+     115
     ],
     [
      "+1.5",
-     -155
+     -160
     ]
    ]
   },
@@ -452,29 +452,29 @@
   "estadio": "Old Trafford",
   "local_espn": "Manchester United",
   "visita_espn": "Coventry City",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_DELAYED",
   "tipo": "2026-27-english-premier-league",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -160,
-    320,
-    400
+    -150,
+    280,
+    425
    ],
    "ou_linea": 3.5,
    "ou": [
-    130,
-    -160
+    125,
+    -150
    ],
    "spread": [
     [
      "-0.5",
-     -180
+     -160
     ],
     [
      "+0.5",
-     130
+     115
     ]
    ]
   },
@@ -1036,9 +1036,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    220,
-    265,
-    105
+    200,
+    260,
+    120
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -1048,11 +1048,11 @@
    "spread": [
     [
      "+0.5",
-     -145
+     -160
     ],
     [
      "-0.5",
-     -105
+     105
     ]
    ]
   }

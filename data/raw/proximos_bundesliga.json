@@ -5,7 +5,7 @@
   "estadio": "Stadion An der Alten Försterei",
   "local_espn": "1. FC Union Berlin",
   "visita_espn": "Hamburg SV",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_HALFTIME",
   "tipo": "2026-27-german-bundesliga",
   "neutral": false,
   "momios": {
@@ -154,7 +154,7 @@
   "estadio": "BayArena",
   "local_espn": "Bayer Leverkusen",
   "visita_espn": "Borussia Mönchengladbach",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-27-german-bundesliga",
   "neutral": false,
   "momios": {
@@ -303,7 +303,7 @@
   "estadio": "WWK Arena",
   "local_espn": "FC Augsburg",
   "visita_espn": "FC Cologne",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-27-german-bundesliga",
   "neutral": false,
   "momios": {
@@ -452,7 +452,7 @@
   "estadio": "Red Bull Arena",
   "local_espn": "RB Leipzig",
   "visita_espn": "Mainz",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_HALFTIME",
   "tipo": "2026-27-german-bundesliga",
   "neutral": false,
   "momios": {
@@ -601,7 +601,7 @@
   "estadio": "Europa-Park Stadion",
   "local_espn": "SC Freiburg",
   "visita_espn": "TSG Hoffenheim",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_HALFTIME",
   "tipo": "2026-27-german-bundesliga",
   "neutral": false,
   "momios": {
@@ -763,7 +763,7 @@
    "ou_linea": 3.5,
    "ou": [
     110,
-    -135
+    -140
    ],
    "spread": [
     [
@@ -772,7 +772,7 @@
     ],
     [
      "+0.5",
-     -135
+     -140
     ]
    ]
   }
