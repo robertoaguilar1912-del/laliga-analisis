@@ -452,7 +452,7 @@
   "estadio": "Vicarage Road",
   "local_espn": "Watford",
   "visita_espn": "Millwall",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
@@ -614,7 +614,7 @@
    "ou_linea": 3.5,
    "ou": [
     125,
-    -155
+    -160
    ],
    "spread": [
     [
@@ -624,6 +624,122 @@
     [
      "+0.5",
      100
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Cardiff City": [
+    [
+     "378638",
+     "Jack Moylan",
+     "SUB"
+    ],
+    [
+     "320915",
+     "Yousef Salech",
+     "SUB"
+    ],
+    [
+     "302640",
+     "Joel Bagan",
+     "SUB"
+    ],
+    [
+     "313225",
+     "Rubin Colwill",
+     "SUB"
+    ],
+    [
+     "296621",
+     "William Fish",
+     "SUB"
+    ],
+    [
+     "243429",
+     "Nathan Trott",
+     "SUB"
+    ],
+    [
+     "222154",
+     "Chris Willock",
+     "SUB"
+    ],
+    [
+     "311181",
+     "Alex Robertson",
+     "SUB"
+    ],
+    [
+     "347306",
+     "Joel Colwill",
+     "SUB"
+    ],
+    [
+     "367502",
+     "Cian Ashford",
+     "SUB"
+    ],
+    [
+     "212257",
+     "Krystian Bielik",
+     "SUB"
+    ]
+   ],
+   "Lincoln City": [
+    [
+     "279794",
+     "George Wickens",
+     "G"
+    ],
+    [
+     "154794",
+     "Sonny Bradley",
+     "D"
+    ],
+    [
+     "342108",
+     "Andrei Coubis",
+     "D"
+    ],
+    [
+     "324580",
+     "Ayodeji Elerewe",
+     "D"
+    ],
+    [
+     "245522",
+     "Recco Hackett-Fairchild",
+     "M"
+    ],
+    [
+     "157747",
+     "Adam Reach",
+     "M"
+    ],
+    [
+     "376823",
+     "Ivan Varfolomeev",
+     "M"
+    ],
+    [
+     "263120",
+     "Ben House",
+     "M"
+    ],
+    [
+     "238192",
+     "Chiedozie Ogbene",
+     "M"
+    ],
+    [
+     "366990",
+     "Yunus Konak",
+     "M"
+    ],
+    [
+     "386347",
+     "Mikkel Ladefoged",
+     "F"
     ]
    ]
   }
@@ -855,23 +971,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    175,
-    200,
-    180
+    170,
+    205,
+    185
    ],
    "ou_linea": 2.5,
    "ou": [
-    115,
-    -145
+    105,
+    -135
    ],
    "spread": [
     [
      "-0.5",
-     160
+     150
     ],
     [
      "+0.5",
-     -225
+     -215
     ]
    ]
   }
