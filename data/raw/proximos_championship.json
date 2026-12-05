@@ -154,7 +154,7 @@
   "estadio": "Ashton Gate",
   "local_espn": "Bristol City",
   "visita_espn": "Swansea City",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
@@ -452,7 +452,7 @@
   "estadio": "Vicarage Road",
   "local_espn": "Watford",
   "visita_espn": "Millwall",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
@@ -646,13 +646,13 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -125,
-    100
+    -120,
+    -105
    ],
    "spread": [
     [
      "+0.5",
-     -125
+     -130
     ],
     [
      "-0.5",
