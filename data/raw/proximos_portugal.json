@@ -5,15 +5,31 @@
   "estadio": "Estádio António Coimbra da Mota",
   "local_espn": "Estoril",
   "visita_espn": "Vitória de Guimaraes",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-portuguese-primeira-liga",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
+   "ml": [
+    185,
+    240,
+    145
+   ],
    "ou_linea": 2.5,
-   "ou": null,
-   "spread": []
+   "ou": [
+    -130,
+    -105
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -180
+    ],
+    [
+     "-0.5",
+     130
+    ]
+   ]
   },
   "alineaciones": {
    "Estoril": [
