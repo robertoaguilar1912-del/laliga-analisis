@@ -38,10 +38,10 @@
   "visita": "MIL",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Utah Jazz",
   "visita_espn": "Milwaukee Bucks",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Delta Center",
   "records": {
    "home": [
@@ -55,30 +55,7 @@
     "1-9"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -148,
-    125
-   ],
-   "ml_abre": [
-    -142,
-    119
-   ],
-   "spread": [
-    -2.5,
-    -116,
-    2.5,
-    -104
-   ],
-   "spread_abre": -2.5,
-   "total": [
-    231.5,
-    -110,
-    -110
-   ],
-   "total_abre": 232.5
-  }
+  "momios": null
  },
  {
   "id": "401937098",
@@ -110,8 +87,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -109,
-    -109
+    -113,
+    -104
    ],
    "ml_abre": [
     -146,
@@ -119,9 +96,9 @@
    ],
    "spread": [
     -1.5,
-    100,
+    -103,
     1.5,
-    -121
+    -118
    ],
    "spread_abre": -3.5,
    "total": [
@@ -162,8 +139,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -449,
-    348
+    -382,
+    303
    ],
    "ml_abre": [
     -546,
@@ -171,15 +148,15 @@
    ],
    "spread": [
     -9.5,
-    -117,
+    -105,
     9.5,
-    -103
+    -116
    ],
    "spread_abre": -12.5,
    "total": [
     216.5,
-    -112,
-    -108
+    -107,
+    -113
    ],
    "total_abre": 215.5
   }
@@ -197,7 +174,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Minnesota Timberwolves",
   "visita_espn": "LA Clippers",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Target Center",
   "records": {
    "home": [
@@ -214,18 +191,18 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -308,
-    249
+    -265,
+    217
    ],
    "ml_abre": [
     -248,
     204
    ],
    "spread": [
-    -7.5,
-    -106,
-    7.5,
-    -115
+    -6.5,
+    -115,
+    6.5,
+    -106
    ],
    "spread_abre": -7.5,
    "total": [
@@ -249,7 +226,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Oklahoma City Thunder",
   "visita_espn": "Los Angeles Lakers",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Paycom Center",
   "records": {
    "home": [
