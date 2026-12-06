@@ -5,7 +5,7 @@
   "estadio": "KFUM Arena",
   "local_espn": "KFUM Oslo",
   "visita_espn": "Fredrikstad",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-eliteserien",
   "neutral": false,
   "momios": {
@@ -154,7 +154,7 @@
   "estadio": "Nordmore Stadion",
   "local_espn": "Kristiansund BK",
   "visita_espn": "Lillestrom",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-eliteserien",
   "neutral": false,
   "momios": {
@@ -303,29 +303,29 @@
   "estadio": "Romssa Arena",
   "local_espn": "Tromso",
   "visita_espn": "IK Start",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-eliteserien",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -220,
-    390,
-    500
+    -200,
+    370,
+    450
    ],
    "ou_linea": 3.5,
    "ou": [
-    120,
-    -160
+    125,
+    -165
    ],
    "spread": [
     [
      "-1.5",
-     110
+     125
     ],
     [
      "+1.5",
-     -155
+     -170
     ]
    ]
   },
