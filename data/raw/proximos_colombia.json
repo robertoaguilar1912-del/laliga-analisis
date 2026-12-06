@@ -11,23 +11,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
+    230,
     225,
-    220,
     110
    ],
    "ou_linea": 2.5,
    "ou": [
     -110,
-    -130
+    -125
    ],
    "spread": [
     [
      "+0.5",
-     -155
+     -150
     ],
     [
      "-0.5",
-     100
+     105
     ]
    ]
   }
@@ -44,25 +44,69 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -105,
+    100,
     225,
-    255
+    260
    ],
    "ou_linea": 2.5,
    "ou": [
-    -110,
-    -130
+    -105,
+    -125
    ],
    "spread": [
     [
      "-0.5",
-     -110
+     -105
     ],
     [
      "+0.5",
-     -135
+     -130
     ]
    ]
   }
+ },
+ {
+  "id": "401937811",
+  "utc": "2026-12-09T01:15Z",
+  "estadio": "Pascual Guerrero",
+  "local_espn": "América de Cali",
+  "visita_espn": "Atlético Bucaramanga",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "playoffs---semifinals",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401937812",
+  "utc": "2026-12-09T01:15Z",
+  "estadio": "Estadio Nemesio Camacho El Campín",
+  "local_espn": "Millonarios",
+  "visita_espn": "Deportivo Cali",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "playoffs---semifinals",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401937813",
+  "utc": "2026-12-10T00:30Z",
+  "estadio": "Atanasio Girardot",
+  "local_espn": "Atlético Nacional",
+  "visita_espn": "Once Caldas",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "playoffs---semifinals",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401937810",
+  "utc": "2026-12-10T00:30Z",
+  "estadio": "Estadio Nemesio Camacho El Campín",
+  "local_espn": "Independiente Santa Fe",
+  "visita_espn": "Independiente Medellín",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "playoffs---semifinals",
+  "neutral": false,
+  "momios": null
  }
 ]
