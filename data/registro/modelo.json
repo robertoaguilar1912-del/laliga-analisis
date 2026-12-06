@@ -1739,7 +1739,7 @@
   "ev": 0.0727,
   "casa": "DraftKings",
   "visto": "2026-11-26T14:29+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:19+00:00"
  },
  {
   "id": "401937487",
@@ -1937,7 +1937,7 @@
   "ev": 0.1772,
   "casa": "Bet365 (API-Football; DraftKings no publicó)",
   "visto": "2026-12-06T01:27+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:19+00:00"
  },
  {
   "id": "401880102",
@@ -1952,7 +1952,7 @@
   "ev": 0.0504,
   "casa": "Bet365 (API-Football; DraftKings no publicó)",
   "visto": "2026-12-06T14:16+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:19+00:00"
  },
  {
   "id": "401883120",
@@ -1967,7 +1967,11 @@
   "ev": 0.1058,
   "casa": "Bet365 (API-Football; DraftKings no publicó)",
   "visto": "2026-12-06T08:06+00:00",
-  "ultimo": "2026-12-06T14:16+00:00"
+  "ultimo": "2026-12-06T14:16+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.4808,
+  "momio_fin": "2.25",
+  "motivo": "regla"
  },
  {
   "id": "401883122",
@@ -1982,7 +1986,11 @@
   "ev": 0.0755,
   "casa": "Bet365 (API-Football; DraftKings no publicó)",
   "visto": "2026-12-06T08:06+00:00",
-  "ultimo": "2026-12-06T14:16+00:00"
+  "ultimo": "2026-12-06T14:16+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.6635,
+  "momio_fin": "1.50",
+  "motivo": "momio"
  },
  {
   "id": "401915367",
@@ -2050,7 +2058,11 @@
   "ev": 0.0692,
   "casa": "DraftKings",
   "visto": "2026-12-06T10:16+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:07+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.5299,
+  "momio_fin": "2.15",
+  "motivo": "regla"
  },
  {
   "id": "401876375",
@@ -2065,7 +2077,11 @@
   "ev": 0.0849,
   "casa": "DraftKings",
   "visto": "2026-12-05T14:20+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:07+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.5879,
+  "momio_fin": "1.91",
+  "motivo": "regla"
  },
  {
   "id": "401882773",
@@ -2080,7 +2096,11 @@
   "ev": 0.0604,
   "casa": "DraftKings",
   "visto": "2026-12-01T00:05+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:07+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.6562,
+  "momio_fin": "1.65",
+  "motivo": "regla"
  },
  {
   "id": "401892125",
@@ -2171,7 +2191,11 @@
   "ev": 0.0525,
   "casa": "DraftKings",
   "visto": "2026-12-06T12:01+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:07+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.3007,
+  "momio_fin": "3.50",
+  "motivo": "regla"
  },
  {
   "id": "401876370",
@@ -2212,6 +2236,36 @@
   "motivo": "momio"
  },
  {
+  "id": "401885372",
+  "liga": "portugal",
+  "utc": "2026-12-12T20:30Z",
+  "local": "Gil Vicente",
+  "visita": "Sporting CP",
+  "k": "H1:+0.5",
+  "mercado": "Hándicap Gil Vicente +0.5",
+  "p": 0.4359,
+  "momio": "2.50",
+  "ev": 0.0897,
+  "casa": "Betano (API-Football; DraftKings no publicó)",
+  "visto": "2026-12-06T19:19+00:00",
+  "ultimo": "2026-12-06T19:19+00:00"
+ },
+ {
+  "id": "401885372",
+  "liga": "portugal",
+  "utc": "2026-12-12T20:30Z",
+  "local": "Gil Vicente",
+  "visita": "Sporting CP",
+  "k": "U:2.5",
+  "mercado": "Menos de 2.5 goles",
+  "p": 0.5019,
+  "momio": "2.15",
+  "ev": 0.079,
+  "casa": "Betano (API-Football; DraftKings no publicó)",
+  "visto": "2026-12-06T19:19+00:00",
+  "ultimo": "2026-12-06T19:19+00:00"
+ },
+ {
   "id": "401892123",
   "liga": "australia",
   "utc": "2026-12-13T06:00Z",
@@ -2224,7 +2278,7 @@
   "ev": 0.1158,
   "casa": "Bet365 (API-Football; DraftKings no publicó)",
   "visto": "2026-12-06T08:06+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:19+00:00"
  },
  {
   "id": "401878741",
@@ -2239,7 +2293,11 @@
   "ev": 0.0697,
   "casa": "DraftKings",
   "visto": "2026-12-06T12:01+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:07+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.3291,
+  "momio_fin": "3.25",
+  "motivo": "regla"
  },
  {
   "id": "401882768",
@@ -2254,7 +2312,11 @@
   "ev": 0.0504,
   "casa": "DraftKings",
   "visto": "2026-12-03T04:05+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:07+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.5422,
+  "momio_fin": "2.00",
+  "motivo": "regla"
  },
  {
   "id": "401882769",
@@ -2269,7 +2331,11 @@
   "ev": 0.09,
   "casa": "DraftKings",
   "visto": "2026-12-06T11:02+00:00",
-  "ultimo": "2026-12-06T19:07+00:00"
+  "ultimo": "2026-12-06T19:07+00:00",
+  "retirado": "2026-12-06T19:19+00:00",
+  "p_fin": 0.4674,
+  "momio_fin": "2.05",
+  "motivo": "probabilidad"
  },
  {
   "id": "401879205",
