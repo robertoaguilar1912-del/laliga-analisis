@@ -1,34 +1,5 @@
 [
  {
-  "id": "401909452",
-  "utc": "2026-12-06T00:30Z",
-  "fecha": "2026-12-05",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "DET",
-  "visita": "BOS",
-  "neutral": false,
-  "nota": "NBA Cup - Quarterfinals",
-  "estado": "STATUS_END_PERIOD",
-  "local_espn": "Detroit Pistons",
-  "visita_espn": "Boston Celtics",
-  "revisado": false,
-  "estadio": "Little Caesars Arena",
-  "records": {
-   "home": [
-    "14-7",
-    "6-4",
-    "8-3"
-   ],
-   "away": [
-    "14-8",
-    "7-2",
-    "7-6"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401909453",
   "utc": "2026-12-06T03:00Z",
   "fecha": "2026-12-05",
@@ -38,10 +9,10 @@
   "visita": "MEM",
   "neutral": false,
   "nota": "NBA Cup - Quarterfinals",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Portland Trail Blazers",
   "visita_espn": "Memphis Grizzlies",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Moda Center",
   "records": {
    "home": [
@@ -55,30 +26,7 @@
     "10-3"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -170,
-    142
-   ],
-   "ml_abre": [
-    -134,
-    113
-   ],
-   "spread": [
-    -3.5,
-    -116,
-    3.5,
-    -104
-   ],
-   "spread_abre": -2.5,
-   "total": [
-    222.5,
-    -108,
-    -112
-   ],
-   "total_abre": 226.5
-  }
+  "momios": null
  },
  {
   "id": "401937096",
@@ -556,6 +504,35 @@
     "11-10",
     "9-2",
     "2-8"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401937079",
+  "utc": "2026-12-08T05:00Z",
+  "fecha": "2026-12-08",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "ATL",
+  "visita": "BOS",
+  "neutral": false,
+  "nota": "NBA Cup - Semifinals",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Atlanta Hawks",
+  "visita_espn": "Boston Celtics",
+  "revisado": false,
+  "estadio": "State Farm Arena",
+  "records": {
+   "home": [
+    "14-8",
+    "6-4",
+    "8-4"
+   ],
+   "away": [
+    "15-8",
+    "7-2",
+    "8-6"
    ]
   },
   "momios": null
@@ -1133,9 +1110,9 @@
     "5-8"
    ],
    "away": [
-    "14-8",
+    "15-8",
     "7-2",
-    "7-6"
+    "8-6"
    ]
   },
   "momios": null
@@ -1191,8 +1168,8 @@
     "5-7"
    ],
    "away": [
-    "14-7",
-    "6-4",
+    "14-8",
+    "6-5",
     "8-3"
    ]
   },
@@ -1331,8 +1308,8 @@
   "estadio": "Little Caesars Arena",
   "records": {
    "home": [
-    "14-7",
-    "6-4",
+    "14-8",
+    "6-5",
     "8-3"
    ],
    "away": [
@@ -1389,9 +1366,9 @@
   "estadio": "TD Garden",
   "records": {
    "home": [
-    "14-8",
+    "15-8",
     "7-2",
-    "7-6"
+    "8-6"
    ],
    "away": [
     "7-15",
@@ -1679,9 +1656,9 @@
   "estadio": "TD Garden",
   "records": {
    "home": [
-    "14-8",
+    "15-8",
     "7-2",
-    "7-6"
+    "8-6"
    ],
    "away": [
     "7-15",
@@ -1737,8 +1714,8 @@
   "estadio": "Little Caesars Arena",
   "records": {
    "home": [
-    "14-7",
-    "6-4",
+    "14-8",
+    "6-5",
     "8-3"
    ],
    "away": [
