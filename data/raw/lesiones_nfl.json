@@ -532,11 +532,11 @@
  ],
  "Buffalo Bills": [
   {
-   "nombre": "Keon Coleman",
-   "pos": "WR",
-   "estado": "Out",
+   "nombre": "Christian Benford",
+   "pos": "CB",
+   "estado": "Active",
    "fecha": "2026-12-06",
-   "tipo": "Coach's Decision"
+   "tipo": ""
   },
   {
    "nombre": "T.J. Sanders",
@@ -544,6 +544,13 @@
    "estado": "Out",
    "fecha": "2026-12-06",
    "tipo": "Shoulder"
+  },
+  {
+   "nombre": "Keon Coleman",
+   "pos": "WR",
+   "estado": "Out",
+   "fecha": "2026-12-06",
+   "tipo": "Coach's Decision"
   },
   {
    "nombre": "Jalon Kilgore",
@@ -558,13 +565,6 @@
    "estado": "Out",
    "fecha": "2026-12-06",
    "tipo": "Coach's Decision"
-  },
-  {
-   "nombre": "Christian Benford",
-   "pos": "CB",
-   "estado": "Active",
-   "fecha": "2026-12-06",
-   "tipo": ""
   },
   {
    "nombre": "Jude Bowry",
@@ -709,6 +709,27 @@
  ],
  "Carolina Panthers": [
   {
+   "nombre": "Monroe Freeling",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-12-06",
+   "tipo": ""
+  },
+  {
+   "nombre": "Rasheed Walker",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-12-06",
+   "tipo": ""
+  },
+  {
+   "nombre": "Bobby Okereke",
+   "pos": "LB",
+   "estado": "Active",
+   "fecha": "2026-12-06",
+   "tipo": ""
+  },
+  {
    "nombre": "Ja'Tavion Sanders",
    "pos": "TE",
    "estado": "Out",
@@ -742,27 +763,6 @@
    "estado": "Out",
    "fecha": "2026-12-06",
    "tipo": "Coach's Decision"
-  },
-  {
-   "nombre": "Bobby Okereke",
-   "pos": "LB",
-   "estado": "Active",
-   "fecha": "2026-12-06",
-   "tipo": ""
-  },
-  {
-   "nombre": "Rasheed Walker",
-   "pos": "OT",
-   "estado": "Active",
-   "fecha": "2026-12-06",
-   "tipo": ""
-  },
-  {
-   "nombre": "Monroe Freeling",
-   "pos": "OT",
-   "estado": "Active",
-   "fecha": "2026-12-06",
-   "tipo": ""
   },
   {
    "nombre": "Feleipe Franks",
@@ -1240,6 +1240,20 @@
  ],
  "Cleveland Browns": [
   {
+   "nombre": "Quinshon Judkins",
+   "pos": "RB",
+   "estado": "Questionable",
+   "fecha": "2026-12-06",
+   "tipo": "Undisclosed"
+  },
+  {
+   "nombre": "Carson Schwesinger",
+   "pos": "LB",
+   "estado": "Questionable",
+   "fecha": "2026-12-06",
+   "tipo": "Ankle"
+  },
+  {
    "nombre": "Taylen Green",
    "pos": "QB",
    "estado": "Out",
@@ -1380,13 +1394,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Carson Schwesinger",
-   "pos": "LB",
-   "estado": "Active",
-   "fecha": "2026-12-01",
-   "tipo": ""
-  },
-  {
    "nombre": "Tylan Wallace",
    "pos": "WR",
    "estado": "Active",
@@ -1403,13 +1410,6 @@
   {
    "nombre": "Dylan Sampson",
    "pos": "RB",
-   "estado": "Active",
-   "fecha": "2026-12-01",
-   "tipo": ""
-  },
-  {
-   "nombre": "Andre Szmyt",
-   "pos": "PK",
    "estado": "Active",
    "fecha": "2026-12-01",
    "tipo": ""
@@ -1771,6 +1771,13 @@
  ],
  "Detroit Lions": [
   {
+   "nombre": "Jahmyr Gibbs",
+   "pos": "RB",
+   "estado": "Questionable",
+   "fecha": "2026-12-06",
+   "tipo": "Ankle"
+  },
+  {
    "nombre": "Penei Sewell",
    "pos": "OT",
    "estado": "Questionable",
@@ -1937,16 +1944,23 @@
    "estado": "Active",
    "fecha": "2026-11-26",
    "tipo": ""
-  },
-  {
-   "nombre": "Jahmyr Gibbs",
-   "pos": "RB",
-   "estado": "Active",
-   "fecha": "2026-11-26",
-   "tipo": ""
   }
  ],
  "Green Bay Packers": [
+  {
+   "nombre": "Matthew Golden",
+   "pos": "WR",
+   "estado": "Questionable",
+   "fecha": "2026-12-06",
+   "tipo": "Ankle"
+  },
+  {
+   "nombre": "Aaron Banks",
+   "pos": "G",
+   "estado": "Questionable",
+   "fecha": "2026-12-06",
+   "tipo": "Elbow"
+  },
   {
    "nombre": "Sean Rhyan",
    "pos": "G",
@@ -2046,13 +2060,6 @@
    "tipo": ""
   },
   {
-   "nombre": "Matthew Golden",
-   "pos": "WR",
-   "estado": "Active",
-   "fecha": "2026-12-06",
-   "tipo": ""
-  },
-  {
    "nombre": "Jonathan Ford",
    "pos": "DT",
    "estado": "Injured Reserve",
@@ -2111,13 +2118,6 @@
   {
    "nombre": "Trey Smack",
    "pos": "PK",
-   "estado": "Active",
-   "fecha": "2026-11-26",
-   "tipo": ""
-  },
-  {
-   "nombre": "Skyy Moore",
-   "pos": "WR",
    "estado": "Active",
    "fecha": "2026-11-26",
    "tipo": ""
@@ -3718,6 +3718,13 @@
  ],
  "New England Patriots": [
   {
+   "nombre": "Will Campbell",
+   "pos": "OT",
+   "estado": "Active",
+   "fecha": "2026-12-06",
+   "tipo": ""
+  },
+  {
    "nombre": "Christian Elliss",
    "pos": "LB",
    "estado": "Active",
@@ -3793,13 +3800,6 @@
    "estado": "Out",
    "fecha": "2026-12-06",
    "tipo": "Knee"
-  },
-  {
-   "nombre": "Will Campbell",
-   "pos": "OT",
-   "estado": "Active",
-   "fecha": "2026-12-06",
-   "tipo": ""
   },
   {
    "nombre": "Mack Hollins",
@@ -4072,11 +4072,18 @@
  ],
  "New York Giants": [
   {
-   "nombre": "Dru Phillips",
+   "nombre": "Colton Hood",
    "pos": "CB",
-   "estado": "Questionable",
+   "estado": "Out",
    "fecha": "2026-12-06",
    "tipo": "Concussion"
+  },
+  {
+   "nombre": "Dru Phillips",
+   "pos": "CB",
+   "estado": "Active",
+   "fecha": "2026-12-06",
+   "tipo": ""
   },
   {
    "nombre": "Devin Singletary",
@@ -4207,13 +4214,6 @@
   {
    "nombre": "Tyler Nubin",
    "pos": "S",
-   "estado": "Active",
-   "fecha": "2026-12-03",
-   "tipo": ""
-  },
-  {
-   "nombre": "Colton Hood",
-   "pos": "CB",
    "estado": "Active",
    "fecha": "2026-12-03",
    "tipo": ""
