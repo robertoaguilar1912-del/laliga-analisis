@@ -1,34 +1,5 @@
 [
  {
-  "id": "401909453",
-  "utc": "2026-12-06T03:00Z",
-  "fecha": "2026-12-05",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "POR",
-  "visita": "MEM",
-  "neutral": false,
-  "nota": "NBA Cup - Quarterfinals",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Portland Trail Blazers",
-  "visita_espn": "Memphis Grizzlies",
-  "revisado": false,
-  "estadio": "Moda Center",
-  "records": {
-   "home": [
-    "15-7",
-    "7-3",
-    "8-4"
-   ],
-   "away": [
-    "15-8",
-    "5-5",
-    "10-3"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401937096",
   "utc": "2026-12-06T20:30Z",
   "fecha": "2026-12-06",
@@ -110,8 +81,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -162,
-    136
+    -155,
+    130
    ],
    "ml_abre": [
     -142,
@@ -119,9 +90,9 @@
    ],
    "spread": [
     -3.5,
-    -110,
+    -105,
     3.5,
-    -110
+    -115
    ],
    "spread_abre": -2.5,
    "total": [
@@ -170,14 +141,14 @@
     123
    ],
    "spread": [
-    -2.5,
-    -102,
-    2.5,
-    -119
+    -1.5,
+    -117,
+    1.5,
+    -103
    ],
    "spread_abre": -3.5,
    "total": [
-    221.5,
+    222.5,
     -110,
     -110
    ],
@@ -230,8 +201,8 @@
    "spread_abre": -12.5,
    "total": [
     217.5,
-    -113,
-    -107
+    -115,
+    -105
    ],
    "total_abre": 215.5
   }
@@ -281,9 +252,9 @@
    ],
    "spread_abre": -7.5,
    "total": [
-    219.5,
-    -107,
-    -113
+    218.5,
+    -113,
+    -107
    ],
    "total_abre": 221.5
   }
@@ -318,8 +289,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    120,
-    -142
+    114,
+    -135
    ],
    "ml_abre": [
     115,
@@ -327,9 +298,9 @@
    ],
    "spread": [
     2.5,
-    -115,
+    -110,
     -2.5,
-    -105
+    -110
    ],
    "spread_abre": 2.5,
    "total": [
@@ -370,24 +341,24 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -940,
-    630
+    -980,
+    650
    ],
    "ml_abre": [
     -640,
     466
    ],
    "spread": [
-    -14.5,
-    -110,
-    14.5,
-    -110
+    -13.5,
+    -118,
+    13.5,
+    -103
    ],
    "spread_abre": -14.5,
    "total": [
     229.5,
-    -106,
-    -114
+    -110,
+    -110
    ],
    "total_abre": 228.5
   }
@@ -535,7 +506,30 @@
     "8-6"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    135,
+    -160
+   ],
+   "ml_abre": [
+    151,
+    -180
+   ],
+   "spread": [
+    3.5,
+    -106,
+    -3.5,
+    -114
+   ],
+   "spread_abre": 4.5,
+   "total": [
+    208.5,
+    -110,
+    -110
+   ],
+   "total_abre": 207.5
+  }
  },
  {
   "id": "401937107",
@@ -625,6 +619,35 @@
   "momios": null
  },
  {
+  "id": "401938680",
+  "utc": "2026-12-11T00:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "PHI",
+  "visita": "DET",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Philadelphia 76ers",
+  "visita_espn": "Detroit Pistons",
+  "revisado": false,
+  "estadio": "Xfinity Mobile Arena",
+  "records": {
+   "home": [
+    "18-6",
+    "10-3",
+    "8-3"
+   ],
+   "away": [
+    "14-8",
+    "6-5",
+    "8-3"
+   ]
+  },
+  "momios": null
+ },
+ {
   "id": "401937110",
   "utc": "2026-12-11T00:30Z",
   "fecha": "2026-12-10",
@@ -707,6 +730,35 @@
     "8-13",
     "4-7",
     "4-6"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401938765",
+  "utc": "2026-12-11T01:00Z",
+  "fecha": "2026-12-10",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "DAL",
+  "visita": "POR",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Dallas Mavericks",
+  "visita_espn": "Portland Trail Blazers",
+  "revisado": false,
+  "estadio": "American Airlines Center",
+  "records": {
+   "home": [
+    "12-10",
+    "7-5",
+    "5-5"
+   ],
+   "away": [
+    "15-8",
+    "7-4",
+    "8-4"
    ]
   },
   "momios": null
@@ -873,9 +925,9 @@
   "estadio": "FedExForum",
   "records": {
    "home": [
-    "15-8",
+    "16-8",
     "5-5",
-    "10-3"
+    "11-3"
    ],
    "away": [
     "5-18",
@@ -1076,8 +1128,8 @@
   "estadio": "Moda Center",
   "records": {
    "home": [
-    "15-7",
-    "7-3",
+    "15-8",
+    "7-4",
     "8-4"
    ],
    "away": [
@@ -1453,9 +1505,9 @@
   "estadio": "FedExForum",
   "records": {
    "home": [
-    "15-8",
+    "16-8",
     "5-5",
-    "10-3"
+    "11-3"
    ],
    "away": [
     "11-10",
@@ -1627,8 +1679,8 @@
   "estadio": "Moda Center",
   "records": {
    "home": [
-    "15-7",
-    "7-3",
+    "15-8",
+    "7-4",
     "8-4"
    ],
    "away": [
@@ -1888,9 +1940,9 @@
   "estadio": "FedExForum",
   "records": {
    "home": [
-    "15-8",
+    "16-8",
     "5-5",
-    "10-3"
+    "11-3"
    ],
    "away": [
     "14-7",
