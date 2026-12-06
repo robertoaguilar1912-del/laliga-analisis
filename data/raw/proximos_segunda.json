@@ -5,10 +5,16 @@
   "estadio": "Balaidos",
   "local_espn": "RC Celta Fortuna",
   "visita_espn": "Mallorca",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null,
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  },
   "alineaciones": {
    "RC Celta Fortuna": [
     [
@@ -144,17 +150,17 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -160,
-    120
+    -165,
+    125
    ],
    "spread": [
     [
      "-0.5",
-     -175
+     -180
     ],
     [
      "+0.5",
-     125
+     130
     ]
    ]
   }
