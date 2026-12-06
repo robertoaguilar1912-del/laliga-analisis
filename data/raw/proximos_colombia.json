@@ -5,10 +5,32 @@
   "estadio": "Deportivo Cali",
   "local_espn": "Deportivo Cali",
   "visita_espn": "América de Cali",
-  "estado": "STATUS_ABANDONED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "playoffs---semifinals",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    145,
+    190,
+    205
+   ],
+   "ou_linea": 1.5,
+   "ou": [
+    -195,
+    145
+   ],
+   "spread": [
+    [
+     "-0.5",
+     140
+    ],
+    [
+     "+0.5",
+     -195
+    ]
+   ]
+  }
  },
  {
   "id": "401937613",
