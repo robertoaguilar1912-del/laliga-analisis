@@ -5,7 +5,7 @@
   "estadio": "Veltins Arena",
   "local_espn": "Schalke 04",
   "visita_espn": "Borussia Dortmund",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-27-german-bundesliga",
   "neutral": false,
   "momios": {
@@ -166,7 +166,7 @@
    ],
    "ou_linea": 3.5,
    "ou": [
-    -105,
+    100,
     -125
    ],
    "spread": [
@@ -177,6 +177,122 @@
     [
      "-0.5",
      -105
+    ]
+   ]
+  },
+  "alineaciones": {
+   "SV Elversberg": [
+    [
+     "324021",
+     "Nicolas Kristof",
+     "G"
+    ],
+    [
+     "321061",
+     "Lasse Günther",
+     "D"
+    ],
+    [
+     "323882",
+     "Luca Sirch",
+     "D"
+    ],
+    [
+     "190167",
+     "Maximilian Rohr",
+     "D"
+    ],
+    [
+     "341826",
+     "Lukas Finn Pinckert",
+     "D"
+    ],
+    [
+     "340739",
+     "Felix Keidel",
+     "M"
+    ],
+    [
+     "326499",
+     "Lukasz Poreba",
+     "M"
+    ],
+    [
+     "379180",
+     "Francis-Ikechukwu Onyeka",
+     "M"
+    ],
+    [
+     "364790",
+     "Tom Zimmerschied",
+     "M"
+    ],
+    [
+     "310692",
+     "Lukas Petkov",
+     "M"
+    ],
+    [
+     "306991",
+     "Noel Futkeu",
+     "F"
+    ]
+   ],
+   "VfB Stuttgart": [
+    [
+     "362585",
+     "Dennis Seimen",
+     "G"
+    ],
+    [
+     "323847",
+     "Ameen Al Dakhil",
+     "CD"
+    ],
+    [
+     "289322",
+     "Ramon Hendriks",
+     "CD-L"
+    ],
+    [
+     "332574",
+     "Luca Jaquez",
+     "CD-R"
+    ],
+    [
+     "290232",
+     "Angelo Stiller",
+     "CM-L"
+    ],
+    [
+     "218714",
+     "Grischa Prömel",
+     "CM-R"
+    ],
+    [
+     "241742",
+     "Atakan Karazor",
+     "AM"
+    ],
+    [
+     "268951",
+     "Chris Führich",
+     "LM"
+    ],
+    [
+     "290811",
+     "Jamie Leweling",
+     "RM"
+    ],
+    [
+     "336595",
+     "Bilal El Khannouss",
+     "CF-L"
+    ],
+    [
+     "269136",
+     "Ermedin Demirovic",
+     "CF-R"
     ]
    ]
   }
