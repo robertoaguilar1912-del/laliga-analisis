@@ -5,7 +5,7 @@
   "estadio": "Sarpsborg Stadion",
   "local_espn": "Sarpsborg FK",
   "visita_espn": "SK Brann",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_HALFTIME",
   "tipo": "2026-eliteserien",
   "neutral": false,
   "momios": {
@@ -232,17 +232,17 @@
    ],
    "ou_linea": 3.5,
    "ou": [
-    130,
-    -170
+    125,
+    -165
    ],
    "spread": [
     [
      "-1.5",
-     130
+     120
     ],
     [
      "+1.5",
-     -180
+     -170
     ]
    ]
   }
@@ -259,9 +259,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    160,
-    225,
-    175
+    165,
+    220,
+    170
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -271,11 +271,11 @@
    "spread": [
     [
      "-0.5",
-     145
+     150
     ],
     [
      "+0.5",
-     -205
+     -215
     ]
    ]
   }
