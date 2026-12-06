@@ -18,7 +18,7 @@
    "ou_linea": 3.5,
    "ou": [
     125,
-    -170
+    -165
    ],
    "spread": [
     [
@@ -50,8 +50,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -135,
-    100
+    -140,
+    105
    ],
    "spread": [
     [
@@ -85,7 +85,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    215,
+    255,
+    105
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -145,
+    100
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -150
+    ],
+    [
+     "-0.5",
+     -105
+    ]
+   ]
+  }
  },
  {
   "id": "401892126",
@@ -107,7 +129,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    230,
+    255,
+    100
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -160,
+    110
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -140
+    ],
+    [
+     "-0.5",
+     -110
+    ]
+   ]
+  }
  },
  {
   "id": "401892124",
