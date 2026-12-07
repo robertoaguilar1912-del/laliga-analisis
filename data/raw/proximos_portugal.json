@@ -77,7 +77,7 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    185,
+    180,
     215,
     145
    ],
@@ -89,7 +89,7 @@
    "spread": [
     [
      "+0.5",
-     -200
+     -205
     ],
     [
      "-0.5",
@@ -110,9 +110,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    110,
+    105,
     225,
-    230
+    250
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -122,11 +122,11 @@
    "spread": [
     [
      "-0.5",
-     100
+     -105
     ],
     [
      "+0.5",
-     -155
+     -145
     ]
    ]
   }
@@ -176,9 +176,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    130,
-    215,
-    200
+    125,
+    220,
+    210
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -188,11 +188,11 @@
    "spread": [
     [
      "-0.5",
-     120
+     110
     ],
     [
      "+0.5",
-     -180
+     -170
     ]
    ]
   }
@@ -206,7 +206,13 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-portuguese-primeira-liga",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
  },
  {
   "id": "401885367",
@@ -217,7 +223,13 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-portuguese-primeira-liga",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
  },
  {
   "id": "401885369",
@@ -231,9 +243,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -550,
-    550,
-    1000
+    -575,
+    600,
+    1100
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -243,11 +255,11 @@
    "spread": [
     [
      "-1.5",
-     -175
+     -185
     ],
     [
      "+1.5",
-     115
+     120
     ]
    ]
   }
@@ -261,6 +273,12 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-portuguese-primeira-liga",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "Bet 365",
+   "ml": null,
+   "ou_linea": null,
+   "ou": null,
+   "spread": []
+  }
  }
 ]
