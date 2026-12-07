@@ -29,35 +29,6 @@
   "momios": null
  },
  {
-  "id": "401937101",
-  "utc": "2026-12-07T00:00Z",
-  "fecha": "2026-12-06",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "OKC",
-  "visita": "LAL",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Oklahoma City Thunder",
-  "visita_espn": "Los Angeles Lakers",
-  "revisado": false,
-  "estadio": "Paycom Center",
-  "records": {
-   "home": [
-    "11-11",
-    "6-3",
-    "5-8"
-   ],
-   "away": [
-    "17-5",
-    "8-2",
-    "9-3"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401937102",
   "utc": "2026-12-07T02:00Z",
   "fecha": "2026-12-06",
@@ -67,10 +38,10 @@
   "visita": "SAC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Denver Nuggets",
   "visita_espn": "Sacramento Kings",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Ball Arena",
   "records": {
    "home": [
@@ -84,30 +55,7 @@
     "1-7"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -880,
-    599
-   ],
-   "ml_abre": [
-    -640,
-    466
-   ],
-   "spread": [
-    -14.5,
-    -112,
-    14.5,
-    -108
-   ],
-   "spread_abre": -14.5,
-   "total": [
-    230.5,
-    -115,
-    -105
-   ],
-   "total_abre": 228.5
-  }
+  "momios": null
  },
  {
   "id": "401937103",
@@ -139,8 +87,8 @@
   "momios": {
    "casa": "Draft Kings",
    "ml": [
-    -114,
-    -104
+    -115,
+    -103
    ],
    "ml_abre": [
     -114,
@@ -155,8 +103,8 @@
    "spread_abre": -1.5,
    "total": [
     237.5,
-    -110,
-    -110
+    -106,
+    -114
    ],
    "total_abre": 237.5
   }
@@ -191,8 +139,8 @@
   "momios": {
    "casa": "Draft Kings",
    "ml": [
-    -212,
-    176
+    -215,
+    179
    ],
    "ml_abre": [
     -212,
@@ -207,8 +155,8 @@
    "spread_abre": -6.5,
    "total": [
     210.5,
-    -110,
-    -110
+    -106,
+    -114
    ],
    "total_abre": 210.5
   }
@@ -240,7 +188,30 @@
     "5-8"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "Draft Kings",
+   "ml": [
+    -145,
+    122
+   ],
+   "ml_abre": [
+    -138,
+    116
+   ],
+   "spread": [
+    -3.5,
+    -106,
+    3.5,
+    -114
+   ],
+   "spread_abre": -2.5,
+   "total": [
+    232.5,
+    -114,
+    -106
+   ],
+   "total_abre": 233.5
+  }
  },
  {
   "id": "401937106",
@@ -269,7 +240,30 @@
     "2-8"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "Draft Kings",
+   "ml": [
+    127,
+    -150
+   ],
+   "ml_abre": [
+    121,
+    -143
+   ],
+   "spread": [
+    3.5,
+    -110,
+    -3.5,
+    -110
+   ],
+   "spread_abre": 3.5,
+   "total": [
+    228.5,
+    -110,
+    -110
+   ],
+   "total_abre": 228.5
+  }
  },
  {
   "id": "401937079",
@@ -397,8 +391,8 @@
     "1-8"
    ],
    "away": [
-    "12-10",
-    "7-5",
+    "12-11",
+    "7-6",
     "5-5"
    ]
   },
@@ -450,9 +444,9 @@
   "estadio": "Capital One Arena",
   "records": {
    "home": [
-    "7-15",
+    "8-15",
     "3-7",
-    "4-8"
+    "5-8"
    ],
    "away": [
     "8-14",
@@ -629,8 +623,8 @@
     "4-6"
    ],
    "away": [
-    "11-11",
-    "6-3",
+    "11-12",
+    "6-4",
     "5-8"
    ]
   },
@@ -682,9 +676,9 @@
   "estadio": "crypto.com Arena",
   "records": {
    "home": [
-    "17-5",
+    "18-5",
     "8-2",
-    "9-3"
+    "10-3"
    ],
    "away": [
     "6-18",
@@ -798,9 +792,9 @@
   "estadio": "Capital One Arena",
   "records": {
    "home": [
-    "7-15",
+    "8-15",
     "3-7",
-    "4-8"
+    "5-8"
    ],
    "away": [
     "5-15",
@@ -890,8 +884,8 @@
     "6-4"
    ],
    "away": [
-    "12-10",
-    "7-5",
+    "12-11",
+    "7-6",
     "5-5"
    ]
   },
@@ -1030,8 +1024,8 @@
   "estadio": "Paycom Center",
   "records": {
    "home": [
-    "11-11",
-    "6-3",
+    "11-12",
+    "6-4",
     "5-8"
    ],
    "away": [
@@ -1267,9 +1261,9 @@
     "8-6"
    ],
    "away": [
-    "7-15",
+    "8-15",
     "3-7",
-    "4-8"
+    "5-8"
    ]
   },
   "momios": null
@@ -1383,8 +1377,8 @@
     "5-4"
    ],
    "away": [
-    "12-10",
-    "7-5",
+    "12-11",
+    "7-6",
     "5-5"
    ]
   },
@@ -1465,9 +1459,9 @@
   "estadio": "crypto.com Arena",
   "records": {
    "home": [
-    "17-5",
+    "18-5",
     "8-2",
-    "9-3"
+    "10-3"
    ],
    "away": [
     "7-16",
@@ -1557,9 +1551,9 @@
     "8-6"
    ],
    "away": [
-    "7-15",
+    "8-15",
     "3-7",
-    "4-8"
+    "5-8"
    ]
   },
   "momios": null
@@ -1818,8 +1812,8 @@
     "3-7"
    ],
    "away": [
-    "12-10",
-    "7-5",
+    "12-11",
+    "7-6",
     "5-5"
    ]
   },
@@ -1842,8 +1836,8 @@
   "estadio": "Paycom Center",
   "records": {
    "home": [
-    "11-11",
-    "6-3",
+    "11-12",
+    "6-4",
     "5-8"
    ],
    "away": [
@@ -1905,9 +1899,9 @@
     "8-2"
    ],
    "away": [
-    "17-5",
+    "18-5",
     "8-2",
-    "9-3"
+    "10-3"
    ]
   },
   "momios": null
