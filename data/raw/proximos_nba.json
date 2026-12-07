@@ -38,7 +38,7 @@
   "visita": "ORL",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Cleveland Cavaliers",
   "visita_espn": "Orlando Magic",
   "revisado": false,
@@ -67,7 +67,7 @@
   "visita": "WSH",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "New York Knicks",
   "visita_espn": "Washington Wizards",
   "revisado": false,
@@ -96,10 +96,10 @@
   "visita": "LAC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Minnesota Timberwolves",
   "visita_espn": "LA Clippers",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Target Center",
   "records": {
    "home": [
@@ -113,30 +113,7 @@
     "1-10"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -250,
-    206
-   ],
-   "ml_abre": [
-    -248,
-    204
-   ],
-   "spread": [
-    -6.5,
-    -111,
-    6.5,
-    -109
-   ],
-   "spread_abre": -7.5,
-   "total": [
-    217.5,
-    -107,
-    -113
-   ],
-   "total_abre": 221.5
-  }
+  "momios": null
  },
  {
   "id": "401937101",
@@ -148,10 +125,10 @@
   "visita": "LAL",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Oklahoma City Thunder",
   "visita_espn": "Los Angeles Lakers",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Paycom Center",
   "records": {
    "home": [
@@ -165,30 +142,7 @@
     "9-3"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    -121,
-    103
-   ],
-   "ml_abre": [
-    115,
-    -136
-   ],
-   "spread": [
-    -1.5,
-    -112,
-    1.5,
-    -108
-   ],
-   "spread_abre": 2.5,
-   "total": [
-    223.5,
-    -115,
-    -105
-   ],
-   "total_abre": 223.5
-  }
+  "momios": null
  },
  {
   "id": "401937102",
@@ -388,18 +342,18 @@
   "momios": {
    "casa": "Draft Kings",
    "ml": [
-    124,
-    -147
+    146,
+    -174
    ],
    "ml_abre": [
     151,
     -180
    ],
    "spread": [
-    3.5,
-    -115,
-    -3.5,
-    -105
+    4.5,
+    -110,
+    -4.5,
+    -110
    ],
    "spread_abre": 4.5,
    "total": [
@@ -1995,6 +1949,93 @@
     "17-5",
     "8-2",
     "9-3"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910130",
+  "utc": "2026-12-18T00:00Z",
+  "fecha": "2026-12-17",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "IND",
+  "visita": "POR",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Indiana Pacers",
+  "visita_espn": "Portland Trail Blazers",
+  "revisado": false,
+  "estadio": "Gainbridge Fieldhouse",
+  "records": {
+   "home": [
+    "8-14",
+    "3-6",
+    "5-7"
+   ],
+   "away": [
+    "15-8",
+    "7-4",
+    "8-4"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910131",
+  "utc": "2026-12-18T00:00Z",
+  "fecha": "2026-12-17",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "PHI",
+  "visita": "DAL",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Philadelphia 76ers",
+  "visita_espn": "Dallas Mavericks",
+  "revisado": false,
+  "estadio": "Xfinity Mobile Arena",
+  "records": {
+   "home": [
+    "18-6",
+    "10-3",
+    "8-3"
+   ],
+   "away": [
+    "12-10",
+    "7-5",
+    "5-5"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910132",
+  "utc": "2026-12-18T02:00Z",
+  "fecha": "2026-12-17",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "DEN",
+  "visita": "ATL",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Denver Nuggets",
+  "visita_espn": "Atlanta Hawks",
+  "revisado": false,
+  "estadio": "Ball Arena",
+  "records": {
+   "home": [
+    "11-9",
+    "4-4",
+    "6-5"
+   ],
+   "away": [
+    "14-8",
+    "6-4",
+    "8-4"
    ]
   },
   "momios": null
