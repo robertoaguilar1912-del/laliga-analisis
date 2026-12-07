@@ -5,7 +5,7 @@
   "estadio": "Atanasio Girardot",
   "local_espn": "Independiente Medellín",
   "visita_espn": "Atlético Nacional",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "playoffs---semifinals",
   "neutral": false,
   "momios": {
@@ -150,19 +150,19 @@
  },
  {
   "id": "401937614",
-  "utc": "2026-12-06T23:30Z",
+  "utc": "2026-12-07T00:00Z",
   "estadio": "Palogrande",
   "local_espn": "Once Caldas",
   "visita_espn": "Independiente Santa Fe",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "tipo": "playoffs---semifinals",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -110,
-    245,
-    285
+    -120,
+    240,
+    310
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -172,11 +172,11 @@
    "spread": [
     [
      "-0.5",
-     -115
+     -125
     ],
     [
      "+0.5",
-     -120
+     -110
     ]
    ]
   },
