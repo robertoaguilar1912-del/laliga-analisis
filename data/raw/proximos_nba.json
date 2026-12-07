@@ -1,34 +1,5 @@
 [
  {
-  "id": "401937098",
-  "utc": "2026-12-06T23:00Z",
-  "fecha": "2026-12-06",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "CLE",
-  "visita": "ORL",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Cleveland Cavaliers",
-  "visita_espn": "Orlando Magic",
-  "revisado": false,
-  "estadio": "Rocket Arena",
-  "records": {
-   "home": [
-    "10-12",
-    "7-5",
-    "3-7"
-   ],
-   "away": [
-    "10-10",
-    "1-6",
-    "9-4"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401937099",
   "utc": "2026-12-06T23:00Z",
   "fecha": "2026-12-06",
@@ -67,7 +38,7 @@
   "visita": "LAC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Minnesota Timberwolves",
   "visita_espn": "LA Clippers",
   "revisado": false,
@@ -146,7 +117,7 @@
    "casa": "DraftKings",
    "ml": [
     -880,
-    600
+    599
    ],
    "ml_abre": [
     -640,
@@ -161,8 +132,8 @@
    "spread_abre": -14.5,
    "total": [
     230.5,
-    -112,
-    -108
+    -115,
+    -105
    ],
    "total_abre": 228.5
   }
@@ -194,7 +165,30 @@
     "6-4"
    ]
   },
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -114,
+    -104
+   ],
+   "ml_abre": [
+    -114,
+    -104
+   ],
+   "spread": [
+    -1.5,
+    -106,
+    1.5,
+    -114
+   ],
+   "spread_abre": -1.5,
+   "total": [
+    237.5,
+    -110,
+    -110
+   ],
+   "total_abre": 237.5
+  }
  },
  {
   "id": "401937104",
@@ -433,9 +427,9 @@
   "estadio": "Kia Center",
   "records": {
    "home": [
-    "10-10",
+    "11-10",
     "1-6",
-    "9-4"
+    "10-4"
    ],
    "away": [
     "8-13",
@@ -554,8 +548,8 @@
     "6-4"
    ],
    "away": [
-    "10-12",
-    "7-5",
+    "10-13",
+    "7-6",
     "3-7"
    ]
   },
@@ -844,9 +838,9 @@
     "8-3"
    ],
    "away": [
-    "10-10",
+    "11-10",
     "1-6",
-    "9-4"
+    "10-4"
    ]
   },
   "momios": null
@@ -868,8 +862,8 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "10-12",
-    "7-5",
+    "10-13",
+    "7-6",
     "3-7"
    ],
    "away": [
@@ -1245,9 +1239,9 @@
   "estadio": "Kia Center",
   "records": {
    "home": [
-    "10-10",
+    "11-10",
     "1-6",
-    "9-4"
+    "10-4"
    ],
    "away": [
     "18-6",
@@ -1506,8 +1500,8 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "10-12",
-    "7-5",
+    "10-13",
+    "7-6",
     "3-7"
    ],
    "away": [
@@ -1680,13 +1674,13 @@
   "estadio": "Kia Center",
   "records": {
    "home": [
-    "10-10",
+    "11-10",
     "1-6",
-    "9-4"
+    "10-4"
    ],
    "away": [
-    "10-12",
-    "7-5",
+    "10-13",
+    "7-6",
     "3-7"
    ]
   },
