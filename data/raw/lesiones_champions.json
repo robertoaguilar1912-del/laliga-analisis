@@ -221,16 +221,6 @@
  },
  {
   "equipo": "Sporting CP",
-  "jugador": "F. Ioannidis",
-  "tipo": "Missing Fixture",
-  "motivo": "Inactive",
-  "fecha": "2026-12-08",
-  "fixture": 1635615,
-  "equipo_id": 228,
-  "jugador_id": 26965
- },
- {
-  "equipo": "Sporting CP",
   "jugador": "N. Santos",
   "tipo": "Missing Fixture",
   "motivo": "Knee Injury",
@@ -318,16 +308,6 @@
   "fixture": 1635618,
   "equipo_id": 85,
   "jugador_id": 606062
- },
- {
-  "equipo": "Paris Saint Germain",
-  "jugador": "F. Ruiz",
-  "tipo": "Missing Fixture",
-  "motivo": "Thigh Injury",
-  "fecha": "2026-12-08",
-  "fixture": 1635618,
-  "equipo_id": 85,
-  "jugador_id": 328
  },
  {
   "equipo": "Barcelona",
@@ -671,16 +651,6 @@
  },
  {
   "equipo": "Manchester United",
-  "jugador": "M. de Ligt",
-  "tipo": "Questionable",
-  "motivo": "Injury",
-  "fecha": "2026-12-08",
-  "fixture": 1635696,
-  "equipo_id": 33,
-  "jugador_id": 532
- },
- {
-  "equipo": "Manchester United",
   "jugador": "H. Maguire",
   "tipo": "Questionable",
   "motivo": "Injury",
@@ -753,11 +723,21 @@
   "equipo": "RB Leipzig",
   "jugador": "M. Esteve",
   "tipo": "Questionable",
-  "motivo": "Injury",
+  "motivo": "Face Injury",
   "fecha": "2026-12-08",
   "fixture": 1635696,
   "equipo_id": 173,
   "jugador_id": 179400
+ },
+ {
+  "equipo": "RB Leipzig",
+  "jugador": "N. Seiwald",
+  "tipo": "Questionable",
+  "motivo": "Calf Injury",
+  "fecha": "2026-12-08",
+  "fixture": 1635696,
+  "equipo_id": 173,
+  "jugador_id": 7328
  },
  {
   "equipo": "Napoli",
@@ -818,16 +798,6 @@
   "fixture": 1635699,
   "equipo_id": 492,
   "jugador_id": 347395
- },
- {
-  "equipo": "Napoli",
-  "jugador": "K. De Bruyne",
-  "tipo": "Questionable",
-  "motivo": "Muscle Injury",
-  "fecha": "2026-12-08",
-  "fixture": 1635699,
-  "equipo_id": 492,
-  "jugador_id": 629
  },
  {
   "equipo": "Club Brugge KV",
@@ -1030,6 +1000,26 @@
   "jugador_id": 336695
  },
  {
+  "equipo": "Arsenal",
+  "jugador": "B. Saka",
+  "tipo": "Missing Fixture",
+  "motivo": "Thigh Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635610,
+  "equipo_id": 42,
+  "jugador_id": 1460
+ },
+ {
+  "equipo": "Arsenal",
+  "jugador": "M. Zubimendi",
+  "tipo": "Missing Fixture",
+  "motivo": "Muscle Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635610,
+  "equipo_id": 42,
+  "jugador_id": 47315
+ },
+ {
   "equipo": "Real Madrid",
   "jugador": "R. Asencio",
   "tipo": "Missing Fixture",
@@ -1058,6 +1048,156 @@
   "fixture": 1635610,
   "equipo_id": 541,
   "jugador_id": 10009
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "W. Anton",
+  "tipo": "Missing Fixture",
+  "motivo": "Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 25368
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "E. Can",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 864
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "S. Inacio",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 478991
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "K. Karetsas",
+  "tipo": "Missing Fixture",
+  "motivo": "Ankle Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 404891
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "G. Konstantelias",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury - ACL",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 162410
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "J. Lerma",
+  "tipo": "Missing Fixture",
+  "motivo": "Muscle Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 465666
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "L. Reggiani",
+  "tipo": "Missing Fixture",
+  "motivo": "Foot Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 568225
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "D. Svensson",
+  "tipo": "Missing Fixture",
+  "motivo": "Hip Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 198654
+ },
+ {
+  "equipo": "Borussia Dortmund",
+  "jugador": "J. Ryerson",
+  "tipo": "Questionable",
+  "motivo": "Illness",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 165,
+  "jugador_id": 24845
+ },
+ {
+  "equipo": "Inter",
+  "jugador": "A. Bastoni",
+  "tipo": "Missing Fixture",
+  "motivo": "Muscle Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 505,
+  "jugador_id": 31009
+ },
+ {
+  "equipo": "Inter",
+  "jugador": "H. Calhanoglu",
+  "tipo": "Missing Fixture",
+  "motivo": "Muscle Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635650,
+  "equipo_id": 505,
+  "jugador_id": 1640
+ },
+ {
+  "equipo": "Lask Linz",
+  "jugador": "A. Andrade",
+  "tipo": "Missing Fixture",
+  "motivo": "Ankle Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635676,
+  "equipo_id": 1026,
+  "jugador_id": 7197
+ },
+ {
+  "equipo": "Lask Linz",
+  "jugador": "K. Cheikne",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635676,
+  "equipo_id": 1026,
+  "jugador_id": 558335
+ },
+ {
+  "equipo": "Lask Linz",
+  "jugador": "R. Harakate",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury - ACL",
+  "fecha": "2026-12-09",
+  "fixture": 1635676,
+  "equipo_id": 1026,
+  "jugador_id": 329612
+ },
+ {
+  "equipo": "Lask Linz",
+  "jugador": "A. Smakaj",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635676,
+  "equipo_id": 1026,
+  "jugador_id": 348168
  },
  {
   "equipo": "Fenerbahçe",
@@ -1108,6 +1248,96 @@
   "fixture": 1635676,
   "equipo_id": 611,
   "jugador_id": 50097
+ },
+ {
+  "equipo": "Lens",
+  "jugador": "S. Baidoo",
+  "tipo": "Missing Fixture",
+  "motivo": "Illness",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 116,
+  "jugador_id": 322984
+ },
+ {
+  "equipo": "Lens",
+  "jugador": "J. Chavez",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 116,
+  "jugador_id": 237191
+ },
+ {
+  "equipo": "Lens",
+  "jugador": "Diarra",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 116,
+  "jugador_id": 692232
+ },
+ {
+  "equipo": "Lens",
+  "jugador": "O. Edouard",
+  "tipo": "Missing Fixture",
+  "motivo": "Groin Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 116,
+  "jugador_id": 1135
+ },
+ {
+  "equipo": "Lens",
+  "jugador": "I. Jourdren",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 116,
+  "jugador_id": 497661
+ },
+ {
+  "equipo": "Lens",
+  "jugador": "M. Nawrocki",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury - ACL",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 116,
+  "jugador_id": 178708
+ },
+ {
+  "equipo": "Bodo/Glimt",
+  "jugador": "H. Evjen",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 327,
+  "jugador_id": 39065
+ },
+ {
+  "equipo": "Bodo/Glimt",
+  "jugador": "A. Mikkelsen",
+  "tipo": "Missing Fixture",
+  "motivo": "Groin Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 327,
+  "jugador_id": 39360
+ },
+ {
+  "equipo": "Bodo/Glimt",
+  "jugador": "J. Kitolano",
+  "tipo": "Questionable",
+  "motivo": "Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635680,
+  "equipo_id": 327,
+  "jugador_id": 39091
  },
  {
   "equipo": "Liverpool",
@@ -1200,6 +1430,36 @@
   "jugador_id": 407032
  },
  {
+  "equipo": "FC Porto",
+  "jugador": "D. Prpic",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635687,
+  "equipo_id": 212,
+  "jugador_id": 340572
+ },
+ {
+  "equipo": "FC Porto",
+  "jugador": "C. Smalling",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635687,
+  "equipo_id": 212,
+  "jugador_id": 892
+ },
+ {
+  "equipo": "FC Porto",
+  "jugador": "V. Sousa",
+  "tipo": "Missing Fixture",
+  "motivo": "Leg Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635687,
+  "equipo_id": 212,
+  "jugador_id": 325830
+ },
+ {
   "equipo": "PSV Eindhoven",
   "jugador": "Mauro Junior",
   "tipo": "Missing Fixture",
@@ -1208,6 +1468,16 @@
   "fixture": 1635706,
   "equipo_id": 197,
   "jugador_id": 233
+ },
+ {
+  "equipo": "PSV Eindhoven",
+  "jugador": "S. Mijnans",
+  "tipo": "Missing Fixture",
+  "motivo": "Calf Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635706,
+  "equipo_id": 197,
+  "jugador_id": 37438
  },
  {
   "equipo": "PSV Eindhoven",
@@ -1250,13 +1520,143 @@
   "jugador_id": 37890
  },
  {
-  "equipo": "PSV Eindhoven",
-  "jugador": "S. Mijnans",
+  "equipo": "Atletico Madrid",
+  "jugador": "A. Lookman",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635706,
+  "equipo_id": 530,
+  "jugador_id": 18767
+ },
+ {
+  "equipo": "Atletico Madrid",
+  "jugador": "A. Sorloth",
+  "tipo": "Missing Fixture",
+  "motivo": "Calf Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635706,
+  "equipo_id": 530,
+  "jugador_id": 8492
+ },
+ {
+  "equipo": "Atletico Madrid",
+  "jugador": "G. Simeone",
   "tipo": "Questionable",
   "motivo": "Injury",
   "fecha": "2026-12-09",
   "fixture": 1635706,
-  "equipo_id": 197,
-  "jugador_id": 37438
+  "equipo_id": 530,
+  "jugador_id": 323935
+ },
+ {
+  "equipo": "VfB Stuttgart",
+  "jugador": "J. Chabot",
+  "tipo": "Missing Fixture",
+  "motivo": "Thigh Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 172,
+  "jugador_id": 38112
+ },
+ {
+  "equipo": "VfB Stuttgart",
+  "jugador": "J. Diehl",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 172,
+  "jugador_id": 287927
+ },
+ {
+  "equipo": "VfB Stuttgart",
+  "jugador": "S. Drljaca",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 172,
+  "jugador_id": 178217
+ },
+ {
+  "equipo": "VfB Stuttgart",
+  "jugador": "F. Jeltsch",
+  "tipo": "Missing Fixture",
+  "motivo": "Muscle Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 172,
+  "jugador_id": 394734
+ },
+ {
+  "equipo": "VfB Stuttgart",
+  "jugador": "M. Mittelstadt",
+  "tipo": "Missing Fixture",
+  "motivo": "Muscle Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 172,
+  "jugador_id": 25342
+ },
+ {
+  "equipo": "VfB Stuttgart",
+  "jugador": "Y. Spalt",
+  "tipo": "Missing Fixture",
+  "motivo": "Hip Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 172,
+  "jugador_id": 535120
+ },
+ {
+  "equipo": "VfB Stuttgart",
+  "jugador": "L. Stergiou",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 172,
+  "jugador_id": 48481
+ },
+ {
+  "equipo": "VfB Stuttgart",
+  "jugador": "D. Zagadou",
+  "tipo": "Missing Fixture",
+  "motivo": "Off the Roster",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 172,
+  "jugador_id": 13
+ },
+ {
+  "equipo": "Lille",
+  "jugador": "H. Igamane",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury - ACL",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 79,
+  "jugador_id": 306979
+ },
+ {
+  "equipo": "Lille",
+  "jugador": "T. Nianzou",
+  "tipo": "Missing Fixture",
+  "motivo": "Leg Injury",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 79,
+  "jugador_id": 133110
+ },
+ {
+  "equipo": "Lille",
+  "jugador": "T. Santos",
+  "tipo": "Missing Fixture",
+  "motivo": "Knee Injury - ACL",
+  "fecha": "2026-12-09",
+  "fixture": 1635740,
+  "equipo_id": 79,
+  "jugador_id": 379329
  }
 ]

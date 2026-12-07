@@ -74,7 +74,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "playoffs---semifinals",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -180,
+    270,
+    425
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -120,
+    -115
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -185
+    ],
+    [
+     "+0.5",
+     125
+    ]
+   ]
+  }
  },
  {
   "id": "401937810",
@@ -85,6 +107,28 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "playoffs---semifinals",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    105,
+    225,
+    230
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -115,
+    -125
+   ],
+   "spread": [
+    [
+     "-0.5",
+     100
+    ],
+    [
+     "+0.5",
+     -145
+    ]
+   ]
+  }
  }
 ]
