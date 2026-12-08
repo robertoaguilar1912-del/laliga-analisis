@@ -37,9 +37,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           activas() {
-            n=0
-            for st in pending queued waiting requested in_progress; do
-              n=$((n + $(gh api "repos/${{ github.repository }}/actions/workflows/actualizar.yml/runs?status=$st&per_page=5" --jq '.total_count' 2>/dev/null || echo 0)))
+            # las "en cola" solo cuentan si tienen menos de 30 min: el 7 dic 2026 una corrida quedó en cola sin trabajos (GitHub
+            # no la deja cancelar) y con ella el despertador no lanzó ninguna corrida en horas
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/actualizar.yml/runs?status=in_progress&per_page=5" --jq '.total_count' 2>/dev/null || echo 0)
+            for st in pending queued waiting requested; do
+              n=$((n + $(gh api "repos/${{ github.repository }}/actions/workflows/actualizar.yml/runs?status=$st&per_page=20" --jq '[.workflow_runs[] | select(now - (.created_at | fromdateiso8601) < 1800)] | length' 2>/dev/null || echo 0)))
             done
             echo $n
           }
