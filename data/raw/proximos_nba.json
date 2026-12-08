@@ -1,138 +1,5 @@
 [
  {
-  "id": "401937103",
-  "utc": "2026-12-08T00:00Z",
-  "fecha": "2026-12-07",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "IND",
-  "visita": "MIA",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Indiana Pacers",
-  "visita_espn": "Miami Heat",
-  "revisado": false,
-  "estadio": "Gainbridge Fieldhouse",
-  "records": {
-   "home": [
-    "8-14",
-    "3-6",
-    "5-7"
-   ],
-   "away": [
-    "14-7",
-    "8-3",
-    "6-4"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401937104",
-  "utc": "2026-12-08T00:30Z",
-  "fecha": "2026-12-07",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "TOR",
-  "visita": "CHA",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_SCHEDULED",
-  "local_espn": "Toronto Raptors",
-  "visita_espn": "Charlotte Hornets",
-  "revisado": true,
-  "estadio": "Scotiabank Arena",
-  "records": {
-   "home": [
-    "8-13",
-    "4-7",
-    "4-6"
-   ],
-   "away": [
-    "5-15",
-    "4-7",
-    "1-8"
-   ]
-  },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -224,
-    186
-   ],
-   "ml_abre": [
-    -212,
-    176
-   ],
-   "spread": [
-    -5.5,
-    -108,
-    5.5,
-    -112
-   ],
-   "spread_abre": -6.5,
-   "total": [
-    207.5,
-    -108,
-    -112
-   ],
-   "total_abre": 210.5
-  }
- },
- {
-  "id": "401937105",
-  "utc": "2026-12-08T01:00Z",
-  "fecha": "2026-12-07",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "CHI",
-  "visita": "BKN",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_SCHEDULED",
-  "local_espn": "Chicago Bulls",
-  "visita_espn": "Brooklyn Nets",
-  "revisado": true,
-  "estadio": "United Center",
-  "records": {
-   "home": [
-    "8-13",
-    "4-7",
-    "4-6"
-   ],
-   "away": [
-    "6-15",
-    "1-7",
-    "5-8"
-   ]
-  },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -125,
-    106
-   ],
-   "ml_abre": [
-    -138,
-    116
-   ],
-   "spread": [
-    -1.5,
-    -115,
-    1.5,
-    -105
-   ],
-   "spread_abre": -2.5,
-   "total": [
-    226.5,
-    -106,
-    -115
-   ],
-   "total_abre": 233.5
-  }
- },
- {
   "id": "401937106",
   "utc": "2026-12-08T01:00Z",
   "fecha": "2026-12-07",
@@ -142,10 +9,10 @@
   "visita": "GS",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "New Orleans Pelicans",
   "visita_espn": "Golden State Warriors",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Smoothie King Center",
   "records": {
    "home": [
@@ -159,30 +26,7 @@
     "2-8"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    121,
-    -143
-   ],
-   "ml_abre": [
-    121,
-    -143
-   ],
-   "spread": [
-    2.5,
-    -110,
-    -2.5,
-    -110
-   ],
-   "spread_abre": 3.5,
-   "total": [
-    234.5,
-    -105,
-    -115
-   ],
-   "total_abre": 228.5
-  }
+  "momios": null
  },
  {
   "id": "401937079",
@@ -214,18 +58,18 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    151,
-    -180
+    171,
+    -205
    ],
    "ml_abre": [
     151,
     -180
    ],
    "spread": [
-    4.5,
-    -112,
-    -4.5,
-    -108
+    5.5,
+    -115,
+    -5.5,
+    -105
    ],
    "spread_abre": 4.5,
    "total": [
@@ -305,9 +149,9 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-15",
+    "5-16",
     "4-7",
-    "1-8"
+    "1-9"
    ],
    "away": [
     "12-11",
@@ -339,8 +183,8 @@
     "10-4"
    ],
    "away": [
-    "8-13",
-    "4-7",
+    "8-14",
+    "4-8",
     "4-6"
    ]
   },
@@ -368,8 +212,8 @@
     "5-8"
    ],
    "away": [
-    "8-14",
-    "3-6",
+    "9-14",
+    "4-6",
     "5-7"
    ]
   },
@@ -421,9 +265,9 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "6-15",
+    "7-15",
     "1-7",
-    "5-8"
+    "6-8"
    ],
    "away": [
     "7-16",
@@ -450,9 +294,9 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "14-7",
+    "14-8",
     "8-3",
-    "6-4"
+    "6-5"
    ],
    "away": [
     "10-13",
@@ -484,8 +328,8 @@
     "1-10"
    ],
    "away": [
-    "8-13",
-    "4-7",
+    "9-13",
+    "5-7",
     "4-6"
    ]
   },
@@ -716,9 +560,9 @@
     "5-8"
    ],
    "away": [
-    "5-15",
+    "5-16",
     "4-7",
-    "1-8"
+    "1-9"
    ]
   },
   "momios": null
@@ -798,9 +642,9 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "14-7",
+    "14-8",
     "8-3",
-    "6-4"
+    "6-5"
    ],
    "away": [
     "12-11",
@@ -914,9 +758,9 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "6-15",
+    "7-15",
     "1-7",
-    "5-8"
+    "6-8"
    ],
    "away": [
     "15-8",
@@ -948,8 +792,8 @@
     "5-8"
    ],
    "away": [
-    "8-13",
-    "4-7",
+    "9-13",
+    "5-7",
     "4-6"
    ]
   },
@@ -972,8 +816,8 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "8-14",
-    "3-6",
+    "9-14",
+    "4-6",
     "5-7"
    ],
    "away": [
@@ -1001,8 +845,8 @@
   "estadio": "United Center",
   "records": {
    "home": [
-    "8-13",
-    "4-7",
+    "8-14",
+    "4-8",
     "4-6"
    ],
    "away": [
@@ -1088,13 +932,13 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-15",
+    "5-16",
     "4-7",
-    "1-8"
+    "1-9"
    ],
    "away": [
-    "8-13",
-    "4-7",
+    "9-13",
+    "5-7",
     "4-6"
    ]
   },
@@ -1122,9 +966,9 @@
     "8-3"
    ],
    "away": [
-    "6-15",
+    "7-15",
     "1-7",
-    "5-8"
+    "6-8"
    ]
   },
   "momios": null
@@ -1204,14 +1048,14 @@
   "estadio": "United Center",
   "records": {
    "home": [
-    "8-13",
-    "4-7",
+    "8-14",
+    "4-8",
     "4-6"
    ],
    "away": [
-    "14-7",
+    "14-8",
     "8-3",
-    "6-4"
+    "6-5"
    ]
   },
   "momios": null
@@ -1494,9 +1338,9 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-15",
+    "5-16",
     "4-7",
-    "1-8"
+    "1-9"
    ],
    "away": [
     "5-17",
@@ -1552,8 +1396,8 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "8-14",
-    "3-6",
+    "9-14",
+    "4-6",
     "5-7"
    ],
    "away": [
@@ -1610,9 +1454,9 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "6-15",
+    "7-15",
     "1-7",
-    "5-8"
+    "6-8"
    ],
    "away": [
     "12-10",
@@ -1639,8 +1483,8 @@
   "estadio": "Scotiabank Arena",
   "records": {
    "home": [
-    "8-13",
-    "4-7",
+    "9-13",
+    "5-7",
     "4-6"
    ],
    "away": [
@@ -1668,8 +1512,8 @@
   "estadio": "United Center",
   "records": {
    "home": [
-    "8-13",
-    "4-7",
+    "8-14",
+    "4-8",
     "4-6"
    ],
    "away": [
@@ -1702,9 +1546,9 @@
     "11-3"
    ],
    "away": [
-    "14-7",
+    "14-8",
     "8-3",
-    "6-4"
+    "6-5"
    ]
   },
   "momios": null
@@ -1842,8 +1686,8 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "8-14",
-    "3-6",
+    "9-14",
+    "4-6",
     "5-7"
    ],
    "away": [
@@ -1929,9 +1773,9 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-15",
+    "5-16",
     "4-7",
-    "1-8"
+    "1-9"
    ],
    "away": [
     "11-12",
@@ -1958,9 +1802,9 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "14-7",
+    "14-8",
     "8-3",
-    "6-4"
+    "6-5"
    ],
    "away": [
     "5-17",
@@ -2045,9 +1889,9 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "6-15",
+    "7-15",
     "1-7",
-    "5-8"
+    "6-8"
    ],
    "away": [
     "11-10",
@@ -2103,8 +1947,8 @@
   "estadio": "Scotiabank Arena",
   "records": {
    "home": [
-    "8-13",
-    "4-7",
+    "9-13",
+    "5-7",
     "4-6"
    ],
    "away": [
@@ -2253,8 +2097,8 @@
     "9-2"
    ],
    "away": [
-    "8-13",
-    "4-7",
+    "8-14",
+    "4-8",
     "4-6"
    ]
   },
