@@ -50,8 +50,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    100,
-    -125
+    -105,
+    -120
    ],
    "spread": [
     [
@@ -358,6 +358,138 @@
     [
      "+0.5",
      -205
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882758",
+  "utc": "2026-12-19T13:00Z",
+  "estadio": "Ramón Sánchez Pizjuán Stadium",
+  "local_espn": "Sevilla",
+  "visita_espn": "Racing Santander",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -205,
+    360,
+    450
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    130,
+    -175
+   ],
+   "spread": [
+    [
+     "-1.5",
+     115
+    ],
+    [
+     "+1.5",
+     -180
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882757",
+  "utc": "2026-12-19T15:15Z",
+  "estadio": "Mestalla Stadium",
+  "local_espn": "Valencia",
+  "visita_espn": "Espanyol",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    115,
+    225,
+    235
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    100,
+    -140
+   ],
+   "spread": [
+    [
+     "-0.5",
+     100
+    ],
+    [
+     "+0.5",
+     -155
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882760",
+  "utc": "2026-12-19T17:30Z",
+  "estadio": "El Sadar",
+  "local_espn": "Osasuna",
+  "visita_espn": "Villarreal",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    170,
+    260,
+    135
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -145,
+    110
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -185
+    ],
+    [
+     "-0.5",
+     120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401882762",
+  "utc": "2026-12-19T20:00Z",
+  "estadio": "Spotify Camp Nou",
+  "local_espn": "Barcelona",
+  "visita_espn": "Real Sociedad",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-laliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -900,
+    900,
+    1300
+   ],
+   "ou_linea": 4.5,
+   "ou": [
+    105,
+    -140
+   ],
+   "spread": [
+    [
+     "-2.5",
+     -135
+    ],
+    [
+     "+2.5",
+     -115
     ]
    ]
   }

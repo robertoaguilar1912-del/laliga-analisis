@@ -78,12 +78,12 @@
    "casa": "DraftKings",
    "ml": [
     145,
-    230,
+    235,
     175
    ],
    "ou_linea": 2.5,
    "ou": [
-    -125,
+    -120,
     -115
    ],
    "spread": [
@@ -93,7 +93,7 @@
     ],
     [
      "+0.5",
-     -200
+     -195
     ]
    ]
   }
@@ -225,6 +225,28 @@
   "estadio": "Sky Stadium",
   "local_espn": "Wellington Phoenix",
   "visita_espn": "Auckland FC",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401892120",
+  "utc": "2026-12-19T06:00Z",
+  "estadio": "Dolphin Stadium",
+  "local_espn": "Brisbane Roar FC",
+  "visita_espn": "Western Sydney Wanderers FC",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401892119",
+  "utc": "2026-12-19T08:40Z",
+  "estadio": "Melbourne Rectangular Stadium",
+  "local_espn": "Melbourne City FC",
+  "visita_espn": "Melbourne Victory",
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,
