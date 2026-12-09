@@ -12,7 +12,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Atlanta Hawks",
   "visita_espn": "Boston Celtics",
-  "revisado": true,
+  "revisado": false,
   "estadio": "State Farm Arena",
   "records": {
    "home": [
@@ -29,8 +29,8 @@
   "momios": {
    "casa": "Draft Kings",
    "ml": [
-    165,
-    -198
+    171,
+    -205
    ],
    "ml_abre": [
     151,
@@ -90,15 +90,15 @@
    ],
    "spread": [
     9.5,
-    -110,
+    -105,
     -9.5,
-    -110
+    -115
    ],
    "spread_abre": 7.5,
    "total": [
-    217.5,
-    -109,
-    -111
+    216.5,
+    -110,
+    -110
    ],
    "total_abre": 215.5
   }
@@ -2071,6 +2071,122 @@
     "8-14",
     "4-8",
     "4-6"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910145",
+  "utc": "2026-12-19T23:00Z",
+  "fecha": "2026-12-19",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "CHA",
+  "visita": "POR",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Charlotte Hornets",
+  "visita_espn": "Portland Trail Blazers",
+  "revisado": false,
+  "estadio": "Spectrum Center",
+  "records": {
+   "home": [
+    "5-16",
+    "4-7",
+    "1-9"
+   ],
+   "away": [
+    "15-8",
+    "7-4",
+    "8-4"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910146",
+  "utc": "2026-12-20T00:00Z",
+  "fecha": "2026-12-19",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "ATL",
+  "visita": "ORL",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Atlanta Hawks",
+  "visita_espn": "Orlando Magic",
+  "revisado": false,
+  "estadio": "State Farm Arena",
+  "records": {
+   "home": [
+    "14-8",
+    "6-4",
+    "8-4"
+   ],
+   "away": [
+    "11-10",
+    "1-6",
+    "10-4"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910147",
+  "utc": "2026-12-20T01:00Z",
+  "fecha": "2026-12-19",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "DAL",
+  "visita": "CHI",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Dallas Mavericks",
+  "visita_espn": "Chicago Bulls",
+  "revisado": false,
+  "estadio": "American Airlines Center",
+  "records": {
+   "home": [
+    "12-10",
+    "7-5",
+    "5-5"
+   ],
+   "away": [
+    "8-14",
+    "4-8",
+    "4-6"
+   ]
+  },
+  "momios": null
+ },
+ {
+  "id": "401910148",
+  "utc": "2026-12-20T02:00Z",
+  "fecha": "2026-12-19",
+  "temporada": 2027,
+  "tipo": 2,
+  "local": "DEN",
+  "visita": "LAL",
+  "neutral": false,
+  "nota": "",
+  "estado": "STATUS_SCHEDULED",
+  "local_espn": "Denver Nuggets",
+  "visita_espn": "Los Angeles Lakers",
+  "revisado": false,
+  "estadio": "Ball Arena",
+  "records": {
+   "home": [
+    "12-9",
+    "5-4",
+    "6-5"
+   ],
+   "away": [
+    "18-5",
+    "8-2",
+    "10-3"
    ]
   },
   "momios": null
