@@ -5,7 +5,7 @@
   "estadio": "Estadio La Cartuja",
   "local_espn": "Real Betis",
   "visita_espn": "Como",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_HALFTIME",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -154,7 +154,7 @@
   "estadio": "Národny Futbalovy Stadión",
   "local_espn": "Slovan Bratislava",
   "visita_espn": "Shakhtar Donetsk",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_HALFTIME",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -507,9 +507,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    105,
+    110,
     285,
-    230
+    220
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -519,11 +519,11 @@
    "spread": [
     [
      "-0.5",
-     -105
+     100
     ],
     [
      "+0.5",
-     -135
+     -140
     ]
    ]
   }
