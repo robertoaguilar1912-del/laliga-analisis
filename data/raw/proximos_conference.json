@@ -1181,7 +1181,7 @@
   "estadio": "Papara Park",
   "local_espn": "Trabzonspor",
   "visita_espn": "Jablonec",
-  "estado": "STATUS_SECOND_HALF",
+  "estado": "STATUS_IN_PROGRESS",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1671,10 +1671,10 @@
     285,
     115
    ],
-   "ou_linea": 2.5,
+   "ou_linea": 3.5,
    "ou": [
-    -180,
-    140
+    130,
+    -165
    ],
    "spread": [
     [
@@ -1822,8 +1822,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -120,
-    -105
+    -115,
+    -110
    ],
    "spread": [
     [
@@ -1833,6 +1833,122 @@
     [
      "+0.5",
      -195
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Hajduk Split": [
+    [
+     "300713",
+     "Dali",
+     "SUB"
+    ],
+    [
+     "191253",
+     "Dante Stipica",
+     "SUB"
+    ],
+    [
+     "345481",
+     "Marin Soticek",
+     "SUB"
+    ],
+    [
+     "304749",
+     "Abdoulie Sanyang",
+     "SUB"
+    ],
+    [
+     "246836",
+     "Dennis Hadzikadunic",
+     "SUB"
+    ],
+    [
+     "238294",
+     "Dario Maresic",
+     "SUB"
+    ],
+    [
+     "299212",
+     "Alberto Del Moral",
+     "SUB"
+    ],
+    [
+     "363661",
+     "Simun Hrgovic",
+     "SUB"
+    ],
+    [
+     "358699",
+     "Mathieu Acapandié",
+     "SUB"
+    ],
+    [
+     "274574",
+     "Michele Sego",
+     "SUB"
+    ],
+    [
+     "344231",
+     "Khalil Fayad",
+     "SUB"
+    ]
+   ],
+   "FC Nordsjælland": [
+    [
+     "145645",
+     "Andreas Hansen",
+     "G"
+    ],
+    [
+     "241138",
+     "Victor Nelsson",
+     "D"
+    ],
+    [
+     "238412",
+     "Tobias Salquist",
+     "D"
+    ],
+    [
+     "372633",
+     "Noah Markmann",
+     "D"
+    ],
+    [
+     "238401",
+     "Mark Brink Christensen",
+     "M"
+    ],
+    [
+     "387494",
+     "Justin Janssen",
+     "M"
+    ],
+    [
+     "372632",
+     "Juho Lähteenmäki",
+     "M"
+    ],
+    [
+     "146803",
+     "Peter Ankersen",
+     "M"
+    ],
+    [
+     "312960",
+     "Runar Norheim",
+     "F"
+    ],
+    [
+     "299619",
+     "Ibrahim Adel",
+     "F"
+    ],
+    [
+     "402527",
+     "Hjalte Boe Rasmussen",
+     "F"
     ]
    ]
   }
@@ -1855,8 +1971,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -165,
-    130
+    -170,
+    135
    ],
    "spread": [
     [
@@ -1866,6 +1982,122 @@
     [
      "+0.5",
      135
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Heart of Midlothian": [
+    [
+     "178894",
+     "Blair Spittal",
+     "SUB"
+    ],
+    [
+     "405624",
+     "Cláudio Braga",
+     "SUB"
+    ],
+    [
+     "367663",
+     "Jordi Altena",
+     "SUB"
+    ],
+    [
+     "198906",
+     "Stuart Findlay",
+     "SUB"
+    ],
+    [
+     "315335",
+     "Pierre Landry Kabore",
+     "SUB"
+    ],
+    [
+     "407780",
+     "Sabah Kerjota",
+     "SUB"
+    ],
+    [
+     "225632",
+     "Jamie McCart",
+     "SUB"
+    ],
+    [
+     "252741",
+     "Christian Borchgrevink",
+     "SUB"
+    ],
+    [
+     "408614",
+     "Laurent Mendy",
+     "SUB"
+    ],
+    [
+     "271194",
+     "Joshua McPake",
+     "SUB"
+    ],
+    [
+     "277882",
+     "Beau Reus",
+     "SUB"
+    ]
+   ],
+   "Borac Banja Luka": [
+    [
+     "401246",
+     "Mladen Jurkas",
+     "G"
+    ],
+    [
+     "3098715",
+     "Erik Riđan",
+     "D"
+    ],
+    [
+     "306809",
+     "Sinisa Sanicanin",
+     "D"
+    ],
+    [
+     "289600",
+     "Branimir Cipetic",
+     "D"
+    ],
+    [
+     "226123",
+     "Bart Meijers",
+     "D"
+    ],
+    [
+     "178607",
+     "Milos Jojic",
+     "M"
+    ],
+    [
+     "222967",
+     "Amer Hiros",
+     "M"
+    ],
+    [
+     "420872",
+     "Matej Deket",
+     "M"
+    ],
+    [
+     "305410",
+     "Luka Juricic",
+     "F"
+    ],
+    [
+     "344608",
+     "David Vukovic",
+     "F"
+    ],
+    [
+     "194772",
+     "Ante Roguljic",
+     "F"
     ]
    ]
   }
