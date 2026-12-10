@@ -5,7 +5,7 @@
   "estadio": "Parken Stadium",
   "local_espn": "F.C. København",
   "visita_espn": "FC Lugano",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1181,7 +1181,7 @@
   "estadio": "Papara Park",
   "local_espn": "Trabzonspor",
   "visita_espn": "Jablonec",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1336,9 +1336,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    220,
-    245,
-    125
+    225,
+    250,
+    120
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -1348,11 +1348,11 @@
    "spread": [
     [
      "+0.5",
-     -160
+     -155
     ],
     [
      "-0.5",
-     115
+     110
     ]
    ]
   }
@@ -1369,8 +1369,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -195,
-    330,
+    -205,
+    340,
     550
    ],
    "ou_linea": 2.5,
@@ -1386,6 +1386,122 @@
     [
      "+1.5",
      -180
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Brighton & Hove Albion": [
+    [
+     "291609",
+     "Bart Verbruggen",
+     "G"
+    ],
+    [
+     "216017",
+     "Olivier Boscagli",
+     "D"
+    ],
+    [
+     "289942",
+     "Michael Svoboda",
+     "D"
+    ],
+    [
+     "238318",
+     "Ferdi Kadioglu",
+     "D"
+    ],
+    [
+     "364962",
+     "Luka Vuskovic",
+     "D"
+    ],
+    [
+     "359400",
+     "Ibrahim Osman",
+     "M"
+    ],
+    [
+     "387489",
+     "Chema Andrés",
+     "M"
+    ],
+    [
+     "328011",
+     "Jack Hinshelwood",
+     "M"
+    ],
+    [
+     "304242",
+     "Yasin Ayari",
+     "M"
+    ],
+    [
+     "132659",
+     "Pascal Gross",
+     "M"
+    ],
+    [
+     "278061",
+     "Georginio Rutter",
+     "F"
+    ]
+   ],
+   "AS Monaco": [
+    [
+     "134169",
+     "Lukas Hradecky",
+     "G"
+    ],
+    [
+     "350525",
+     "Christian Mawissa",
+     "D"
+    ],
+    [
+     "155532",
+     "Eric Dier",
+     "D"
+    ],
+    [
+     "240660",
+     "Jordan Teze",
+     "D"
+    ],
+    [
+     "310640",
+     "Vanderson",
+     "M"
+    ],
+    [
+     "38721",
+     "Lamine Camara",
+     "M"
+    ],
+    [
+     "318389",
+     "Matthis Abline",
+     "M"
+    ],
+    [
+     "3124795",
+     "Anis Soubeir",
+     "M"
+    ],
+    [
+     "316559",
+     "Názinho",
+     "M"
+    ],
+    [
+     "222628",
+     "Denis Zakaria",
+     "M"
+    ],
+    [
+     "282643",
+     "Folarin Balogun",
+     "F"
     ]
    ]
   }
@@ -1421,6 +1537,122 @@
      120
     ]
    ]
+  },
+  "alineaciones": {
+   "Egnatia": [
+    [
+     "241783",
+     "Mario Dajsinani",
+     "G"
+    ],
+    [
+     "275672",
+     "Enea Bitri",
+     "D"
+    ],
+    [
+     "283819",
+     "Guillem Jaime",
+     "D"
+    ],
+    [
+     "406976",
+     "Numan Ajetovikj",
+     "D"
+    ],
+    [
+     "363993",
+     "Andrey Yago",
+     "D"
+    ],
+    [
+     "298407",
+     "Altin Kryeziu",
+     "M"
+    ],
+    [
+     "271044",
+     "Albano Aleksi",
+     "M"
+    ],
+    [
+     "231325",
+     "Fernando Medeiros",
+     "M"
+    ],
+    [
+     "3099337",
+     "Daniel Claude Junior Adjessa",
+     "F"
+    ],
+    [
+     "305350",
+     "Ildi Gruda",
+     "F"
+    ],
+    [
+     "304768",
+     "Alessandro Albanese",
+     "F"
+    ]
+   ],
+   "Kauno Zalgiris": [
+    [
+     "175221",
+     "Tomas Svedkauskas",
+     "G"
+    ],
+    [
+     "183003",
+     "Aldayr Hernández",
+     "D"
+    ],
+    [
+     "257351",
+     "Lirim Kastrati",
+     "D"
+    ],
+    [
+     "363446",
+     "Rokas Lekiatas",
+     "D"
+    ],
+    [
+     "305581",
+     "Nosa Iyobosa Edokpolor",
+     "D"
+    ],
+    [
+     "306197",
+     "Motiejus Burba",
+     "M"
+    ],
+    [
+     "359823",
+     "Yukiyoshi Karashima",
+     "M"
+    ],
+    [
+     "181777",
+     "Vykintas Slivka",
+     "M"
+    ],
+    [
+     "208767",
+     "Anthony Kalik",
+     "M"
+    ],
+    [
+     "305774",
+     "Joris Moutachy",
+     "M"
+    ],
+    [
+     "261131",
+     "Gabriel Debeljuh",
+     "F"
+    ]
+   ]
   }
  },
  {
@@ -1454,6 +1686,122 @@
      105
     ]
    ]
+  },
+  "alineaciones": {
+   "FC Thun": [
+    [
+     "275853",
+     "Niklas Steffen",
+     "G"
+    ],
+    [
+     "320852",
+     "Fabio Fehr",
+     "D"
+    ],
+    [
+     "199382",
+     "Marco Bürki",
+     "D"
+    ],
+    [
+     "214527",
+     "Nicolas Bürgy",
+     "D"
+    ],
+    [
+     "298020",
+     "Tom Strannegard",
+     "D"
+    ],
+    [
+     "334167",
+     "Nassim Zoukit",
+     "M"
+    ],
+    [
+     "305610",
+     "Nico Maier",
+     "M"
+    ],
+    [
+     "271429",
+     "Justin Roth",
+     "M"
+    ],
+    [
+     "304225",
+     "Nils Reichmuth",
+     "M"
+    ],
+    [
+     "259023",
+     "Brighton Labeau",
+     "F"
+    ],
+    [
+     "380351",
+     "Furkan Dursun",
+     "F"
+    ]
+   ],
+   "KAA Gent": [
+    [
+     "178363",
+     "Davy Roef",
+     "G"
+    ],
+    [
+     "305459",
+     "Maksim Paskotši",
+     "D"
+    ],
+    [
+     "310801",
+     "Tiago Araújo",
+     "D"
+    ],
+    [
+     "240517",
+     "Siebe van der Heyden",
+     "D"
+    ],
+    [
+     "308143",
+     "Matisse Samoise",
+     "D"
+    ],
+    [
+     "214439",
+     "Leo Da Silva Lopes",
+     "M"
+    ],
+    [
+     "299294",
+     "Abdelkahar Kadri",
+     "M"
+    ],
+    [
+     "313240",
+     "Mathias Delorge-Knieper",
+     "M"
+    ],
+    [
+     "399631",
+     "Hyllarion Goore",
+     "F"
+    ],
+    [
+     "325338",
+     "Momodou Sonko",
+     "F"
+    ],
+    [
+     "418988",
+     "Ibrahima Cisse",
+     "F"
+    ]
+   ]
   }
  },
  {
@@ -1474,8 +1822,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -130,
-    100
+    -120,
+    -105
    ],
    "spread": [
     [
@@ -1501,9 +1849,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -170,
-    330,
-    425
+    -175,
+    340,
+    450
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -1540,8 +1888,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -115,
-    -110
+    -110,
+    -115
    ],
    "spread": [
     [
@@ -1551,6 +1899,122 @@
     [
      "+0.5",
      -170
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Mjällby AIF": [
+    [
+     "151931",
+     "Alexander Lundin",
+     "G"
+    ],
+    [
+     "172917",
+     "Tom Pettersson",
+     "D"
+    ],
+    [
+     "356281",
+     "Abdullah Iqbal",
+     "D"
+    ],
+    [
+     "306289",
+     "Axel Norén",
+     "D"
+    ],
+    [
+     "357140",
+     "Villiam Granath",
+     "M"
+    ],
+    [
+     "305080",
+     "Martin Agnarsson",
+     "M"
+    ],
+    [
+     "303651",
+     "Viktor Gustafson",
+     "M"
+    ],
+    [
+     "192793",
+     "Jesper Gustavsson",
+     "M"
+    ],
+    [
+     "305758",
+     "Jeppe Kjaer Jensen",
+     "F"
+    ],
+    [
+     "315621",
+     "Mads Enggård",
+     "F"
+    ],
+    [
+     "282562",
+     "Ali Youssef",
+     "F"
+    ]
+   ],
+   "Pafos": [
+    [
+     "238952",
+     "Radoslaw Majecki",
+     "G"
+    ],
+    [
+     "98398",
+     "David Luiz",
+     "D"
+    ],
+    [
+     "186004",
+     "Ken Sema",
+     "D"
+    ],
+    [
+     "202422",
+     "David Goldar",
+     "D"
+    ],
+    [
+     "206782",
+     "Samy Mmaee",
+     "D"
+    ],
+    [
+     "314835",
+     "Gabriel Teixeira",
+     "M"
+    ],
+    [
+     "397119",
+     "Alexandre Brito",
+     "M"
+    ],
+    [
+     "155143",
+     "Pêpê",
+     "M"
+    ],
+    [
+     "333936",
+     "Lelê",
+     "F"
+    ],
+    [
+     "107995",
+     "João Correia",
+     "F"
+    ],
+    [
+     "36807",
+     "Anderson Silva",
+     "F"
     ]
    ]
   }
@@ -1584,6 +2048,122 @@
     [
      "-0.5",
      120
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Sint-Truidense": [
+    [
+     "327161",
+     "Leo Brian Kokubo",
+     "G"
+    ],
+    [
+     "222063",
+     "Visar Musliu",
+     "CD-L"
+    ],
+    [
+     "202728",
+     "Shogo Taniguchi",
+     "CD-R"
+    ],
+    [
+     "251089",
+     "Joederik Pupe",
+     "LB"
+    ],
+    [
+     "363541",
+     "Robert-Jan Vanwesemael",
+     "RB"
+    ],
+    [
+     "417984",
+     "Shion Shinkawa",
+     "AM"
+    ],
+    [
+     "241304",
+     "Abdoulage Sissako",
+     "LM"
+    ],
+    [
+     "336494",
+     "Nelson Ishiwatari",
+     "RM"
+    ],
+    [
+     "322244",
+     "Samed Bazdar",
+     "F"
+    ],
+    [
+     "330042",
+     "Ilias Sebaoui",
+     "AM-L"
+    ],
+    [
+     "291750",
+     "Nathanaël Mbuku",
+     "AM-R"
+    ]
+   ],
+   "Ajax Amsterdam": [
+    [
+     "238919",
+     "Maarten Paes",
+     "G"
+    ],
+    [
+     "333312",
+     "Anton Gaaei",
+     "D"
+    ],
+    [
+     "214401",
+     "Thilo Kehrer",
+     "D"
+    ],
+    [
+     "403588",
+     "Jofre Torrents",
+     "D"
+    ],
+    [
+     "305590",
+     "Youri Baas",
+     "D"
+    ],
+    [
+     "197628",
+     "Julian Brandt",
+     "M"
+    ],
+    [
+     "195226",
+     "Sofyan Amrabat",
+     "M"
+    ],
+    [
+     "168993",
+     "Davy Klaassen",
+     "M"
+    ],
+    [
+     "305372",
+     "Tolu Arokodare",
+     "F"
+    ],
+    [
+     "212231",
+     "Viktor Tsygankov",
+     "F"
+    ],
+    [
+     "403927",
+     "Abdellah Ouazane",
+     "F"
     ]
    ]
   }
