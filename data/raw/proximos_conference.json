@@ -154,7 +154,7 @@
   "estadio": "Estadio Coliseum",
   "local_espn": "Getafe",
   "visita_espn": "Inter D'Escaldes",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -303,7 +303,7 @@
   "estadio": "Mikheil Meskhi Stadioni",
   "local_espn": "Iberia 1999",
   "visita_espn": "Red Star Belgrade",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -452,7 +452,7 @@
   "estadio": "Tammelan Stadion",
   "local_espn": "KuPS Kuopio",
   "visita_espn": "CSKA Sofia",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -601,7 +601,7 @@
   "estadio": "Europa Point Stadium",
   "local_espn": "Lincoln Red Imps",
   "visita_espn": "FC Midtjylland",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -734,7 +734,7 @@
   "estadio": "Skonto Stadions",
   "local_espn": "Riga FC",
   "visita_espn": "Atalanta",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -883,7 +883,7 @@
   "estadio": "Europa-Park Stadion",
   "local_espn": "SC Freiburg",
   "visita_espn": "Panathinaikos",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1032,7 +1032,7 @@
   "estadio": "Brann Stadium",
   "local_espn": "SK Brann",
   "visita_espn": "Braga",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1181,7 +1181,7 @@
   "estadio": "Papara Park",
   "local_espn": "Trabzonspor",
   "visita_espn": "Jablonec",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_IN_PROGRESS",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1336,23 +1336,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    210,
-    250,
-    130
+    220,
+    245,
+    125
    ],
    "ou_linea": 2.5,
    "ou": [
-    -135,
-    105
+    -145,
+    115
    ],
    "spread": [
     [
      "+0.5",
-     -165
+     -160
     ],
     [
      "-0.5",
-     120
+     115
     ]
    ]
   }
@@ -1369,9 +1369,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -185,
-    320,
-    500
+    -195,
+    330,
+    550
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -1381,11 +1381,11 @@
    "spread": [
     [
      "-1.5",
-     145
+     130
     ],
     [
      "+1.5",
-     -205
+     -180
     ]
    ]
   }
@@ -1447,11 +1447,11 @@
    "spread": [
     [
      "+0.5",
-     -140
+     -145
     ],
     [
      "-0.5",
-     100
+     105
     ]
    ]
   }
@@ -1480,11 +1480,11 @@
    "spread": [
     [
      "-0.5",
-     145
+     140
     ],
     [
      "+0.5",
-     -200
+     -195
     ]
    ]
   }
@@ -1567,23 +1567,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    210,
+    185,
     275,
-    115
+    130
    ],
    "ou_linea": 3.5,
    "ou": [
-    125,
-    -155
+    115,
+    -150
    ],
    "spread": [
     [
      "+0.5",
-     -150
+     -170
     ],
     [
      "-0.5",
-     105
+     120
     ]
    ]
   }

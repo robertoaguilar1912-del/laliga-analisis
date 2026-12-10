@@ -5,7 +5,7 @@
   "estadio": "Lotto Park",
   "local_espn": "Anderlecht",
   "visita_espn": "TSG Hoffenheim",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -154,7 +154,7 @@
   "estadio": "Vazgen Sargsyan Republican Stadium",
   "local_espn": "Ararat-Armenia",
   "visita_espn": "NEC Nijmegen",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -303,7 +303,7 @@
   "estadio": "AFAS Stadion",
   "local_espn": "AZ Alkmaar",
   "visita_espn": "SK Sturm Graz",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -452,7 +452,7 @@
   "estadio": "Giulesti Stadium",
   "local_espn": "Hapoel Be'er",
   "visita_espn": "Juventus",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -601,7 +601,7 @@
   "estadio": "Stadion Miejski Bialystok",
   "local_espn": "Jagiellonia Bialystok",
   "visita_espn": "Crystal Palace",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -750,7 +750,7 @@
   "estadio": "Stade Vélodrome",
   "local_espn": "Marseille",
   "visita_espn": "Celta Vigo",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -899,7 +899,7 @@
   "estadio": "Stadion Z'dezele",
   "local_espn": "NK Celje",
   "visita_espn": "Olympiacos",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1048,7 +1048,7 @@
   "estadio": "GSP Stadium",
   "local_espn": "Omonia Nicosia",
   "visita_espn": "Celtic",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1197,7 +1197,7 @@
   "estadio": "Roazhon Park",
   "local_espn": "Stade Rennais",
   "visita_espn": "Dinamo Zagreb",
-  "estado": "STATUS_FIRST_HALF",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1352,23 +1352,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -115,
-    260,
-    330
+    -105,
+    245,
+    300
    ],
    "ou_linea": 2.5,
    "ou": [
-    100,
-    -120
+    -110,
+    -115
    ],
    "spread": [
     [
      "-0.5",
-     -125
+     -115
     ],
     [
      "+0.5",
-     -110
+     -125
     ]
    ]
   }
@@ -1385,9 +1385,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -320,
-    475,
-    800
+    -270,
+    425,
+    650
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -1397,11 +1397,11 @@
    "spread": [
     [
      "-1.5",
-     -125
+     -110
     ],
     [
      "+1.5",
-     -110
+     -130
     ]
    ]
   }
@@ -1418,8 +1418,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -245,
-    450,
+    -240,
+    425,
     550
    ],
    "ou_linea": 3.5,
@@ -1430,7 +1430,7 @@
    "spread": [
     [
      "-1.5",
-     -110
+     -105
     ],
     [
      "+1.5",
@@ -1451,23 +1451,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -1100,
-    1000,
-    2200
+    -1400,
+    1200,
+    2500
    ],
    "ou_linea": 3.5,
    "ou": [
-    -155,
-    125
+    -170,
+    135
    ],
    "spread": [
     [
      "-2.5",
-     -150
+     -175
     ],
     [
      "+2.5",
-     110
+     125
     ]
    ]
   }
@@ -1484,23 +1484,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    185,
-    260,
-    140
+    170,
+    255,
+    150
    ],
    "ou_linea": 2.5,
    "ou": [
-    -145,
+    -150,
     120
    ],
    "spread": [
     [
      "+0.5",
-     -175
+     -190
     ],
     [
      "-0.5",
-     125
+     135
     ]
    ]
   }
@@ -1523,8 +1523,8 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -105,
-    -120
+    100,
+    -125
    ],
    "spread": [
     [
@@ -1550,23 +1550,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    135,
-    250,
-    200
+    145,
+    240,
+    190
    ],
    "ou_linea": 2.5,
    "ou": [
-    -125,
-    100
+    -120,
+    -105
    ],
    "spread": [
     [
      "-0.5",
-     125
+     130
     ],
     [
      "+0.5",
-     -175
+     -185
     ]
    ]
   }
@@ -1616,9 +1616,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -650,
-    750,
-    1500
+    -600,
+    700,
+    1400
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -1628,11 +1628,11 @@
    "spread": [
     [
      "-2.5",
-     100
+     110
     ],
     [
      "+2.5",
-     -140
+     -150
     ]
    ]
   }
