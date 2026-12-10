@@ -18,7 +18,7 @@
    "ou_linea": 2.5,
    "ou": [
     -105,
-    -130
+    -135
    ],
    "spread": [
     [
@@ -116,17 +116,17 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -140,
-    -105
+    -135,
+    100
    ],
    "spread": [
     [
      "+0.5",
-     105
+     110
     ],
     [
      "-0.5",
-     -165
+     -160
     ]
    ]
   }
@@ -313,6 +313,39 @@
   "estadio": "Estádio Municipal de Arouca",
   "local_espn": "Arouca",
   "visita_espn": "Casa Pia",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-portuguese-primeira-liga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885361",
+  "utc": "2026-12-20T15:30Z",
+  "estadio": "Estádio da Madeira",
+  "local_espn": "C.D. Nacional",
+  "visita_espn": "Moreirense",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-portuguese-primeira-liga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885365",
+  "utc": "2026-12-20T18:00Z",
+  "estadio": "Estádio José Gomes",
+  "local_espn": "Estrela",
+  "visita_espn": "Maritimo",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-portuguese-primeira-liga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885359",
+  "utc": "2026-12-20T20:30Z",
+  "estadio": "Estádio de São Miguel",
+  "local_espn": "Santa Clara",
+  "visita_espn": "Vitória de Guimaraes",
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-portuguese-primeira-liga",
   "neutral": false,

@@ -149,7 +149,7 @@
    ],
    "ou_linea": 3.5,
    "ou": [
-    -110,
+    -105,
     -120
    ],
    "spread": [
@@ -159,7 +159,7 @@
     ],
     [
      "+1.5",
-     -125
+     -130
     ]
    ]
   }
@@ -275,23 +275,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    245,
-    300,
-    -125
+    255,
+    310,
+    -130
    ],
    "ou_linea": 3.5,
    "ou": [
     -115,
-    -120
+    -115
    ],
    "spread": [
     [
      "+0.5",
-     -110
+     -105
     ],
     [
      "-0.5",
-     -130
+     -135
     ]
    ]
   }
@@ -490,6 +490,105 @@
     [
      "+0.5",
      -160
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401884697",
+  "utc": "2026-12-20T14:30Z",
+  "estadio": "Europa-Park Stadion",
+  "local_espn": "SC Freiburg",
+  "visita_espn": "VfB Stuttgart",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-bundesliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    105,
+    250,
+    205
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    115,
+    -160
+   ],
+   "spread": [
+    [
+     "-0.5",
+     100
+    ],
+    [
+     "+0.5",
+     -150
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401884694",
+  "utc": "2026-12-20T16:30Z",
+  "estadio": "Stadion An der Alten Försterei",
+  "local_espn": "1. FC Union Berlin",
+  "visita_espn": "TSG Hoffenheim",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-bundesliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    220,
+    295,
+    -120
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    110,
+    -155
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -125
+    ],
+    [
+     "-0.5",
+     -125
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401884693",
+  "utc": "2026-12-20T18:30Z",
+  "estadio": "Veltins Arena",
+  "local_espn": "Schalke 04",
+  "visita_espn": "Borussia Mönchengladbach",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-german-bundesliga",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    120,
+    255,
+    175
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -175,
+    125
+   ],
+   "spread": [
+    [
+     "-0.5",
+     110
+    ],
+    [
+     "+0.5",
+     -170
     ]
    ]
   }
