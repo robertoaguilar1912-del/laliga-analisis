@@ -899,7 +899,7 @@
   "estadio": "Stadion Z'dezele",
   "local_espn": "NK Celje",
   "visita_espn": "Olympiacos",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "league-phase",
   "neutral": false,
   "momios": {
@@ -1358,7 +1358,7 @@
    ],
    "ou_linea": 2.5,
    "ou": [
-    -110,
+    -115,
     -110
    ],
    "spread": [
@@ -1369,6 +1369,122 @@
     [
      "+0.5",
      -125
+    ]
+   ]
+  },
+  "alineaciones": {
+   "AC Milan": [
+    [
+     "345637",
+     "Davide Bartesaghi",
+     "SUB"
+    ],
+    [
+     "309570",
+     "Koni De Winter",
+     "SUB"
+    ],
+    [
+     "303919",
+     "Filippo Terracciano",
+     "SUB"
+    ],
+    [
+     "307527",
+     "Yunus Musah",
+     "SUB"
+    ],
+    [
+     "322771",
+     "Omari Hutchinson",
+     "SUB"
+    ],
+    [
+     "303973",
+     "Ardon Jashari",
+     "SUB"
+    ],
+    [
+     "189026",
+     "Mike Maignan",
+     "SUB"
+    ],
+    [
+     "290375",
+     "Strahinja Pavlovic",
+     "SUB"
+    ],
+    [
+     "288896",
+     "Gonçalo Ramos",
+     "SUB"
+    ],
+    [
+     "377563",
+     "Francesco Camarda",
+     "SUB"
+    ],
+    [
+     "359754",
+     "Alphadjo Cissè",
+     "SUB"
+    ]
+   ],
+   "Sunderland": [
+    [
+     "301449",
+     "Robin Roefs",
+     "G"
+    ],
+    [
+     "166473",
+     "Thomas Meunier",
+     "D"
+    ],
+    [
+     "250543",
+     "Kevin Danso",
+     "D"
+    ],
+    [
+     "388070",
+     "Dayann Methalie",
+     "D"
+    ],
+    [
+     "191574",
+     "Luke O'Nien",
+     "D"
+    ],
+    [
+     "340645",
+     "Malick Fofana",
+     "M"
+    ],
+    [
+     "340240",
+     "Noah Sadiki",
+     "M"
+    ],
+    [
+     "410687",
+     "Jules Ahoka",
+     "M"
+    ],
+    [
+     "318090",
+     "Nilson Angulo",
+     "M"
+    ],
+    [
+     "360062",
+     "Chemsdine Talbi",
+     "M"
+    ],
+    [
+     "265915",
+     "Wilson Isidor",
+     "F"
     ]
    ]
   }
@@ -1385,14 +1501,14 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -270,
+    -260,
     425,
     650
    ],
    "ou_linea": 3.5,
    "ou": [
-    130,
-    -160
+    135,
+    -165
    ],
    "spread": [
     [
@@ -1401,7 +1517,7 @@
     ],
     [
      "+1.5",
-     -130
+     -135
     ]
    ]
   },
@@ -1534,9 +1650,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -240,
+    -230,
     425,
-    550
+    500
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -1546,11 +1662,11 @@
    "spread": [
     [
      "-1.5",
-     -105
+     100
     ],
     [
      "+1.5",
-     -135
+     -140
     ]
    ]
   },
@@ -1700,6 +1816,122 @@
     [
      "+3.5",
      -170
+    ]
+   ]
+  },
+  "alineaciones": {
+   "Benfica": [
+    [
+     "286109",
+     "Anatoliy Trubin",
+     "G"
+    ],
+    [
+     "265944",
+     "Alexander Bah",
+     "D"
+    ],
+    [
+     "332081",
+     "Alessandro Circati",
+     "D"
+    ],
+    [
+     "329691",
+     "Tomás Araújo",
+     "D"
+    ],
+    [
+     "329653",
+     "Samuel Dahl",
+     "D"
+    ],
+    [
+     "212900",
+     "Fredrik Aursnes",
+     "M"
+    ],
+    [
+     "313415",
+     "Andreas Schjelderup",
+     "M"
+    ],
+    [
+     "339191",
+     "Gianluca Prestianni",
+     "M"
+    ],
+    [
+     "224144",
+     "João Palhinha",
+     "M"
+    ],
+    [
+     "361355",
+     "Claudio Echeverri",
+     "M"
+    ],
+    [
+     "220819",
+     "Vangelis Pavlidis",
+     "F"
+    ]
+   ],
+   "OFI Crete": [
+    [
+     "243191",
+     "Zisis Karachalios",
+     "SUB"
+    ],
+    [
+     "312967",
+     "Nicolaos Athanasiou",
+     "SUB"
+    ],
+    [
+     "241991",
+     "Thanasis Androutsos",
+     "SUB"
+    ],
+    [
+     "310785",
+     "Thiago Thomas Nuss",
+     "SUB"
+    ],
+    [
+     "183154",
+     "Taxiarchis Fountas",
+     "SUB"
+    ],
+    [
+     "387672",
+     "Konstantinos Kostoulas",
+     "SUB"
+    ],
+    [
+     "187897",
+     "Andreas Bouchalakis",
+     "SUB"
+    ],
+    [
+     "316646",
+     "Kresimir Krizmanic",
+     "SUB"
+    ],
+    [
+     "283144",
+     "Nikos Christogeorgos",
+     "SUB"
+    ],
+    [
+     "229392",
+     "Aitor Cantalapiedra",
+     "SUB"
+    ],
+    [
+     "261078",
+     "Christos Shelis",
+     "SUB"
     ]
    ]
   }
@@ -2014,9 +2246,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    145,
-    240,
-    190
+    150,
+    245,
+    180
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -2026,11 +2258,11 @@
    "spread": [
     [
      "-0.5",
-     130
+     135
     ],
     [
      "+0.5",
-     -185
+     -190
     ]
    ]
   },
@@ -2312,9 +2544,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -700,
-    750,
-    1600
+    -750,
+    800,
+    1700
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -2328,7 +2560,7 @@
     ],
     [
      "+2.5",
-     -135
+     -130
     ]
    ]
   }
