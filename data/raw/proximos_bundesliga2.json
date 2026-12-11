@@ -5,15 +5,31 @@
   "estadio": "MDCC-Arena",
   "local_espn": "1. FC Magdeburg",
   "visita_espn": "1. FC Nürnberg",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-27-german-2-bundesliga",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
+   "ml": [
+    -155,
+    330,
+    360
+   ],
    "ou_linea": 3.5,
-   "ou": null,
-   "spread": []
+   "ou": [
+    115,
+    -155
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -170
+    ],
+    [
+     "+0.5",
+     120
+    ]
+   ]
   },
   "alineaciones": {
    "1. FC Magdeburg": [
@@ -138,15 +154,31 @@
   "estadio": "SchücoArena",
   "local_espn": "Arminia Bielefeld",
   "visita_espn": "Kaiserslautern",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_SECOND_HALF",
   "tipo": "2026-27-german-2-bundesliga",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
+   "ml": [
+    -105,
+    245,
+    290
+   ],
    "ou_linea": 2.5,
-   "ou": null,
-   "spread": []
+   "ou": [
+    -105,
+    -125
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -115
+    ],
+    [
+     "+0.5",
+     -120
+    ]
+   ]
   },
   "alineaciones": {
    "Arminia Bielefeld": [
