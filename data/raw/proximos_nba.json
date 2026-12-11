@@ -9,7 +9,7 @@
   "visita": "NY",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Charlotte Hornets",
   "visita_espn": "New York Knicks",
   "revisado": false,
@@ -67,7 +67,7 @@
   "visita": "IND",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Washington Wizards",
   "visita_espn": "Indiana Pacers",
   "revisado": false,
@@ -183,10 +183,10 @@
   "visita": "TOR",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Milwaukee Bucks",
   "visita_espn": "Toronto Raptors",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Fiserv Forum",
   "records": {
    "home": [
@@ -200,30 +200,7 @@
     "4-6"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    232,
-    -285
-   ],
-   "ml_abre": [
-    217,
-    -264
-   ],
-   "spread": [
-    7.5,
-    -114,
-    -7.5,
-    -106
-   ],
-   "spread_abre": 6.5,
-   "total": [
-    228.5,
-    -114,
-    -106
-   ],
-   "total_abre": 224.5
-  }
+  "momios": null
  },
  {
   "id": "401938765",
@@ -235,10 +212,10 @@
   "visita": "POR",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Dallas Mavericks",
   "visita_espn": "Portland Trail Blazers",
-  "revisado": true,
+  "revisado": false,
   "estadio": "American Airlines Center",
   "records": {
    "home": [
@@ -252,30 +229,7 @@
     "8-4"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -125,
-    106
-   ],
-   "ml_abre": [
-    -126,
-    106
-   ],
-   "spread": [
-    -1.5,
-    -114,
-    1.5,
-    -106
-   ],
-   "spread_abre": -1.5,
-   "total": [
-    226.5,
-    -114,
-    -106
-   ],
-   "total_abre": 226.5
-  }
+  "momios": null
  },
  {
   "id": "401937113",
@@ -367,16 +321,16 @@
     -114
    ],
    "spread": [
-    1.5,
-    -104,
-    -1.5,
-    -116
+    2.5,
+    -116,
+    -2.5,
+    -104
    ],
    "spread_abre": 1.5,
    "total": [
-    234.5,
-    -107,
-    -113
+    233.5,
+    -113,
+    -107
    ],
    "total_abre": 231.5
   }
