@@ -29,35 +29,6 @@
   "momios": null
  },
  {
-  "id": "401937111",
-  "utc": "2026-12-11T00:30Z",
-  "fecha": "2026-12-10",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "MIA",
-  "visita": "CLE",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Miami Heat",
-  "visita_espn": "Cleveland Cavaliers",
-  "revisado": false,
-  "estadio": "Kaseya Center",
-  "records": {
-   "home": [
-    "14-8",
-    "8-3",
-    "6-5"
-   ],
-   "away": [
-    "10-13",
-    "7-6",
-    "3-7"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401937112",
   "utc": "2026-12-11T01:00Z",
   "fecha": "2026-12-10",
@@ -157,7 +128,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Golden State Warriors",
   "visita_espn": "Denver Nuggets",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Chase Center",
   "records": {
    "home": [
@@ -209,7 +180,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "Los Angeles Lakers",
   "visita_espn": "Utah Jazz",
-  "revisado": true,
+  "revisado": false,
   "estadio": "crypto.com Arena",
   "records": {
    "home": [
@@ -226,24 +197,24 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -217,
-    180
+    -243,
+    200
    ],
    "ml_abre": [
     -235,
     194
    ],
    "spread": [
-    -5.5,
-    -114,
-    5.5,
-    -106
+    -6.5,
+    -107,
+    6.5,
+    -114
    ],
    "spread_abre": -6.5,
    "total": [
     224.5,
-    -106,
-    -114
+    -112,
+    -108
    ],
    "total_abre": 223.5
   }
@@ -258,10 +229,10 @@
   "visita": "MIN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Sacramento Kings",
   "visita_espn": "Minnesota Timberwolves",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Golden 1 Center",
   "records": {
    "home": [
@@ -275,30 +246,7 @@
     "8-2"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    343,
-    -440
-   ],
-   "ml_abre": [
-    293,
-    -368
-   ],
-   "spread": [
-    10.5,
-    -110,
-    -10.5,
-    -110
-   ],
-   "spread_abre": 9.5,
-   "total": [
-    216.5,
-    -115,
-    -105
-   ],
-   "total_abre": 218.5
-  }
+  "momios": null
  },
  {
   "id": "401937117",
@@ -500,9 +448,9 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "10-13",
+    "10-14",
     "7-6",
-    "3-7"
+    "3-8"
    ],
    "away": [
     "12-10",
@@ -529,8 +477,8 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "14-8",
-    "8-3",
+    "15-8",
+    "9-3",
     "6-5"
    ],
    "away": [
@@ -940,8 +888,8 @@
     "5-6"
    ],
    "away": [
-    "14-8",
-    "8-3",
+    "15-8",
+    "9-3",
     "6-5"
    ]
   },
@@ -1138,9 +1086,9 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "10-13",
+    "10-14",
     "7-6",
-    "3-7"
+    "3-8"
    ],
    "away": [
     "20-5",
@@ -1317,9 +1265,9 @@
     "10-4"
    ],
    "away": [
-    "10-13",
+    "10-14",
     "7-6",
-    "3-7"
+    "3-8"
    ]
   },
   "momios": null
@@ -1433,8 +1381,8 @@
     "11-3"
    ],
    "away": [
-    "14-8",
-    "8-3",
+    "15-8",
+    "9-3",
     "6-5"
    ]
   },
@@ -1689,8 +1637,8 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "14-8",
-    "8-3",
+    "15-8",
+    "9-3",
     "6-5"
    ],
    "away": [
@@ -1810,9 +1758,9 @@
     "9-3"
    ],
    "away": [
-    "10-13",
+    "10-14",
     "7-6",
-    "3-7"
+    "3-8"
    ]
   },
   "momios": null
@@ -2211,9 +2159,9 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "10-13",
+    "10-14",
     "7-6",
-    "3-7"
+    "3-8"
    ],
    "away": [
     "6-18",
@@ -2240,8 +2188,8 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "14-8",
-    "8-3",
+    "15-8",
+    "9-3",
     "6-5"
    ],
    "away": [
@@ -2443,9 +2391,9 @@
   "estadio": "Rocket Arena",
   "records": {
    "home": [
-    "10-13",
+    "10-14",
     "7-6",
-    "3-7"
+    "3-8"
    ],
    "away": [
     "13-11",
@@ -2530,8 +2478,8 @@
   "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "14-8",
-    "8-3",
+    "15-8",
+    "9-3",
     "6-5"
    ],
    "away": [
