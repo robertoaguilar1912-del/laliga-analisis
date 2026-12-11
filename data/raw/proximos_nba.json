@@ -1,63 +1,5 @@
 [
  {
-  "id": "401937112",
-  "utc": "2026-12-11T01:00Z",
-  "fecha": "2026-12-10",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "MIL",
-  "visita": "TOR",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Milwaukee Bucks",
-  "visita_espn": "Toronto Raptors",
-  "revisado": false,
-  "estadio": "Fiserv Forum",
-  "records": {
-   "home": [
-    "5-19",
-    "4-9",
-    "1-10"
-   ],
-   "away": [
-    "9-13",
-    "5-7",
-    "4-6"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401938765",
-  "utc": "2026-12-11T01:00Z",
-  "fecha": "2026-12-10",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "DAL",
-  "visita": "POR",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Dallas Mavericks",
-  "visita_espn": "Portland Trail Blazers",
-  "revisado": false,
-  "estadio": "American Airlines Center",
-  "records": {
-   "home": [
-    "12-10",
-    "7-5",
-    "5-5"
-   ],
-   "away": [
-    "15-8",
-    "7-4",
-    "8-4"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401937113",
   "utc": "2026-12-11T02:00Z",
   "fecha": "2026-12-10",
@@ -67,7 +9,7 @@
   "visita": "OKC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_HALFTIME",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Phoenix Suns",
   "visita_espn": "Oklahoma City Thunder",
   "revisado": false,
@@ -96,7 +38,7 @@
   "visita": "DEN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_END_PERIOD",
   "local_espn": "Golden State Warriors",
   "visita_espn": "Denver Nuggets",
   "revisado": false,
@@ -186,7 +128,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "LA Clippers",
   "visita_espn": "Houston Rockets",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Intuit Dome",
   "records": {
    "home": [
@@ -201,7 +143,7 @@
    ]
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
     319,
     -405
@@ -245,7 +187,7 @@
    "away": []
   },
   "momios": {
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "ml": [
     110,
     -130
@@ -291,8 +233,8 @@
     "11-3"
    ],
    "away": [
-    "5-19",
-    "4-9",
+    "5-20",
+    "4-10",
     "1-10"
    ]
   },
@@ -489,9 +431,9 @@
   "estadio": "Moda Center",
   "records": {
    "home": [
-    "15-8",
+    "15-9",
     "7-4",
-    "8-4"
+    "8-5"
    ],
    "away": [
     "14-9",
@@ -552,9 +494,9 @@
     "5-8"
    ],
    "away": [
-    "9-13",
+    "10-13",
     "5-7",
-    "4-6"
+    "5-6"
    ]
   },
   "momios": null
@@ -697,9 +639,9 @@
     "1-9"
    ],
    "away": [
-    "9-13",
+    "10-13",
     "5-7",
-    "4-6"
+    "5-6"
    ]
   },
   "momios": null
@@ -837,13 +779,13 @@
   "estadio": "American Airlines Center",
   "records": {
    "home": [
-    "12-10",
-    "7-5",
+    "13-10",
+    "8-5",
     "5-5"
    ],
    "away": [
-    "5-19",
-    "4-9",
+    "5-20",
+    "4-10",
     "1-10"
    ]
   },
@@ -1040,9 +982,9 @@
   "estadio": "Moda Center",
   "records": {
    "home": [
-    "15-8",
+    "15-9",
     "7-4",
-    "8-4"
+    "8-5"
    ],
    "away": [
     "12-9",
@@ -1219,8 +1161,8 @@
     "6-8"
    ],
    "away": [
-    "12-10",
-    "7-5",
+    "13-10",
+    "8-5",
     "5-5"
    ]
   },
@@ -1243,9 +1185,9 @@
   "estadio": "Scotiabank Arena",
   "records": {
    "home": [
-    "9-13",
+    "10-13",
     "5-7",
-    "4-6"
+    "5-6"
    ],
    "away": [
     "20-5",
@@ -1393,8 +1335,8 @@
     "5-4"
    ],
    "away": [
-    "5-19",
-    "4-9",
+    "5-20",
+    "4-10",
     "1-10"
    ]
   },
@@ -1451,9 +1393,9 @@
     "5-8"
    ],
    "away": [
-    "15-8",
+    "15-9",
     "7-4",
-    "8-4"
+    "8-5"
    ]
   },
   "momios": null
@@ -1480,8 +1422,8 @@
     "8-3"
    ],
    "away": [
-    "12-10",
-    "7-5",
+    "13-10",
+    "8-5",
     "5-5"
    ]
   },
@@ -1707,9 +1649,9 @@
   "estadio": "Scotiabank Arena",
   "records": {
    "home": [
-    "9-13",
+    "10-13",
     "5-7",
-    "4-6"
+    "5-6"
    ],
    "away": [
     "12-10",
@@ -1765,8 +1707,8 @@
   "estadio": "Fiserv Forum",
   "records": {
    "home": [
-    "5-19",
-    "4-9",
+    "5-20",
+    "4-10",
     "1-10"
    ],
    "away": [
@@ -2026,9 +1968,9 @@
   "estadio": "Scotiabank Arena",
   "records": {
    "home": [
-    "9-13",
+    "10-13",
     "5-7",
-    "4-6"
+    "5-6"
    ],
    "away": [
     "18-5",
@@ -2229,8 +2171,8 @@
   "estadio": "Fiserv Forum",
   "records": {
    "home": [
-    "5-19",
-    "4-9",
+    "5-20",
+    "4-10",
     "1-10"
    ],
    "away": [
@@ -2495,8 +2437,8 @@
     "10-2"
    ],
    "away": [
-    "5-19",
-    "4-9",
+    "5-20",
+    "4-10",
     "1-10"
    ]
   },
