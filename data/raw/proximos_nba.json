@@ -1,121 +1,5 @@
 [
  {
-  "id": "401937107",
-  "utc": "2026-12-11T00:00Z",
-  "fecha": "2026-12-10",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "CHA",
-  "visita": "NY",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Charlotte Hornets",
-  "visita_espn": "New York Knicks",
-  "revisado": false,
-  "estadio": "Spectrum Center",
-  "records": {
-   "home": [
-    "5-16",
-    "4-7",
-    "1-9"
-   ],
-   "away": [
-    "12-11",
-    "7-6",
-    "5-5"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401937108",
-  "utc": "2026-12-11T00:00Z",
-  "fecha": "2026-12-10",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "ORL",
-  "visita": "CHI",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Orlando Magic",
-  "visita_espn": "Chicago Bulls",
-  "revisado": false,
-  "estadio": "Kia Center",
-  "records": {
-   "home": [
-    "11-10",
-    "1-6",
-    "10-4"
-   ],
-   "away": [
-    "8-14",
-    "4-8",
-    "4-6"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401937109",
-  "utc": "2026-12-11T00:00Z",
-  "fecha": "2026-12-10",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "WSH",
-  "visita": "IND",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Washington Wizards",
-  "visita_espn": "Indiana Pacers",
-  "revisado": false,
-  "estadio": "Capital One Arena",
-  "records": {
-   "home": [
-    "8-15",
-    "3-7",
-    "5-8"
-   ],
-   "away": [
-    "9-14",
-    "4-6",
-    "5-7"
-   ]
-  },
-  "momios": null
- },
- {
-  "id": "401938680",
-  "utc": "2026-12-11T00:00Z",
-  "fecha": "2026-12-10",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "PHI",
-  "visita": "DET",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Philadelphia 76ers",
-  "visita_espn": "Detroit Pistons",
-  "revisado": false,
-  "estadio": "Xfinity Mobile Arena",
-  "records": {
-   "home": [
-    "18-6",
-    "10-3",
-    "8-3"
-   ],
-   "away": [
-    "14-8",
-    "6-5",
-    "8-3"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401937110",
   "utc": "2026-12-11T00:30Z",
   "fecha": "2026-12-10",
@@ -241,10 +125,10 @@
   "visita": "OKC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Phoenix Suns",
   "visita_espn": "Oklahoma City Thunder",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Mortgage Matchup Center",
   "records": {
    "home": [
@@ -258,30 +142,7 @@
     "5-8"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    140,
-    -166
-   ],
-   "ml_abre": [
-    133,
-    -158
-   ],
-   "spread": [
-    3.5,
-    -105,
-    -3.5,
-    -115
-   ],
-   "spread_abre": 2.5,
-   "total": [
-    222.5,
-    -113,
-    -107
-   ],
-   "total_abre": 222.5
-  }
+  "momios": null
  },
  {
   "id": "401937114",
@@ -311,7 +172,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     110,
     -130
@@ -321,16 +182,16 @@
     -114
    ],
    "spread": [
-    2.5,
-    -116,
-    -2.5,
-    -104
+    1.5,
+    -106,
+    -1.5,
+    -114
    ],
    "spread_abre": 1.5,
    "total": [
-    233.5,
-    -113,
-    -107
+    234.5,
+    -107,
+    -113
    ],
    "total_abre": 231.5
   }
@@ -363,26 +224,26 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    -238,
-    197
+    -217,
+    180
    ],
    "ml_abre": [
     -235,
     194
    ],
    "spread": [
-    -6.5,
-    -106,
-    6.5,
-    -114
+    -5.5,
+    -114,
+    5.5,
+    -106
    ],
    "spread_abre": -6.5,
    "total": [
-    223.5,
-    -107,
-    -113
+    224.5,
+    -106,
+    -114
    ],
    "total_abre": 223.5
   }
@@ -415,7 +276,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     343,
     -440
@@ -452,7 +313,7 @@
   "estado": "STATUS_SCHEDULED",
   "local_espn": "LA Clippers",
   "visita_espn": "Houston Rockets",
-  "revisado": false,
+  "revisado": true,
   "estadio": "Intuit Dome",
   "records": {
    "home": [
@@ -467,7 +328,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     319,
     -405
@@ -511,7 +372,7 @@
    "away": []
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     110,
     -130
@@ -581,13 +442,13 @@
   "estadio": "Capital One Arena",
   "records": {
    "home": [
-    "8-15",
-    "3-7",
+    "9-15",
+    "4-7",
     "5-8"
    ],
    "away": [
-    "5-16",
-    "4-7",
+    "5-17",
+    "4-8",
     "1-9"
    ]
   },
@@ -610,13 +471,13 @@
   "estadio": "Xfinity Mobile Arena",
   "records": {
    "home": [
-    "18-6",
-    "10-3",
+    "18-7",
+    "10-4",
     "8-3"
    ],
    "away": [
-    "11-10",
-    "1-6",
+    "11-11",
+    "1-7",
     "10-4"
    ]
   },
@@ -673,9 +534,9 @@
     "6-5"
    ],
    "away": [
-    "12-11",
+    "13-11",
     "7-6",
-    "5-5"
+    "6-5"
    ]
   },
   "momios": null
@@ -842,14 +703,14 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "9-14",
+    "9-15",
     "4-6",
-    "5-7"
+    "5-8"
    ],
    "away": [
-    "14-8",
+    "15-8",
     "6-5",
-    "8-3"
+    "9-3"
    ]
   },
   "momios": null
@@ -871,9 +732,9 @@
   "estadio": "United Center",
   "records": {
    "home": [
-    "8-14",
+    "9-14",
     "4-8",
-    "4-6"
+    "5-6"
    ],
    "away": [
     "18-5",
@@ -958,8 +819,8 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-16",
-    "4-7",
+    "5-17",
+    "4-8",
     "1-9"
    ],
    "away": [
@@ -987,9 +848,9 @@
   "estadio": "Little Caesars Arena",
   "records": {
    "home": [
-    "14-8",
+    "15-8",
     "6-5",
-    "8-3"
+    "9-3"
    ],
    "away": [
     "7-15",
@@ -1016,13 +877,13 @@
   "estadio": "Kia Center",
   "records": {
    "home": [
-    "11-10",
-    "1-6",
+    "11-11",
+    "1-7",
     "10-4"
    ],
    "away": [
-    "18-6",
-    "10-3",
+    "18-7",
+    "10-4",
     "8-3"
    ]
   },
@@ -1050,8 +911,8 @@
     "9-6"
    ],
    "away": [
-    "8-15",
-    "3-7",
+    "9-15",
+    "4-7",
     "5-8"
    ]
   },
@@ -1074,9 +935,9 @@
   "estadio": "United Center",
   "records": {
    "home": [
-    "8-14",
+    "9-14",
     "4-8",
-    "4-6"
+    "5-6"
    ],
    "away": [
     "14-8",
@@ -1166,9 +1027,9 @@
     "5-4"
    ],
    "away": [
-    "12-11",
+    "13-11",
     "7-6",
-    "5-5"
+    "6-5"
    ]
   },
   "momios": null
@@ -1340,8 +1201,8 @@
     "9-6"
    ],
    "away": [
-    "8-15",
-    "3-7",
+    "9-15",
+    "4-7",
     "5-8"
    ]
   },
@@ -1364,8 +1225,8 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-16",
-    "4-7",
+    "5-17",
+    "4-8",
     "1-9"
    ],
    "away": [
@@ -1393,9 +1254,9 @@
   "estadio": "Little Caesars Arena",
   "records": {
    "home": [
-    "14-8",
+    "15-8",
     "6-5",
-    "8-3"
+    "9-3"
    ],
    "away": [
     "10-12",
@@ -1422,9 +1283,9 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "9-14",
+    "9-15",
     "4-6",
-    "5-7"
+    "5-8"
    ],
    "away": [
     "12-10",
@@ -1451,8 +1312,8 @@
   "estadio": "Kia Center",
   "records": {
    "home": [
-    "11-10",
-    "1-6",
+    "11-11",
+    "1-7",
     "10-4"
    ],
    "away": [
@@ -1538,9 +1399,9 @@
   "estadio": "United Center",
   "records": {
    "home": [
-    "8-14",
+    "9-14",
     "4-8",
-    "4-6"
+    "5-6"
    ],
    "away": [
     "6-18",
@@ -1601,9 +1462,9 @@
     "3-7"
    ],
    "away": [
-    "12-11",
+    "13-11",
     "7-6",
-    "5-5"
+    "6-5"
    ]
   },
   "momios": null
@@ -1712,9 +1573,9 @@
   "estadio": "Gainbridge Fieldhouse",
   "records": {
    "home": [
-    "9-14",
+    "9-15",
     "4-6",
-    "5-7"
+    "5-8"
    ],
    "away": [
     "15-8",
@@ -1741,8 +1602,8 @@
   "estadio": "Xfinity Mobile Arena",
   "records": {
    "home": [
-    "18-6",
-    "10-3",
+    "18-7",
+    "10-4",
     "8-3"
    ],
    "away": [
@@ -1799,8 +1660,8 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-16",
-    "4-7",
+    "5-17",
+    "4-8",
     "1-9"
    ],
    "away": [
@@ -1857,14 +1718,14 @@
   "estadio": "Capital One Arena",
   "records": {
    "home": [
-    "8-15",
-    "3-7",
+    "9-15",
+    "4-7",
     "5-8"
    ],
    "away": [
-    "12-11",
+    "13-11",
     "7-6",
-    "5-5"
+    "6-5"
    ]
   },
   "momios": null
@@ -1920,8 +1781,8 @@
     "6-8"
    ],
    "away": [
-    "11-10",
-    "1-6",
+    "11-11",
+    "1-7",
     "10-4"
    ]
   },
@@ -1944,9 +1805,9 @@
   "estadio": "Little Caesars Arena",
   "records": {
    "home": [
-    "14-8",
+    "15-8",
     "6-5",
-    "8-3"
+    "9-3"
    ],
    "away": [
     "10-13",
@@ -2123,9 +1984,9 @@
     "10-2"
    ],
    "away": [
-    "8-14",
+    "9-14",
     "4-8",
-    "4-6"
+    "5-6"
    ]
   },
   "momios": null
@@ -2147,8 +2008,8 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-16",
-    "4-7",
+    "5-17",
+    "4-8",
     "1-9"
    ],
    "away": [
@@ -2181,8 +2042,8 @@
     "8-4"
    ],
    "away": [
-    "11-10",
-    "1-6",
+    "11-11",
+    "1-7",
     "10-4"
    ]
   },
@@ -2210,9 +2071,9 @@
     "5-5"
    ],
    "away": [
-    "8-14",
+    "9-14",
     "4-8",
-    "4-6"
+    "5-6"
    ]
   },
   "momios": null
@@ -2268,8 +2129,8 @@
     "6-8"
    ],
    "away": [
-    "8-15",
-    "3-7",
+    "9-15",
+    "4-7",
     "5-8"
    ]
   },
@@ -2471,9 +2332,9 @@
     "9-6"
    ],
    "away": [
-    "14-8",
+    "15-8",
     "6-5",
-    "8-3"
+    "9-3"
    ]
   },
   "momios": null
@@ -2529,9 +2390,9 @@
     "1-11"
    ],
    "away": [
-    "9-14",
+    "9-15",
     "4-6",
-    "5-7"
+    "5-8"
    ]
   },
   "momios": null
@@ -2553,13 +2414,13 @@
   "estadio": "Spectrum Center",
   "records": {
    "home": [
-    "5-16",
-    "4-7",
+    "5-17",
+    "4-8",
     "1-9"
    ],
    "away": [
-    "18-6",
-    "10-3",
+    "18-7",
+    "10-4",
     "8-3"
    ]
   },
@@ -2587,9 +2448,9 @@
     "3-7"
    ],
    "away": [
-    "12-11",
+    "13-11",
     "7-6",
-    "5-5"
+    "6-5"
    ]
   },
   "momios": null
@@ -2611,8 +2472,8 @@
   "estadio": "Kia Center",
   "records": {
    "home": [
-    "11-10",
-    "1-6",
+    "11-11",
+    "1-7",
     "10-4"
    ],
    "away": [
@@ -2674,9 +2535,9 @@
     "6-5"
    ],
    "away": [
-    "8-14",
+    "9-14",
     "4-8",
-    "4-6"
+    "5-6"
    ]
   },
   "momios": null
@@ -2790,9 +2651,9 @@
     "10-3"
    ],
    "away": [
-    "9-14",
+    "9-15",
     "4-6",
-    "5-7"
+    "5-8"
    ]
   },
   "momios": null
