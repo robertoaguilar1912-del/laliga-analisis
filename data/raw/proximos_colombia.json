@@ -8,7 +8,29 @@
   "estado": "STATUS_SCHEDULED",
   "tipo": "playoffs---finals",
   "neutral": false,
-  "momios": null
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -115,
+    225,
+    285
+   ],
+   "ou_linea": 2.5,
+   "ou": [
+    -110,
+    -130
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -120
+    ],
+    [
+     "+0.5",
+     -125
+    ]
+   ]
+  }
  },
  {
   "id": "401940757",
