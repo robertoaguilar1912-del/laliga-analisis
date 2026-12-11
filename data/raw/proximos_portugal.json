@@ -242,23 +242,23 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -550,
-    600,
-    1100
+    -650,
+    650,
+    1200
    ],
    "ou_linea": 3.5,
    "ou": [
-    130,
-    -180
+    125,
+    -175
    ],
    "spread": [
     [
-     "-1.5",
-     -180
+     "-2.5",
+     125
     ],
     [
-     "+1.5",
-     125
+     "+2.5",
+     -185
     ]
    ]
   }
@@ -346,6 +346,28 @@
   "estadio": "Estádio de São Miguel",
   "local_espn": "Santa Clara",
   "visita_espn": "Vitória de Guimaraes",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-portuguese-primeira-liga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885360",
+  "utc": "2026-12-21T18:45Z",
+  "estadio": "Estádio do Rio Ave",
+  "local_espn": "Rio Ave",
+  "visita_espn": "Benfica",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-portuguese-primeira-liga",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401885362",
+  "utc": "2026-12-21T20:45Z",
+  "estadio": "Estádio Municipal 22 de Junho",
+  "local_espn": "FC Famalicao",
+  "visita_espn": "FC Porto",
   "estado": "STATUS_SCHEDULED",
   "tipo": "2026-27-portuguese-primeira-liga",
   "neutral": false,

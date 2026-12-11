@@ -11,9 +11,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -135,
+    -140,
     295,
-    340
+    350
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -23,11 +23,11 @@
    "spread": [
     [
      "-0.5",
-     -145
+     -150
     ],
     [
      "+0.5",
-     105
+     110
     ]
    ]
   }
@@ -445,6 +445,17 @@
   "estadio": "Nou Estadi Castalia",
   "local_espn": "Castellón",
   "visita_espn": "Granada",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401883300",
+  "utc": "2026-12-21T19:30Z",
+  "estadio": "Balaidos",
+  "local_espn": "RC Celta Fortuna",
+  "visita_espn": "Eldense",
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,

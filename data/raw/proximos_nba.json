@@ -38,7 +38,7 @@
   "visita": "DEN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_END_PERIOD",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Golden State Warriors",
   "visita_espn": "Denver Nuggets",
   "revisado": false,
@@ -96,7 +96,7 @@
   "visita": "MIN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Sacramento Kings",
   "visita_espn": "Minnesota Timberwolves",
   "revisado": false,
@@ -125,7 +125,7 @@
   "visita": "HOU",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "LA Clippers",
   "visita_espn": "Houston Rockets",
   "revisado": false,
@@ -142,30 +142,7 @@
     "5-4"
    ]
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    319,
-    -405
-   ],
-   "ml_abre": [
-    319,
-    -405
-   ],
-   "spread": [
-    9.5,
-    -114,
-    -9.5,
-    -106
-   ],
-   "spread_abre": 9.5,
-   "total": [
-    220.5,
-    -108,
-    -112
-   ],
-   "total_abre": 220.5
-  }
+  "momios": null
  },
  {
   "id": "401909456",
@@ -1828,9 +1805,9 @@
     "1-9"
    ],
    "away": [
-    "15-8",
+    "15-9",
     "7-4",
-    "8-4"
+    "8-5"
    ]
   },
   "momios": null
@@ -1881,8 +1858,8 @@
   "estadio": "American Airlines Center",
   "records": {
    "home": [
-    "12-10",
-    "7-5",
+    "13-10",
+    "8-5",
     "5-5"
    ],
    "away": [
@@ -2321,9 +2298,9 @@
     "6-8"
    ],
    "away": [
-    "15-8",
+    "15-9",
     "7-4",
-    "8-4"
+    "8-5"
    ]
   },
   "momios": null

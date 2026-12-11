@@ -11,9 +11,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    140,
+    145,
     280,
-    165
+    155
    ],
    "ou_linea": 3.5,
    "ou": [
@@ -23,11 +23,11 @@
    "spread": [
     [
      "-0.5",
-     130
+     135
     ],
     [
      "+0.5",
-     -180
+     -190
     ]
    ]
   }
@@ -78,13 +78,13 @@
    "casa": "DraftKings",
    "ml": [
     145,
-    235,
-    175
+    240,
+    180
    ],
    "ou_linea": 2.5,
    "ou": [
     -120,
-    -115
+    -110
    ],
    "spread": [
     [
@@ -93,7 +93,7 @@
     ],
     [
      "+0.5",
-     -195
+     -190
     ]
    ]
   }
@@ -258,6 +258,17 @@
   "estadio": "Hindmarsh Stadium",
   "local_espn": "Adelaide United FC",
   "visita_espn": "Newcastle Jets",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "regular-season",
+  "neutral": false,
+  "momios": null
+ },
+ {
+  "id": "401892117",
+  "utc": "2026-12-21T08:00Z",
+  "estadio": "Campbelltown Sports Stadium",
+  "local_espn": "Macarthur FC",
+  "visita_espn": "Central Coast Mariners FC",
   "estado": "STATUS_SCHEDULED",
   "tipo": "regular-season",
   "neutral": false,

@@ -110,8 +110,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -175,
-    370,
+    -170,
+    360,
     400
    ],
    "ou_linea": 3.5,
@@ -176,9 +176,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    -145,
+    -140,
     300,
-    380
+    370
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -209,9 +209,9 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    265,
+    275,
     215,
-    120
+    115
    ],
    "ou_linea": 2.5,
    "ou": [
@@ -221,11 +221,11 @@
    "spread": [
     [
      "+0.5",
-     -150
+     -145
     ],
     [
      "-0.5",
-     110
+     105
     ]
    ]
   }
@@ -242,8 +242,8 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    275,
-    250,
+    280,
+    240,
     105
    ],
    "ou_linea": 2.5,
@@ -258,7 +258,7 @@
     ],
     [
      "-0.5",
-     -110
+     -105
     ]
    ]
   }
@@ -622,6 +622,39 @@
     [
      "+1.5",
      -170
+    ]
+   ]
+  }
+ },
+ {
+  "id": "401879202",
+  "utc": "2026-12-21T20:00Z",
+  "estadio": "Stamford Bridge",
+  "local_espn": "Chelsea",
+  "visita_espn": "Aston Villa",
+  "estado": "STATUS_SCHEDULED",
+  "tipo": "2026-27-english-premier-league",
+  "neutral": false,
+  "momios": {
+   "casa": "DraftKings",
+   "ml": [
+    -105,
+    275,
+    250
+   ],
+   "ou_linea": 3.5,
+   "ou": [
+    130,
+    -180
+   ],
+   "spread": [
+    [
+     "-0.5",
+     -120
+    ],
+    [
+     "+0.5",
+     -130
     ]
    ]
   }
