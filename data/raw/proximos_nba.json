@@ -1,34 +1,5 @@
 [
  {
-  "id": "401937110",
-  "utc": "2026-12-11T00:30Z",
-  "fecha": "2026-12-10",
-  "temporada": 2027,
-  "tipo": 2,
-  "local": "BKN",
-  "visita": "NO",
-  "neutral": false,
-  "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
-  "local_espn": "Brooklyn Nets",
-  "visita_espn": "New Orleans Pelicans",
-  "revisado": false,
-  "estadio": "Barclays Center",
-  "records": {
-   "home": [
-    "7-15",
-    "1-7",
-    "6-8"
-   ],
-   "away": [
-    "7-17",
-    "4-10",
-    "3-7"
-   ]
-  },
-  "momios": null
- },
- {
   "id": "401937112",
   "utc": "2026-12-11T01:00Z",
   "fecha": "2026-12-10",
@@ -96,7 +67,7 @@
   "visita": "OKC",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_IN_PROGRESS",
+  "estado": "STATUS_HALFTIME",
   "local_espn": "Phoenix Suns",
   "visita_espn": "Oklahoma City Thunder",
   "revisado": false,
@@ -125,7 +96,7 @@
   "visita": "DEN",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Golden State Warriors",
   "visita_espn": "Denver Nuggets",
   "revisado": false,
@@ -142,30 +113,7 @@
     "6-5"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    110,
-    -130
-   ],
-   "ml_abre": [
-    -104,
-    -114
-   ],
-   "spread": [
-    1.5,
-    -106,
-    -1.5,
-    -114
-   ],
-   "spread_abre": 1.5,
-   "total": [
-    234.5,
-    -107,
-    -113
-   ],
-   "total_abre": 231.5
-  }
+  "momios": null
  },
  {
   "id": "401937115",
@@ -177,7 +125,7 @@
   "visita": "UTAH",
   "neutral": false,
   "nota": "",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Los Angeles Lakers",
   "visita_espn": "Utah Jazz",
   "revisado": false,
@@ -194,30 +142,7 @@
     "3-8"
    ]
   },
-  "momios": {
-   "casa": "DraftKings",
-   "ml": [
-    -243,
-    200
-   ],
-   "ml_abre": [
-    -235,
-    194
-   ],
-   "spread": [
-    -6.5,
-    -107,
-    6.5,
-    -114
-   ],
-   "spread_abre": -6.5,
-   "total": [
-    224.5,
-    -112,
-    -108
-   ],
-   "total_abre": 223.5
-  }
+  "momios": null
  },
  {
   "id": "401937116",
@@ -593,8 +518,8 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "7-15",
-    "1-7",
+    "8-15",
+    "2-7",
     "6-8"
    ],
    "away": [
@@ -743,9 +668,9 @@
     "1-8"
    ],
    "away": [
-    "7-17",
+    "7-18",
     "4-10",
-    "3-7"
+    "3-8"
    ]
   },
   "momios": null
@@ -801,8 +726,8 @@
     "9-3"
    ],
    "away": [
-    "7-15",
-    "1-7",
+    "8-15",
+    "2-7",
     "6-8"
    ]
   },
@@ -1062,9 +987,9 @@
     "10-3"
    ],
    "away": [
-    "7-17",
+    "7-18",
     "4-10",
-    "3-7"
+    "3-8"
    ]
   },
   "momios": null
@@ -1289,8 +1214,8 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "7-15",
-    "1-7",
+    "8-15",
+    "2-7",
     "6-8"
    ],
    "away": [
@@ -1405,9 +1330,9 @@
   "estadio": "Smoothie King Center",
   "records": {
    "home": [
-    "7-17",
+    "7-18",
     "4-10",
-    "3-7"
+    "3-8"
    ],
    "away": [
     "13-11",
@@ -1724,8 +1649,8 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "7-15",
-    "1-7",
+    "8-15",
+    "2-7",
     "6-8"
    ],
    "away": [
@@ -1898,9 +1823,9 @@
   "estadio": "Smoothie King Center",
   "records": {
    "home": [
-    "7-17",
+    "7-18",
     "4-10",
-    "3-7"
+    "3-8"
    ],
    "away": [
     "2-20",
@@ -2072,8 +1997,8 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "7-15",
-    "1-7",
+    "8-15",
+    "2-7",
     "6-8"
    ],
    "away": [
@@ -2246,9 +2171,9 @@
   "estadio": "Smoothie King Center",
   "records": {
    "home": [
-    "7-17",
+    "7-18",
     "4-10",
-    "3-7"
+    "3-8"
    ],
    "away": [
     "20-5",
@@ -2449,8 +2374,8 @@
   "estadio": "Barclays Center",
   "records": {
    "home": [
-    "7-15",
-    "1-7",
+    "8-15",
+    "2-7",
     "6-8"
    ],
    "away": [
@@ -2536,9 +2461,9 @@
   "estadio": "Smoothie King Center",
   "records": {
    "home": [
-    "7-17",
+    "7-18",
     "4-10",
-    "3-7"
+    "3-8"
    ],
    "away": [
     "16-9",
