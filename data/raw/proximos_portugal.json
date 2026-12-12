@@ -5,15 +5,31 @@
   "estadio": "Estádio António Coimbra da Mota",
   "local_espn": "Estoril",
   "visita_espn": "Santa Clara",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "2026-27-portuguese-primeira-liga",
   "neutral": false,
   "momios": {
    "casa": "DraftKings",
-   "ml": null,
+   "ml": [
+    180,
+    225,
+    155
+   ],
    "ou_linea": 2.5,
-   "ou": null,
-   "spread": []
+   "ou": [
+    100,
+    -130
+   ],
+   "spread": [
+    [
+     "+0.5",
+     -195
+    ],
+    [
+     "-0.5",
+     140
+    ]
+   ]
   },
   "alineaciones": {
    "Estoril": [
