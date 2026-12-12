@@ -5,7 +5,7 @@
   "estadio": "Nuevo Mirandilla",
   "local_espn": "Cádiz",
   "visita_espn": "CD Sabadell",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_FIRST_HALF",
   "tipo": "regular-season",
   "neutral": false,
   "momios": {
@@ -22,12 +22,12 @@
    ],
    "spread": [
     [
-     "-0.5",
-     160
+     "+0.5",
+     -225
     ],
     [
-     "+0.5",
-     -230
+     "-0.5",
+     160
     ]
    ]
   },
@@ -237,13 +237,13 @@
   "momios": {
    "casa": "DraftKings",
    "ml": [
-    185,
-    220,
-    145
+    190,
+    225,
+    150
    ],
    "ou_linea": 2.5,
    "ou": [
-    100,
+    105,
     -140
    ],
    "spread": [
