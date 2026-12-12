@@ -9,39 +9,16 @@
   "visita": "SA",
   "neutral": true,
   "nota": "NBA Cup Championship",
-  "estado": "STATUS_SCHEDULED",
+  "estado": "STATUS_IN_PROGRESS",
   "local_espn": "Boston Celtics",
   "visita_espn": "San Antonio Spurs",
-  "revisado": true,
+  "revisado": false,
   "estadio": "Hinkle Fieldhouse",
   "records": {
    "home": [],
    "away": []
   },
-  "momios": {
-   "casa": "Draft Kings",
-   "ml": [
-    114,
-    -135
-   ],
-   "ml_abre": [
-    125,
-    -148
-   ],
-   "spread": [
-    2.5,
-    -111,
-    -2.5,
-    -109
-   ],
-   "spread_abre": 2.5,
-   "total": [
-    213.5,
-    -110,
-    -110
-   ],
-   "total_abre": 210.5
-  }
+  "momios": null
  },
  {
   "id": "401910090",
@@ -71,26 +48,26 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    -373,
-    296
+    -386,
+    306
    ],
    "ml_abre": [
     -305,
     247
    ],
    "spread": [
-    -8.5,
-    -114,
-    8.5,
-    -106
+    -9.5,
+    -106,
+    9.5,
+    -114
    ],
    "spread_abre": -8.5,
    "total": [
-    226.5,
-    -106,
-    -114
+    225.5,
+    -114,
+    -106
    ],
    "total_abre": 226.5
   }
@@ -123,7 +100,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -109,
     -109
@@ -133,14 +110,14 @@
     102
    ],
    "spread": [
-    -1.5,
-    null,
     1.5,
+    -121,
+    -1.5,
     100
    ],
    "spread_abre": -1.5,
    "total": [
-    216.5,
+    217.5,
     -110,
     -110
    ],
@@ -175,10 +152,10 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    -148,
-    125
+    -149,
+    126
    ],
    "ml_abre": [
     -152,
@@ -193,8 +170,8 @@
    "spread_abre": -3.5,
    "total": [
     215.5,
-    -110,
-    -110
+    -106,
+    -114
    ],
    "total_abre": 216.5
   }
@@ -227,7 +204,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -147,
     124
@@ -279,7 +256,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -136,
     115
@@ -296,9 +273,9 @@
    ],
    "spread_abre": -2.5,
    "total": [
-    225.5,
-    -110,
-    -110
+    224.5,
+    -114,
+    -106
    ],
    "total_abre": 225.5
   }
@@ -331,10 +308,10 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    117,
-    -139
+    118,
+    -140
    ],
    "ml_abre": [
     113,
@@ -348,9 +325,9 @@
    ],
    "spread_abre": 2.5,
    "total": [
-    220.5,
-    -110,
-    -110
+    219.5,
+    -106,
+    -114
    ],
    "total_abre": 220.5
   }
@@ -383,10 +360,10 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
-    177,
-    -212
+    176,
+    -211
    ],
    "ml_abre": [
     192,
@@ -394,15 +371,15 @@
    ],
    "spread": [
     6.5,
-    -113,
+    -114,
     -6.5,
-    -107
+    -106
    ],
    "spread_abre": 6.5,
    "total": [
-    231.5,
-    -112,
-    -108
+    232.5,
+    -110,
+    -110
    ],
    "total_abre": 231.5
   }
@@ -435,7 +412,7 @@
    ]
   },
   "momios": {
-   "casa": "Draft Kings",
+   "casa": "DraftKings",
    "ml": [
     -128,
     108
@@ -1533,30 +1510,30 @@
   "momios": null
  },
  {
-  "id": "401910134",
+  "id": "401910139",
   "utc": "2026-12-19T00:00Z",
   "fecha": "2026-12-18",
   "temporada": 2027,
   "tipo": 2,
-  "local": "MIA",
-  "visita": "LAC",
+  "local": "TOR",
+  "visita": "GS",
   "neutral": false,
   "nota": "",
   "estado": "STATUS_SCHEDULED",
-  "local_espn": "Miami Heat",
-  "visita_espn": "LA Clippers",
+  "local_espn": "Toronto Raptors",
+  "visita_espn": "Golden State Warriors",
   "revisado": false,
-  "estadio": "Kaseya Center",
+  "estadio": "Scotiabank Arena",
   "records": {
    "home": [
-    "15-8",
-    "9-3",
-    "6-5"
+    "10-13",
+    "5-7",
+    "5-6"
    ],
    "away": [
-    "5-18",
-    "4-7",
-    "1-11"
+    "13-10",
+    "10-2",
+    "3-8"
    ]
   },
   "momios": null
@@ -1649,30 +1626,30 @@
   "momios": null
  },
  {
-  "id": "401910139",
-  "utc": "2026-12-19T00:30Z",
+  "id": "401910134",
+  "utc": "2026-12-19T01:00Z",
   "fecha": "2026-12-18",
   "temporada": 2027,
   "tipo": 2,
-  "local": "TOR",
-  "visita": "GS",
+  "local": "MIA",
+  "visita": "LAC",
   "neutral": false,
   "nota": "",
   "estado": "STATUS_SCHEDULED",
-  "local_espn": "Toronto Raptors",
-  "visita_espn": "Golden State Warriors",
+  "local_espn": "Miami Heat",
+  "visita_espn": "LA Clippers",
   "revisado": false,
-  "estadio": "Scotiabank Arena",
+  "estadio": "Kaseya Center",
   "records": {
    "home": [
-    "10-13",
-    "5-7",
-    "5-6"
+    "15-8",
+    "9-3",
+    "6-5"
    ],
    "away": [
-    "13-10",
-    "10-2",
-    "3-8"
+    "5-18",
+    "4-7",
+    "1-11"
    ]
   },
   "momios": null
